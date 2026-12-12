@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Domain\Catalog\VersionCatalog;
 use Closure;
 use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -9,6 +10,8 @@ use Symfony\Component\HttpFoundation\Response;
 class ResolveGameVersion
 {
     public const ATTRIBUTE = 'game_version';
+
+    public function __construct(private readonly VersionCatalog $versions) {}
 
     /**
      * Resolve the map version for this request: account choice, then session,
@@ -20,11 +23,7 @@ class ResolveGameVersion
     {
         $version = $request->user()->game_version ?? $request->session()->get('game_version');
 
-        if (! array_key_exists((string) $version, config('dota.versions'))) {
-            $version = config('dota.default_version');
-        }
-
-        $request->attributes->set(self::ATTRIBUTE, $version);
+        $request->attributes->set(self::ATTRIBUTE, $this->versions->resolve($version));
 
         return $next($request);
     }

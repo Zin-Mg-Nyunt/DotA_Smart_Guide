@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Head, Link } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
+import SearchBox from '@/components/app/SearchBox.vue';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import ItemSlot from '@/components/game/ItemSlot.vue';
 import { useNavigation } from '@/composables/useNavigation';
@@ -41,6 +42,7 @@ const key = (name: string) => name as keyof typeof cardLetters;
                     </span>
                 </h1>
                 <p class="text-muted-foreground">{{ t('home.intro') }}</p>
+                <SearchBox class="mt-4" />
             </div>
 
             <figure class="rounded-lg border bg-card p-4">

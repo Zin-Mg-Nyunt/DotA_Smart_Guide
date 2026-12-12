@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Domain\Catalog\VersionCatalog;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 use Inertia\Middleware;
@@ -53,21 +54,7 @@ class HandleInertiaRequests extends Middleware
             ],
             'locale' => app()->getLocale(),
             'gameVersion' => $request->attributes->get(ResolveGameVersion::ATTRIBUTE),
-            'gameVersions' => $this->gameVersions(),
+            'gameVersions' => app(VersionCatalog::class)->all(),
         ];
-    }
-
-    /**
-     * @return list<array{code: string, label: string}>
-     */
-    private function gameVersions(): array
-    {
-        /** @var array<string, array{label: string}> $versions */
-        $versions = config('dota.versions');
-
-        return array_map(
-            fn (string $code): array => ['code' => $code, 'label' => $versions[$code]['label']],
-            array_keys($versions),
-        );
     }
 }

@@ -13,6 +13,7 @@ const styles: Record<string, string> = {
     PARTIALLY_VERIFIED: 'border-status-provisional text-status-provisional',
     CONFLICTED: 'border-status-conflicted text-status-conflicted',
     INHERITED: 'border-status-inherited text-status-inherited',
+    UNVERIFIED: 'border-status-conflicted text-status-conflicted',
 };
 
 const style = computed(

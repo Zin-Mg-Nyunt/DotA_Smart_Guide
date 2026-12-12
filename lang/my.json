@@ -42,7 +42,8 @@
         "items": "Effect, recipe tree, ဘယ်ဆိုင်မှာဝယ်ရလဲ",
         "match": "မဟာမိတ် + ရန်သူ ရွေးပြီး phase အလိုက် item ယူရန်",
         "compare": "Hero A နဲ့ B ဘယ်သူ အသာစီးရလဲ",
-        "disclaimer": "ဒီ app ထဲက ဗဟုသုတတွေကို research data ကနေ ထုတ်ထားတာဖြစ်ပြီး game ထဲမှာ အတည်ပြုထားတာ မဟုတ်ပါ။ claim တစ်ခုစီမှာ status badge ပြထားပါတယ်။"
+        "disclaimer": "ဒီ app ထဲက ဗဟုသုတတွေကို research data ကနေ ထုတ်ထားတာဖြစ်ပြီး game ထဲမှာ အတည်ပြုထားတာ မဟုတ်ပါ။ claim တစ်ခုစီမှာ status badge ပြထားပါတယ်။",
+        "search": "ဟီးရိုးနဲ့ ပစ္စည်း ရှာရန်"
     },
     "sections": {
         "heroes": "ဟီးရိုးများ",
@@ -139,5 +140,159 @@
         }
     },
     "Profile updated.": "ပရိုဖိုင် ပြင်ပြီးပါပြီ။",
-    "Password updated.": "စကားဝှက် ပြောင်းပြီးပါပြီ။"
+    "Password updated.": "စကားဝှက် ပြောင်းပြီးပါပြီ။",
+    "catalog": {
+        "heroCount": "ဟီးရိုး {count} ယောက်",
+        "itemCount": "ပစ္စည်း {count} ခု",
+        "searchHero": "နာမည် / alias (ဥပမာ Traxex)",
+        "searchItem": "ပစ္စည်းအမည် (ဥပမာ Butterfly)",
+        "role": "Role",
+        "allRoles": "Role အားလုံး",
+        "attackType": "Attack အမျိုးအစား",
+        "meleeAndRanged": "Melee + Ranged",
+        "MELEE": "Melee",
+        "RANGED": "Ranged",
+        "category": "အမျိုးအစား",
+        "price": "ဈေးနှုန်း (gold)",
+        "minPrice": "အနည်းဆုံး",
+        "maxPrice": "အများဆုံး",
+        "shop": "ဆိုင်",
+        "allShops": "ဆိုင်အားလုံး",
+        "groupRecipes": "Upgrade တွေကို ခွဲပြ",
+        "gold": "{cost} gold",
+        "noData": "ဒီ map version အတွက် data မထည့်ရသေးပါ။",
+        "noResults": "ရှာမတွေ့ပါ",
+        "tryOtherVersion": "တခြား map version မှာ ရှိနိုင်ပါတယ် –",
+        "untranslated": "မြန်မာလို ဘာသာမပြန်ရသေးလို့ English နဲ့ ပြထားပါတယ်",
+        "derivedNote": "Research data မှ ဆင်းသက်ထားခြင်း · in-game မအတည်ပြုရသေး",
+        "conflictedItem": "ဒီ map version မှာ ဒီ item တကယ်ရှိမရှိ source တွေ မတူကြပါ။ အားမကိုးခင် game ထဲမှာ စစ်ကြည့်ပါ။",
+        "categories": {
+            "attributes": "Attribute",
+            "attack": "တိုက်ခိုက်ရေး",
+            "defense": "ကာကွယ်ရေး",
+            "mobility": "ရွှေ့လျားမှု",
+            "support": "Support",
+            "control": "ထိန်းချုပ်မှု"
+        },
+        "groups": {
+            "basic": "အခြေခံ ပစ္စည်း",
+            "upgrade": "Upgrade (Recipe)"
+        },
+        "filters": "စစ်ထုတ်ရန်"
+    },
+    "hero": {
+        "summary": "အကျဉ်းချုပ်",
+        "strengths": "အားသာချက်",
+        "weaknesses": "အားနည်းချက်",
+        "playstyle": "ကစားပုံ",
+        "hotkey": "Hotkey",
+        "requiredLevel": "Level {level} မှစ",
+        "mapTips": "Map ထဲက tip များ",
+        "tipsEnglish": "Tip တွေက game ထဲက English စာသားဖြစ်ပါတယ်။",
+        "noTips": "ဒီဟီးရိုးအတွက် tip မရှိပါ။",
+        "tabs": {
+            "overview": "Overview",
+            "stats": "Stats",
+            "skills": "Skills",
+            "builds": "Builds",
+            "matchups": "Matchups",
+            "tips": "Tips"
+        },
+        "communityLines": "Community မှတ်ချက်များ",
+        "topics": {
+            "lane_suitability": "Lane",
+            "farming": "Farming",
+            "ganking": "Gank",
+            "team_fight": "Team fight",
+            "initiation": "တိုက်ပွဲစခြင်း",
+            "jungling": "Jungle",
+            "pushing": "Push"
+        }
+    },
+    "stats": {
+        "level": "Level",
+        "hp": "HP",
+        "mana": "Mana",
+        "armor": "Armor",
+        "damage": "Damage",
+        "range": "Range",
+        "speed": "Move speed",
+        "attacksPerSecond": "Attack / စက္ကန့်",
+        "hpRegen": "HP regen",
+        "manaRegen": "Mana regen",
+        "bonus": {
+            "STR": "Strength",
+            "AGI": "Agility",
+            "INT": "Intelligence",
+            "DAMAGE": "Damage",
+            "HP": "HP",
+            "MANA": "Mana",
+            "ARMOR": "Armor",
+            "ATTACK_SPEED": "Attack speed",
+            "MOVE_SPEED": "Move speed",
+            "HP_REGEN": "HP regen",
+            "MANA_REGEN_FRACTION": "Mana regen",
+            "EVASION_CHANCE": "Evasion",
+            "LIFESTEAL": "Lifesteal"
+        }
+    },
+    "matchup": {
+        "countered_by": "သတိထားရမယ့် ရန်သူ",
+        "good_against": "အနိုင်ရလွယ်တဲ့ ရန်သူ",
+        "why": "ဘာကြောင့်လဲ",
+        "label": {
+            "STRONG_ADVANTAGE": "အများကြီး အသာရ",
+            "ADVANTAGE": "အသာရ",
+            "EVEN": "သိပ်မကွာ",
+            "DISADVANTAGE": "အရှုံးပေးရ",
+            "STRONG_DISADVANTAGE": "အများကြီး အရှုံးပေးရ"
+        },
+        "basis": {
+            "COMMUNITY+RULES_AGREE": "community + rule",
+            "COMMUNITY+RULES_DISAGREE": "community နဲ့ rule ကွဲ",
+            "COMMUNITY_ONLY": "community သာ",
+            "RULES_ONLY": "rule သာ",
+            "NO_SIGNAL": "အချက်မရှိ"
+        }
+    },
+    "item": {
+        "purpose": "ဘာအတွက် သုံးလဲ",
+        "effects": "Effect နဲ့ အဓိပ္ပာယ်",
+        "cooldown": "cooldown",
+        "duration": "ကြာချိန်",
+        "tooltip": "မူရင်း tooltip",
+        "goodAgainst": "ဘယ်ရန်သူကို ခံနိုင်လဲ",
+        "heroes": "သုံးကြတဲ့ ဟီးရိုးများ",
+        "recipeTree": "Recipe tree",
+        "basicItem": "အခြေခံ item ဖြစ်လို့ ပေါင်းစရာ မရှိပါ။",
+        "buildsInto": "ဒီ item ကနေ ထပ်ပေါင်းလို့ရတာ",
+        "nothing": "ဒီ item ကနေ ထပ်ပေါင်းလို့ မရပါ။"
+    },
+    "recipe": {
+        "oneOf": "အောက်ပါထဲက တစ်ခု",
+        "unresolved": "data ထဲမှာ ဘယ် item လဲ မသိရပါ",
+        "variant": "Recipe {number}",
+        "total": "စုစုပေါင်း {cost}",
+        "scroll": "Recipe scroll",
+        "repeated": "ဒီ item ကို ပြန်သုံးပါတယ်"
+    },
+    "build": {
+        "phase": {
+            "START": "စစချင်း",
+            "EARLY": "အစပိုင်း",
+            "CORE": "အဓိက item",
+            "LATE": "နောက်ပိုင်း"
+        },
+        "source": {
+            "OWN_CLAIM": "Hero guide",
+            "DERIVED_RULE": "Rule",
+            "ROLE_TIMING": "Role timing",
+            "AI_BUILD": "AI build",
+            "TEMPLATE": "Template"
+        }
+    },
+    "notFound": {
+        "title": "စာမျက်နှာ ရှာမတွေ့ပါ",
+        "body": "တခြား map version မှာ ရှိတာ ဖြစ်နိုင်ပါတယ်။"
+    }
 }

@@ -42,7 +42,8 @@
         "items": "Effects, recipe tree and where to buy",
         "match": "Pick allies and enemies, get items by phase",
         "compare": "Who has the upper hand, hero A or B",
-        "disclaimer": "The knowledge here comes from research data and is not confirmed in game. Each claim shows a status badge."
+        "disclaimer": "The knowledge here comes from research data and is not confirmed in game. Each claim shows a status badge.",
+        "search": "Search heroes and items"
     },
     "sections": {
         "heroes": "Heroes",
@@ -139,5 +140,159 @@
         }
     },
     "Profile updated.": "Profile updated.",
-    "Password updated.": "Password updated."
+    "Password updated.": "Password updated.",
+    "catalog": {
+        "heroCount": "{count} heroes",
+        "itemCount": "{count} items",
+        "searchHero": "Name or alias (e.g. Traxex)",
+        "searchItem": "Item name (e.g. Butterfly)",
+        "role": "Role",
+        "allRoles": "All roles",
+        "attackType": "Attack type",
+        "meleeAndRanged": "Melee and ranged",
+        "MELEE": "Melee",
+        "RANGED": "Ranged",
+        "category": "Category",
+        "price": "Price (gold)",
+        "minPrice": "Min",
+        "maxPrice": "Max",
+        "shop": "Shop",
+        "allShops": "All shops",
+        "groupRecipes": "Group upgrades",
+        "gold": "{cost} gold",
+        "noData": "No data has been imported for this map version.",
+        "noResults": "Nothing found",
+        "tryOtherVersion": "It may exist in another map version:",
+        "untranslated": "Not translated yet; shown in English",
+        "derivedNote": "Derived from research data · not confirmed in game",
+        "conflictedItem": "Sources disagree on whether this item exists in this map version. Check in game before relying on it.",
+        "categories": {
+            "attributes": "Attributes",
+            "attack": "Attack",
+            "defense": "Defense",
+            "mobility": "Mobility",
+            "support": "Support",
+            "control": "Control"
+        },
+        "groups": {
+            "basic": "Basic items",
+            "upgrade": "Upgrades (recipe)"
+        },
+        "filters": "Filters"
+    },
+    "hero": {
+        "summary": "Summary",
+        "strengths": "Strengths",
+        "weaknesses": "Weaknesses",
+        "playstyle": "Playstyle",
+        "hotkey": "Hotkey",
+        "requiredLevel": "From level {level}",
+        "mapTips": "In-map tips",
+        "tipsEnglish": "Tips are game text in English.",
+        "noTips": "No tips for this hero.",
+        "tabs": {
+            "overview": "Overview",
+            "stats": "Stats",
+            "skills": "Skills",
+            "builds": "Builds",
+            "matchups": "Matchups",
+            "tips": "Tips"
+        },
+        "communityLines": "Community notes",
+        "topics": {
+            "lane_suitability": "Lane",
+            "farming": "Farming",
+            "ganking": "Ganking",
+            "team_fight": "Team fight",
+            "initiation": "Initiation",
+            "jungling": "Jungling",
+            "pushing": "Pushing"
+        }
+    },
+    "stats": {
+        "level": "Level",
+        "hp": "HP",
+        "mana": "Mana",
+        "armor": "Armor",
+        "damage": "Damage",
+        "range": "Range",
+        "speed": "Move speed",
+        "attacksPerSecond": "Attacks / sec",
+        "hpRegen": "HP regen",
+        "manaRegen": "Mana regen",
+        "bonus": {
+            "STR": "Strength",
+            "AGI": "Agility",
+            "INT": "Intelligence",
+            "DAMAGE": "Damage",
+            "HP": "HP",
+            "MANA": "Mana",
+            "ARMOR": "Armor",
+            "ATTACK_SPEED": "Attack speed",
+            "MOVE_SPEED": "Move speed",
+            "HP_REGEN": "HP regen",
+            "MANA_REGEN_FRACTION": "Mana regen",
+            "EVASION_CHANCE": "Evasion",
+            "LIFESTEAL": "Lifesteal"
+        }
+    },
+    "matchup": {
+        "countered_by": "Watch out for",
+        "good_against": "Strong against",
+        "why": "Why",
+        "label": {
+            "STRONG_ADVANTAGE": "Strong advantage",
+            "ADVANTAGE": "Advantage",
+            "EVEN": "Even",
+            "DISADVANTAGE": "Disadvantage",
+            "STRONG_DISADVANTAGE": "Strong disadvantage"
+        },
+        "basis": {
+            "COMMUNITY+RULES_AGREE": "community + rules",
+            "COMMUNITY+RULES_DISAGREE": "community and rules differ",
+            "COMMUNITY_ONLY": "community only",
+            "RULES_ONLY": "rules only",
+            "NO_SIGNAL": "no signal"
+        }
+    },
+    "item": {
+        "purpose": "What it is for",
+        "effects": "Effects",
+        "cooldown": "cooldown",
+        "duration": "duration",
+        "tooltip": "Original tooltip",
+        "goodAgainst": "Good against",
+        "heroes": "Heroes that use it",
+        "recipeTree": "Recipe tree",
+        "basicItem": "Basic item: nothing to combine.",
+        "buildsInto": "Builds into",
+        "nothing": "Nothing is built from this item."
+    },
+    "recipe": {
+        "oneOf": "One of",
+        "unresolved": "not identified in the data",
+        "variant": "Recipe {number}",
+        "total": "{cost} total",
+        "scroll": "Recipe scroll",
+        "repeated": "Uses this item again"
+    },
+    "build": {
+        "phase": {
+            "START": "Starting items",
+            "EARLY": "Early game",
+            "CORE": "Core items",
+            "LATE": "Late game"
+        },
+        "source": {
+            "OWN_CLAIM": "Hero guide",
+            "DERIVED_RULE": "Rule",
+            "ROLE_TIMING": "Role timing",
+            "AI_BUILD": "AI build",
+            "TEMPLATE": "Template"
+        }
+    },
+    "notFound": {
+        "title": "This page was not found",
+        "body": "It may belong to another map version."
+    }
 }

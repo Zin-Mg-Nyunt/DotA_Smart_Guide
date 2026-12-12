@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests;
 
+use App\Domain\Catalog\VersionCatalog;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Foundation\Http\FormRequest;
 use Illuminate\Validation\Rule;
@@ -23,7 +24,7 @@ class UpdatePreferencesRequest extends FormRequest
     {
         return [
             'locale' => ['required_without:game_version', 'string', Rule::in(config('dota.locales'))],
-            'game_version' => ['required_without:locale', 'string', Rule::in(array_keys(config('dota.versions')))],
+            'game_version' => ['required_without:locale', 'string', Rule::in(app(VersionCatalog::class)->codes())],
         ];
     }
 }

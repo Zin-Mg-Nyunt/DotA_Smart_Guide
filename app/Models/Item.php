@@ -87,4 +87,10 @@ class Item extends Model
     {
         return $this->hasOne(ItemUsage::class);
     }
+
+    /** Root-relative URL of the copied icon, or null when there is none. */
+    public function iconUrl(): ?string
+    {
+        return $this->icon_path !== null ? '/'.$this->icon_path : null;
+    }
 }
