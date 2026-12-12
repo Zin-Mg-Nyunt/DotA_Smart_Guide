@@ -1,0 +1,212 @@
+{
+ "record_type": "in_game_recommendation_rules",
+ "knowledge_status": "PROVISIONAL",
+ "knowledge_kind": "DERIVED_RULE_SET",
+ "note": "Every number the in-game recommendation algorithm uses. Weights and thresholds are design choices (not measured); they can be tuned without changing the algorithm. See in-game-recommendation.md.",
+ "phase_order": [
+  "START",
+  "EARLY",
+  "CORE",
+  "LATE"
+ ],
+ "targets": {
+  "START": 4,
+  "EARLY": 3,
+  "CORE": 3,
+  "LATE": 6
+ },
+ "first_boots_names": [
+  "Boots",
+  "Treads",
+  "Phase"
+ ],
+ "threats": {
+  "INVISIBILITY": {
+   "traits": [
+    "INVISIBILITY"
+   ],
+   "min_weight": 1,
+   "team_item": true
+  },
+  "ILLUSIONS_SUMMONS": {
+   "traits": [
+    "ILLUSIONS",
+    "SUMMONS"
+   ],
+   "min_weight": 2,
+   "only_if_me": [
+    "PHYSICAL_CARRY"
+   ]
+  },
+  "DISABLES": {
+   "traits": [
+    "STUN",
+    "SILENCE"
+   ],
+   "min_weight": 3,
+   "personal": {
+    "CHANNELING": 1,
+    "NOT_ESCAPE|BLINK": 0.5
+   }
+  },
+  "MAGIC_DAMAGE": {
+   "traits": [
+    "MAGIC_BURST"
+   ],
+   "min_weight": 2.5,
+   "personal": {
+    "MAX_HP_LOW": 1
+   }
+  },
+  "PHYSICAL_DAMAGE": {
+   "traits": [
+    "PHYSICAL_CARRY"
+   ],
+   "min_weight": 2.5,
+   "personal": {
+    "ARMOR_LOW": 1
+   }
+  },
+  "EVASION": {
+   "traits": [
+    "EVASION"
+   ],
+   "min_weight": 1,
+   "only_if_me": [
+    "PHYSICAL_CARRY"
+   ]
+  },
+  "ESCAPE_MOBILITY": {
+   "traits": [
+    "ESCAPE",
+    "BLINK"
+   ],
+   "min_weight": 3
+  },
+  "CHANNELING": {
+   "traits": [
+    "CHANNELING"
+   ],
+   "min_weight": 1.5,
+   "personal": {
+    "NOT_STUN|SILENCE": 0.5
+   }
+  },
+  "POSITIVE_BUFFS": {
+   "traits": [
+    "BUFFS"
+   ],
+   "min_weight": 1.5
+  },
+  "HEALING_SUSTAIN": {
+   "traits": [
+    "HEALING"
+   ],
+   "min_weight": 2
+  }
+ },
+ "threat_my": {
+  "INVISIBILITY": "invisible ဖြစ်တဲ့ ရန်သူ",
+  "ILLUSIONS_SUMMONS": "illusion/summon",
+  "DISABLES": "disable များတဲ့ ရန်သူ",
+  "MAGIC_DAMAGE": "magic damage များတဲ့ ရန်သူ",
+  "PHYSICAL_DAMAGE": "physical attack သမား",
+  "EVASION": "evasion ရှိတဲ့ ရန်သူ",
+  "ESCAPE_MOBILITY": "ထွက်ပြေးလွယ်တဲ့ ရန်သူ",
+  "CHANNELING": "channel spell သုံးတဲ့ ရန်သူ",
+  "POSITIVE_BUFFS": "buff အားကိုးတဲ့ ရန်သူ",
+  "HEALING_SUSTAIN": "heal အားကောင်းတဲ့ ရန်သူ"
+ },
+ "support_owned_threats": [
+  "INVISIBILITY"
+ ],
+ "blocked_answer_items": {
+  "I01D": "Flying Courier is listed under MAGIC_IMMUNITY by a category-rule error; it is not an answer item"
+ },
+ "role_cost": {
+  "SUPPORT": {
+   "max_cost": 2500,
+   "over_budget_factor": 0.5,
+   "skip_if_over_budget": true
+  },
+  "FLEX": {
+   "max_cost": 4500,
+   "over_budget_factor": 0.7
+  },
+  "CORE": {
+   "max_cost": 99999,
+   "over_budget_factor": 1.0
+  }
+ },
+ "fit": {
+  "group_share_good": 0.08
+ },
+ "phase_by_cost": [
+  [
+   "EARLY",
+   700
+  ],
+  [
+   "CORE",
+   3000
+  ],
+  [
+   "LATE",
+   99999
+  ]
+ ],
+ "weights": {
+  "enemy_counters_me": 0.5,
+  "urgent": 3.5,
+  "urgent_core_max_cost": 4500
+ },
+ "replace_order": [
+  "TEMPLATE",
+  "AI_BUILD",
+  "DERIVED_RULE",
+  "ROLE_TIMING",
+  "OWN_CLAIM"
+ ],
+ "confidence": {
+  "threat_basis": {
+   "MAP_CLAIM": 0.9,
+   "TOOLTIP": 0.8,
+   "STAT": 0.8,
+   "TOOLTIP+STAT": 0.75,
+   "COMMUNITY": 0.6,
+   "OTHER": 0.6
+  },
+  "rule_status": {
+   "STRONGLY_SUPPORTED": 0.9,
+   "PROVISIONAL": 0.75,
+   "UNKNOWN": 0.4
+  },
+  "item_category": {
+   "VERIFIED": 1.0,
+   "STRONGLY_SUPPORTED": 0.95,
+   "PROVISIONAL": 0.75
+  },
+  "high": 0.5,
+  "medium": 0.35,
+  "meaning": "Evidence strength of the chain enemy-trait -> threat rule -> answer-item category -> fit to my hero. Not a measured win-rate or accuracy."
+ },
+ "personal_answer": {
+  "INVISIBILITY": [
+   "I0GH"
+  ]
+ },
+ "final_inventory_phase": "LATE",
+ "status_rank": {
+  "VERIFIED": 0,
+  "STRONGLY_SUPPORTED": 1,
+  "PARTIALLY_VERIFIED": 2,
+  "PROVISIONAL": 3,
+  "INHERITED": 3,
+  "UNKNOWN": 4
+ },
+ "hook_exclude": {
+  "INVISIBILITY": [
+   "reveal"
+  ]
+ }
+}
