@@ -1,0 +1,1389 @@
+{
+    "constants": {
+        "AbilSaleAggroRange": {
+            "label": "Gameplay - Abil Sale Creep Aggro Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AbilSaleAggroRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "AbolishMagicDispelSmart": {
+            "label": null,
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AbolishMagicDispelSmart]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "AgiAttackSpeedBonus": {
+            "label": "Hero Attributes - Attack Speed Bonus per Agility Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.AgiAttackSpeedBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.01"
+        },
+        "AgiDefenseBase": {
+            "label": "Hero Attributes - Defense Base Value (before Agility Bonus)",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.AgiDefenseBase]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "-1.0"
+        },
+        "AgiDefenseBonus": {
+            "label": "Hero Attributes - Defense Bonus per Agility Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.AgiDefenseBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.14"
+        },
+        "AgiMoveBonus": {
+            "label": "Hero Attributes - Movement Bonus per Agility Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.AgiMoveBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.0"
+        },
+        "AllowMultiBounce": {
+            "label": "Gameplay - Allow Multiple Bounces Per Unit",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AllowMultiBounce]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "AmuletOfRecallCluster": {
+            "label": "Gameplay - Amulet Of Recall Clustering",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AmuletOfRecallCluster]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "AnimatedUnitsBestowAuras": {
+            "label": "Gameplay - Animate Dead Units Bestow Auras",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AnimatedUnitsBestowAuras]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "AttackNotifyDelay": {
+            "label": "Attack Notification - Minimum Interval (sec)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "AttackNotifyRange": {
+            "label": "Attack Notification - Minimum Range",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.AttackNotifyRange]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1000.0"
+        },
+        "AwakenBaseFactor": {
+            "label": "Hero Awaken Cost - Gold Constant Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AwakenBaseFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": ".80"
+        },
+        "AwakenBaseLumberFactor": {
+            "label": "Hero Awaken Cost - Lumber Constant Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AwakenBaseLumberFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": ".80"
+        },
+        "AwakenLevelFactor": {
+            "label": "Hero Awaken Cost - Gold Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AwakenLevelFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": ".20"
+        },
+        "AwakenLumberLevelFactor": {
+            "label": "Hero Awaken Cost - Lumber Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AwakenLumberLevelFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": ".20"
+        },
+        "AwakenMaxFactor": {
+            "label": "Hero Awaken Cost - Maximum Gold/Lumber Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.AwakenMaxFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "8.0"
+        },
+        "BoneDecayTime": {
+            "label": "Decay Time (sec) - Bones",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.BoneDecayTime]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "12.0"
+        },
+        "BuildingAngle": {
+            "label": "Building Facing Angle (degrees)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "BuildingKillsGiveExp": {
+            "label": "Hero XP - Building Kills Grant XP",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.BuildingKillsGiveExp]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "BuildingPlacementNotifyRadius": {
+            "label": "Creeps - Radius to Notice Building Construction",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "BuildingUnblightRadius": {
+            "label": "Building Radius - Blight Dispel",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "BulletDeathTime": {
+            "label": "Decay Time (sec) - Missiles",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "BurrowedUnitsBestowAuras": {
+            "label": "Gameplay - Burrowed Units Bestow Auras",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.BurrowedUnitsBestowAuras]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CallForHelp": {
+            "label": "Combat - Call For Help Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CallForHelp]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "600"
+        },
+        "CanDeactivateAvatar": {
+            "label": "Gameplay - Can Deactivate Avatar (NYI)",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.CanDeactivateAvatar]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateAvengerForm": {
+            "label": "Gameplay - Can Deactivate Avenger Form (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateAvengerForm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateBarkskin": {
+            "label": "Gameplay - Can Deactivate Barkskin (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateBarkskin]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateBearForm": {
+            "label": "Gameplay - Can Deactivate Bear Form (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateBearForm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateBladestorm": {
+            "label": "Gameplay - Can Deactivate Bladestorm (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateBladestorm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateBurrow": {
+            "label": "Gameplay - Can Deactivate Burrow (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateBurrow]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateCallToArms": {
+            "label": "Gameplay - Can Deactivate Call To Arms (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateCallToArms]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateChemicalRage": {
+            "label": "Gameplay - Can Deactivate Chemical Rage (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateChemicalRage]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateCorporealForm": {
+            "label": "Gameplay - Can Deactivate Corporeal Form (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateCorporealForm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateDefend": {
+            "label": "Gameplay - Can Deactivate Defend (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateDefend]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateDivineShield": {
+            "label": "Gameplay - Can Deactivate Divine Shield",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateDivineShield]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateImmolation": {
+            "label": "Gameplay - Can Deactivate Immolation (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateImmolation]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateManaFlare": {
+            "label": "Gameplay - Can Deactivate Mana Flare (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateManaFlare]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateManaShield": {
+            "label": "Gameplay - Can Deactivate Mana Shield (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateManaShield]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateMetamorphosis": {
+            "label": "Gameplay - Can Deactivate Metamorphosis (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateMetamorphosis]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CanDeactivateRavenForm": {
+            "label": "Gameplay - Can Deactivate Raven Form (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateRavenForm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateRoboGoblin": {
+            "label": "Gameplay - Can Deactivate Robo Goblin (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateRoboGoblin]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateStoneForm": {
+            "label": "Gameplay - Can Deactivate Stone Form (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateStoneForm]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateSubmerge": {
+            "label": "Gameplay - Can Deactivate Submerge (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateSubmerge]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "CanDeactivateWindWalk": {
+            "label": "Gameplay - Can Deactivate Wind Walk (NYI)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CanDeactivateWindWalk]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "CancelTime": {
+            "label": "Decay Time (sec) - Cancellation",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "ChanceToMiss": {
+            "label": "Combat - Chance to Miss (moving or high ground)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "ConstructionDamageRefundPenalty": {
+            "label": "Gameplay - Construction Damage Refund Penalty",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ConstructionDamageRefundPenalty]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "ConstructionLifeDrainRate": {
+            "label": "Cancel Construction - HP Loss Rate (per sec)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ConstructionLifeDrainRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "10.0"
+        },
+        "ConstructionRefundRate": {
+            "label": "Cancel Refund Factor - Building Construction",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ConstructionRefundRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.75"
+        },
+        "CreepCallForHelp": {
+            "label": "Combat - Call For Help Range, Creeps",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CreepCallForHelp]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "600"
+        },
+        "CreepCampPathingCellDistance": {
+            "label": "Creeps - Maximum Creep Camp Radius (pathing cells)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "CycloneStasis": {
+            "label": "Gameplay - Cyclone Hides Unit",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.CycloneStasis]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "DamageBonusChaos": {
+            "label": "Combat - Damage Bonus Table - Chaos",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DamageBonusChaos]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.00,1.00,1.00,0.40,1.00,1.00,1.00,1.00"
+        },
+        "DamageBonusHero": {
+            "label": "Combat - Damage Bonus Table - Hero",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DamageBonusHero]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.00,1.00,1.00,0.50,1.00,1.00,0.05,1.00"
+        },
+        "DamageBonusMagic": {
+            "label": "Combat - Damage Bonus Table - Magic",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DamageBonusMagic]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.25,0.75,2.00,0.35,1.00,0.75,0.05,1.00"
+        },
+        "DamageBonusNormal": {
+            "label": "Combat - Damage Bonus Table - Normal",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DamageBonusNormal]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.00,1.50,1.25,0.70,1.00,0.75,0.05,1.00"
+        },
+        "DamageBonusPierce": {
+            "label": "Combat - Damage Bonus Table - Pierce",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DamageBonusPierce]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "2.00,0.75,0.75,0.35,1.00,0.50,0.05,1.50"
+        },
+        "DamageBonusSiege": {
+            "label": "Combat - Damage Bonus Table - Siege",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DamageBonusSiege]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.00,0.50,1.25,1.50,1.00,0.75,0.05,1.00"
+        },
+        "DamageBonusSpells": {
+            "label": "Combat - Damage Bonus Table - Spells",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DamageBonusSpells]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.00,1.00,1.00,1.00,1.00,0.70,0.05,1.00"
+        },
+        "DarkSummoningCluster": {
+            "label": "Gameplay - Dark Summoning Clustering",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DarkSummoningCluster]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "Dawn": {
+            "label": "Time - Dawn",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DayHours": {
+            "label": "Time - Hours Per Day",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DayLength": {
+            "label": "Time - Real seconds per game day",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DayLength]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "300.0"
+        },
+        "DecayTime": {
+            "label": "Decay Time (sec) - Flesh",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DefendDeflection": {
+            "label": "Gameplay - Defend Can Deflect",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DefendDeflection]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DefenseArmor": {
+            "label": "Combat - Armor Damage Reduction Multiplier",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DefenseArmor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.06"
+        },
+        "DepCheckAlias": {
+            "label": "Gameplay - Dependencies Check Ability Data ID",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DepCheckAlias]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DependencyOr": {
+            "label": "Techtree - Dependency Equivalents - Tier 9 Hall",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DisplayBuildingStatus": {
+            "label": "Building Status Display",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DisplayBuildingStatus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DisplayEnemyInventory": {
+            "label": "Enemy Inventory Display",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DisplayEnemyInventory]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DissipateTime": {
+            "label": "Decay Time (sec) - Hero Dissipation",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DrainGivesBonusLife": {
+            "label": "Gameplay - Drain Gives Bonus Life",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DrainGivesBonusLife]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DrainGivesBonusMana": {
+            "label": "Gameplay - Drain Gives Bonus Mana",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DrainGivesBonusMana]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DrainTransfersLife": {
+            "label": "Gameplay - Drain Transfers Life",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DrainTransfersLife]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DrainTransfersMana": {
+            "label": "Gameplay - Drain Transfers Mana",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DrainTransfersMana]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DrainUsesEtheralBonus": {
+            "label": "Gameplay - Drain Uses Etheral Bonus",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.DrainUsesEtheralBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "DropItemRange": {
+            "label": "Inventory - Drop Item Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.DropItemRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100"
+        },
+        "Dusk": {
+            "label": "Time - Dusk",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "DyingRevealRadius": {
+            "label": "Fog Reveal Radius - Dying Unit",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "EffectDeathTime": {
+            "label": "Decay Time (sec) - Effects",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "EnsnareIsMagic": {
+            "label": "Gameplay - Ensnare Checks Magic Immunity",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.EnsnareIsMagic]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "EtherealDamageBonus": {
+            "label": "Combat - Damage Bonus Table - Ethereal",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.EtherealDamageBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.40,1.00,1.00,1.40,1.00,1.40,1.00"
+        },
+        "EtherealDamageBonusAlly": {
+            "label": "Gameplay - Ethereal Damage Bonus Ally",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.EtherealDamageBonusAlly]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "EtherealHealBonus": {
+            "label": "Spells - Ethereal Heal Bonus",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.EtherealHealBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.4"
+        },
+        "FlyingHeroesBestowAuras": {
+            "label": "Gameplay - Flying Heroes Bestow Auras",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.FlyingHeroesBestowAuras]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "FogFlashTime": {
+            "label": "Decay Time (sec) - Fog of War Flash",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "FoggedAttackRevealRadius": {
+            "label": "Fog Reveal Radius - Attacking Unit",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.FoggedAttackRevealRadius]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "200.0"
+        },
+        "FollowItemRange": {
+            "label": "Follow Range - Items",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "FollowRange": {
+            "label": "Follow Range - Units",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.FollowRange]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.0"
+        },
+        "FoodCeiling": {
+            "label": "Food Limit",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "FrostAttackSpeedDecrease": {
+            "label": "Spells - Frost Attack Speed Reduction",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.FrostAttackSpeedDecrease]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.2"
+        },
+        "FrostMoveSpeedDecrease": {
+            "label": "Spells - Frost Movement Speed Reduction",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.FrostMoveSpeedDecrease]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.3"
+        },
+        "GiveItemRange": {
+            "label": "Inventory - Give Item Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GiveItemRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "150"
+        },
+        "GlobalExperience": {
+            "label": "Hero XP - Global Distribution",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.GlobalExperience]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "GoldMineMaxGold": {
+            "label": "Gold Mine - Maximum Gold",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "GoldMineOwnDuration": {
+            "label": "Gold Mine - Ownership Time Buffer (sec)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "GrantHeroXP": {
+            "label": "Hero XP Gained - Hero, Table",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantHeroXP]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100,120,160,220,300"
+        },
+        "GrantHeroXPFormulaA": {
+            "label": "Hero XP Gained - Hero, Previous Value Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantHeroXPFormulaA]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "GrantHeroXPFormulaB": {
+            "label": "Hero XP Gained - Hero, Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantHeroXPFormulaB]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "GrantHeroXPFormulaC": {
+            "label": "Hero XP Gained - Hero, Constant Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantHeroXPFormulaC]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100"
+        },
+        "GrantNormalXP": {
+            "label": "Hero XP Gained - Normal, Table",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantNormalXP]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "25"
+        },
+        "GrantNormalXPFormulaA": {
+            "label": "Hero XP Gained - Normal, Previous Value Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantNormalXPFormulaA]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "GrantNormalXPFormulaB": {
+            "label": "Hero XP Gained - Normal, Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.GrantNormalXPFormulaB]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "5"
+        },
+        "GrantNormalXPFormulaC": {
+            "label": "Hero XP Gained - Normal, Constant Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.GrantNormalXPFormulaC]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "6.0"
+        },
+        "GuardDistance": {
+            "label": "Creeps - Guard Distance",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.GuardDistance]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "600.0"
+        },
+        "GuardReturnTime": {
+            "label": "Creeps - Guard Return Time (sec)",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.GuardReturnTime]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "3.0"
+        },
+        "HeroAbilityLevelSkip": {
+            "label": "Hero Abilities Level Skip (Default)",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroAbilityLevelSkip]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "2"
+        },
+        "HeroAwakenLifeFactor": {
+            "label": "Hero Awaken - Life Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroAwakenLifeFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "HeroAwakenManaFactor": {
+            "label": "Hero Awaken - Mana Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroAwakenManaFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "HeroAwakenManaStart": {
+            "label": "Hero Awaken - Use Starting Mana",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroAwakenManaStart]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "HeroExpRange": {
+            "label": "Hero Maximum XP Gain Range",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroExpRange]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.0"
+        },
+        "HeroFactorXP": {
+            "label": "Hero XP Gained - Creep Reduction Table",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroFactorXP]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100,100,100,100,100"
+        },
+        "HeroMaxAwakenCostGold": {
+            "label": "Hero Maximum Awaken Cost - Gold",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroMaxAwakenCostGold]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1400"
+        },
+        "HeroMaxAwakenCostLumber": {
+            "label": "Hero Maximum Awaken Cost - Lumber",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroMaxAwakenCostLumber]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "350"
+        },
+        "HeroMaxReviveCostGold": {
+            "label": "Hero Maximum Revive Cost - Gold",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroMaxReviveCostGold]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "700"
+        },
+        "HeroMaxReviveCostLumber": {
+            "label": "Hero Maximum Revive Cost - Lumber",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroMaxReviveCostLumber]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "HeroMaxReviveTime": {
+            "label": "Hero Maximum Revive Cost - Time",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroMaxReviveTime]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "150"
+        },
+        "HeroReviveLifeFactor": {
+            "label": "Hero Revive - Life Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.HeroReviveLifeFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "HeroReviveManaFactor": {
+            "label": "Hero Revive - Mana Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroReviveManaFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "HeroReviveManaStart": {
+            "label": "Hero Revive - Use Starting Mana",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.HeroReviveManaStart]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "IllusionsBestowAuras": {
+            "label": "Gameplay - Illusions Bestow Auras",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.IllusionsBestowAuras]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsCanRestoreLife": {
+            "label": "Gameplay - Illusions Can Restore Life",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsCanRestoreLife]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsCanRestoreMana": {
+            "label": "Gameplay - Illusions Can Restore Mana",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsCanRestoreMana]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsGetAttackBonus": {
+            "label": "Gameplay - Illusions Get Attack Bonuses",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsGetAttackBonus]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsGetAttackSpeedBonus": {
+            "label": "Gameplay - Illusions Get Attack Speed Bonuses",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsGetAttackSpeedBonus]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsGetAutocast": {
+            "label": "Gameplay - Illusions Are Autocast Targets",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsGetAutocast]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "IllusionsGetDefenseBonus": {
+            "label": "Gameplay - Illusions Get Defense Bonuses",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsGetDefenseBonus]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IllusionsGetMoveSpeedBonus": {
+            "label": "Gameplay - Illusions Get Move Speed Bonuses",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.IllusionsGetMoveSpeedBonus]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "IntManaBonus": {
+            "label": "Hero Attributes - Mana Point Bonus per Intelligence Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.IntManaBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "13.0"
+        },
+        "IntRegenBonus": {
+            "label": "Hero Attributes - Mana Regen. Bonus per Intelligence Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.IntRegenBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.04"
+        },
+        "InvisSpeed": {
+            "label": "Unit Visibility Change Rate",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "InvisibleUnitsBestowAuras": {
+            "label": "Gameplay - Invisible Units Bestow Auras",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.InvisibleUnitsBestowAuras]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "InvulnSummonDispelDamage": {
+            "label": "Gameplay - Invulnerable Summonables Take Dispel Damage",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.InvulnSummonDispelDamage]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "ItemSaleAggroRange": {
+            "label": "Gameplay - Item Sale Creep Aggro Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ItemSaleAggroRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "LowGoldAmount": {
+            "label": "Gold Mine - Low Gold Amount",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "MagicImmunesResistDamage": {
+            "label": "Gameplay - Magic Immunes Resist Damage",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MagicImmunesResistDamage]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "MagicImmunesResistLeech": {
+            "label": "Gameplay - Magic Immunes Resist Leech",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MagicImmunesResistLeech]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "MagicImmunesResistThorns": {
+            "label": "Gameplay - Magic Immunes Resist Thorns",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MagicImmunesResistThorns]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "MagicImmunesResistUltimates": {
+            "label": "Gameplay - Magic Immunes Resist Ultimates",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MagicImmunesResistUltimates]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "MassTeleportCluster": {
+            "label": "Gameplay - Mass Teleport Clustering",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MassTeleportCluster]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "MaxBldgSpeed": {
+            "label": "Movement - Building Speed - Maximum",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MaxBldgSpeed]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "400"
+        },
+        "MaxCollisionRadius": {
+            "label": "Collision - Maximum Radius",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "MaxGuardDistance": {
+            "label": "Creeps - Guard Return Distance",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MaxGuardDistance]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "600.0"
+        },
+        "MaxHeroLevel": {
+            "label": "Hero Maximum Level",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MaxHeroLevel]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "25"
+        },
+        "MaxLevelHeroesDrainExp": {
+            "label": "Hero XP - Max Level Heroes Drain XP",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MaxLevelHeroesDrainExp]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "MaxUnitLevel": {
+            "label": "Unit Maximum Level",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MaxUnitLevel]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "25"
+        },
+        "MaxUnitSpeed": {
+            "label": "Movement - Unit Speed - Maximum",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MaxUnitSpeed]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "522.0"
+        },
+        "MinBldgSpeed": {
+            "label": "Movement - Building Speed - Minimum",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MinBldgSpeed]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "25"
+        },
+        "MinUnitSpeed": {
+            "label": "Movement - Unit Speed - Minimum",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MinUnitSpeed]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100.0"
+        },
+        "MissDamageReduction": {
+            "label": "Combat - Missed Attacks Damage Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MissDamageReduction]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.5"
+        },
+        "MorphAlternateDisable": {
+            "label": "Gameplay - Morphing Disables Alternate Abilities",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MorphAlternateDisable]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "MorphLandClosest": {
+            "label": "Gameplay - Morphing Flyers Land At Closest Position",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.MorphLandClosest]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "MoveSpeedBonusesStack": {
+            "label": "Gameplay - Move Speed Bonuses Stack",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.MoveSpeedBonusesStack]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "Name": {
+            "label": "Techtree - Dependency Equivalents Text - Tier 9 Hall",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "NeedHeroXP": {
+            "label": "Hero XP Required - Table",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.NeedHeroXP]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "200,500,900,1400,2000,2600,3200,4400,5400,6000,8200,9000,10400,11900,13500,15200,17000,18900,20900,23000,25200,27500,29900,32400"
+        },
+        "NeedHeroXPFormulaA": {
+            "label": "Hero XP Required - Previous Value Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.NeedHeroXPFormulaA]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "NeedHeroXPFormulaB": {
+            "label": "Hero XP Required - Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.NeedHeroXPFormulaB]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "100"
+        },
+        "NeedHeroXPFormulaC": {
+            "label": "Hero XP Required - Constant Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.NeedHeroXPFormulaC]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "NeutralUseNotifyRadius": {
+            "label": "Creeps - Radius to Notice Neutral Building Use",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "PawnItemRange": {
+            "label": "Inventory - Sell Item Range",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.PawnItemRange]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "150.0"
+        },
+        "PawnItemRate": {
+            "label": "Inventory - Sell Item Return Rate",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.PawnItemRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.50"
+        },
+        "PickupItemRange": {
+            "label": "Inventory - Pick Up Item Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.PickupItemRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "150"
+        },
+        "PolymorphedUnitsBestowAuras": {
+            "label": "Gameplay - Polymorphed Units Bestow Auras",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.PolymorphedUnitsBestowAuras]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "RallyZOffset": {
+            "label": "Rally Point - Z Offset",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "ReactionDelay": {
+            "label": "Reaction Delay (sec) - Maximum",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "RelativeUpgradeCost": {
+            "label": "Gameplay - Use Relative Upgrade Costs",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.RelativeUpgradeCost]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "ResearchRefundRate": {
+            "label": "Cancel Refund Factor - Research",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ResearchRefundRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "ReviveBaseFactor": {
+            "label": "Hero Revive Cost - Gold Constant Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.ReviveBaseFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.3"
+        },
+        "ReviveBaseLumberFactor": {
+            "label": "Hero Revive Cost - Lumber Constant Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ReviveBaseLumberFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "ReviveLevelFactor": {
+            "label": "Hero Revive Cost - Gold Level Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.ReviveLevelFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.0"
+        },
+        "ReviveLumberLevelFactor": {
+            "label": "Hero Revive Cost - Lumber Level Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ReviveLumberLevelFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "ReviveMaxFactor": {
+            "label": "Hero Revive Cost - Maximum Gold/Lumber Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.ReviveMaxFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.0"
+        },
+        "ReviveMaxTimeFactor": {
+            "label": "Hero Revive Cost - Maximum Time Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.ReviveMaxTimeFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "4.5"
+        },
+        "ReviveRefundRate": {
+            "label": "Cancel Refund Factor - Hero Revival",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.ReviveRefundRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "ReviveTimeFactor": {
+            "label": "Hero Revive Cost - Time Level Factor",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.ReviveTimeFactor]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.1"
+        },
+        "RootAngle": {
+            "label": "Building Facing Angle, Rooted (degrees)",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "ScaledAnimTime": {
+            "label": "Animation Time Scale",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "SpellCastRangeBuffer": {
+            "label": "Spells - Target Motion Allowance",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "StrAttackBonus": {
+            "label": "Hero Attributes - Attack Bonus per Primary Att. Point",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.StrAttackBonus]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "StrHitPointBonus": {
+            "label": "Hero Attributes - Hit Point Bonus per Strength Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.StrHitPointBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "19.0"
+        },
+        "StrRegenBonus": {
+            "label": "Hero Attributes - HP Regen. Bonus per Strength Point",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.StrRegenBonus]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.03"
+        },
+        "StructureDecayTime": {
+            "label": "Decay Time (sec) - Structures",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "StructureFollowRange": {
+            "label": "Follow Range - Structures",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "SummonedKillFactor": {
+            "label": "Hero XP Gained - Summoned Unit Factor",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.SummonedKillFactor]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.5"
+        },
+        "TownPortalCluster": {
+            "label": "Gameplay - Town Portal Clustering",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.TownPortalCluster]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1"
+        },
+        "TradingIncLarge": {
+            "label": "Ally Trading Increment - Control Click",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.TradingIncLarge]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "TradingIncSmall": {
+            "label": "Ally Trading Increment - Normal Click",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.TradingIncSmall]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "TrainRefundRate": {
+            "label": "Cancel Refund Factor - Unit Training",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.TrainRefundRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "1.0"
+        },
+        "UnitSaleAggroRange": {
+            "label": "Gameplay - Unit Sale Creep Aggro Range",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.UnitSaleAggroRange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "600"
+        },
+        "UpgradeDamageRefundPenalty": {
+            "label": "Gameplay - Upgrade Damage Refund Penalty",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.UpgradeDamageRefundPenalty]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "UpgradeInProgressIdChange": {
+            "label": null,
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.UpgradeInProgressIdChange]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "UpgradeRefundRate": {
+            "label": "Cancel Refund Factor - Building Upgrade",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.UpgradeRefundRate]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0.75"
+        },
+        "UpkeepGoldTax": {
+            "label": "Upkeep - Gold Tax Rates",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "UpkeepLumberTax": {
+            "label": "Upkeep - Lumber Tax Rates",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        },
+        "UpkeepUsage": {
+            "label": "Upkeep - Food Levels",
+            "origin": "map (war3mapMisc)",
+            "source": "maps/6.83se/extracted-data/tables/misc.json [Misc.UpkeepUsage]",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "10000,10000,10000,10000,10000,10000,10000,10000"
+        },
+        "WebIsMagic": {
+            "label": "Gameplay - Web Checks Magic Immunity",
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "source": "S-014 MiscGame.txt [Misc.WebIsMagic]",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "value": "0"
+        },
+        "XPFactor": {
+            "label": "Hero XP Gained - Tier 9 Bonus Factors",
+            "origin": "absent",
+            "source": null,
+            "status": "NOT_AVAILABLE",
+            "value": null
+        }
+    },
+    "game_version_id": "6.83se",
+    "meta": {
+        "engine_default_keys": 101,
+        "map_keys": 60,
+        "purpose": "Every gameplay constant with its value for this version and where the value comes from."
+    }
+}

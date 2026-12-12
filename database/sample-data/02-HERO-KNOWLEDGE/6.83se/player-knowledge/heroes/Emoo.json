@@ -1,0 +1,1958 @@
+{
+    "record_type": "phase5_player_hero_knowledge",
+    "schema": "v2 (planning/schema-methodology-v2-amendments.md)",
+    "game_version_id": "6.83se",
+    "hero_id": "Emoo",
+    "hero_name": "Enchantress",
+    "alternate_names": [
+        {
+            "claim_id": "HK-Emoo-NAME-01",
+            "value": [
+                "Aiushtha",
+                "Bambi"
+            ],
+            "value_state": "PRESENT",
+            "knowledge_status": "VERIFIED",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/proper_names",
+                    "source_type": "MAP_DATA",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Proper names stored in unit data.",
+                    "line_group": "IMPL",
+                    "independence_note": "map data"
+                }
+            ],
+            "reasoning": "",
+            "limitations": "",
+            "conflicts": []
+        }
+    ],
+    "primary_attribute": {
+        "claim_id": "HK-Emoo-ATTR-01",
+        "value": "pkg:02-HERO-KNOWLEDGE/6.83se/heroes.json#Emoo/stats",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/stats",
+                "source_type": "MAP_DATA",
+                "evidence_label": "MAP_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Primary attribute {'value': 'INT', 'evidence_class': 'EXTRACTED_FACT', 'status': 'VERIFIED (stored value)', 'source': 'heroes/6.78c-ai-1.4e/hero-roster.json -> raw_stats.UnitBalance.Primary (from Units\\\\UnitBalance.slk)'}.",
+                "line_group": "IMPL",
+                "independence_note": "map data"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "attack_type": {
+        "claim_id": "HK-Emoo-ATK-01",
+        "value": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Emoo/inputs/attack",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-4/6.78c-ai-1.4e/hero-derived-stats.json#Emoo",
+                "source_type": "PHASE4_MECHANICS",
+                "evidence_label": "SCRIPT_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Attack range and type from unit data.",
+                "line_group": "IMPL",
+                "independence_note": "Phase 4 stats"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "base_stats_ref": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Emoo",
+    "ai_role_class": {
+        "value": null,
+        "note": "6.83se has no computer players; 6.78c AI role not carried."
+    },
+    "primary_roles": [
+        {
+            "claim_id": "HK-Emoo-ROLE1-01",
+            "value": "Jungler",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-093",
+                    "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "Jungler",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community: 打野型.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": [],
+            "role_evidence": "C"
+        },
+        {
+            "claim_id": "HK-Emoo-ROLE1-02",
+            "value": "Ganker",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-093",
+                    "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "Ganker",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community: early/mid ganker.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": [],
+            "role_evidence": "C"
+        },
+        {
+            "claim_id": "HK-Emoo-ROLE1-03",
+            "value": "Carry",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-093",
+                    "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "Carry",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community: late carry type.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": [],
+            "role_evidence": "C"
+        }
+    ],
+    "primary_roles_status": "PROVISIONAL",
+    "primary_roles_note": "Page describes several play styles.",
+    "secondary_roles": [
+        {
+            "claim_id": "HK-Emoo-ROLE2-01",
+            "value": "Nuker",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from this record's ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived; not an independent line"
+                }
+            ],
+            "reasoning": "Impetus A34.",
+            "limitations": "",
+            "conflicts": [],
+            "role_evidence": "M"
+        }
+    ],
+    "rejected_roles": [],
+    "position_tendency": {
+        "claim_id": "HK-Emoo-POS-01",
+        "value": "UNKNOWN",
+        "value_state": "PRESENT",
+        "knowledge_status": "UNKNOWN",
+        "knowledge_kind": "INTERPRETATION",
+        "evidence": [],
+        "reasoning": "",
+        "limitations": "No DotA 1 source states a farm-priority tendency in context; not a fixed identity.",
+        "conflicts": []
+    },
+    "abilities": [
+        {
+            "ability_id": "A0DX",
+            "ability_name": "Enchant",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DX",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DX",
+            "ability_type": {
+                "claim_id": "HK-Emoo-A0DX.TYPE-01",
+                "value": {
+                    "activation": "active",
+                    "target": "unit",
+                    "ultimate": false
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DX/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[Aeth] (added/cast by the handler, lines [38130])",
+                        "source_type": "MAP_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "CTRL:banish(self) (sub-ability Aeth (Aeth, added))",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base Aslo, targs air,enemies,ground,nonancient,organic, levels 4, required level 1",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base Aslo, targs air,enemies,ground,nonancient,organic, levels 4, required level 1",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-Emoo-A0DX.DMG-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-Emoo-A0DX.SI-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "Not established for this ability.",
+                "conflicts": []
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DX",
+            "control": {
+                "claim_id": "HK-Emoo-A0DX.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['CTRL:banish(self)'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-Emoo-A0DX.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-Emoo-A0DX.SLOW-01",
+                "value": "slows enemy heroes",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A0DX].code = Aslo",
+                        "source_type": "MAP_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "SLOW:slow (base Aslo)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base Aslo",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base Aslo",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DX/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: slows enemy heroes",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "IMPL and DESC agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-Emoo-A0DX.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-Emoo-A0DX.HEAL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-Emoo-A0DX.BUFF-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-Emoo-A0DX.SUMM-01",
+                "value": "takes control of a creep",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DX/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: takes control of a creep",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "Description line only; implementation not confirmed in the scan.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-Emoo-A0DX.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DX",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-Emoo-A0DX.USE-01",
+                "value": "Jungle with enchanted creeps.",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-093",
+                        "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Jungle with enchanted creeps.",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DX/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "SLOW:slow"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A0DX]",
+                    "targs1": "air,enemies,ground,nonancient,organic"
+                },
+                "B": {
+                    "base": "Aslo",
+                    "carrier": false
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "P28",
+                            10618,
+                            10620
+                        ],
+                        [
+                            "T0D",
+                            38120,
+                            38136
+                        ],
+                        [
+                            "T1D",
+                            38109,
+                            38119
+                        ],
+                        [
+                            "T5D",
+                            38137,
+                            38142
+                        ],
+                        [
+                            "TLD",
+                            38106,
+                            38108
+                        ]
+                    ],
+                    "primitives": 1,
+                    "sub_abilities": [
+                        "Aeth:Aeth",
+                        "A12G:Asph"
+                    ],
+                    "damage_records": [],
+                    "scan": "phase-5/player-knowledge/work/packs/Emoo.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "A01B",
+            "ability_name": "Nature's Attendants",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A01B",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A01B",
+            "ability_type": {
+                "claim_id": "HK-Emoo-A01B.TYPE-01",
+                "value": {
+                    "activation": "active",
+                    "target": "none",
+                    "ultimate": false
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A01B/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base AUls, targs _, levels 4, required level 1",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base AUls, targs _, levels 4, required level 1",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-Emoo-A01B.DMG-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "Damage is dealt by the engine base or an engine sub-ability; its attack/damage type is not documented.",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-Emoo-A01B.SI-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "Not established for this ability.",
+                "conflicts": []
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A01B",
+            "control": {
+                "claim_id": "HK-Emoo-A01B.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-Emoo-A01B.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-Emoo-A01B.SLOW-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-Emoo-A01B.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-Emoo-A01B.HEAL-01",
+                "value": "wisps heal nearby allies",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A01B].code = AUls",
+                        "source_type": "MAP_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "HEAL:drain (base AUls)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 38169",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "HEAL? (line 38169)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base AUls (locust swarm, heals)",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base AUls (locust swarm, heals)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A01B/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: wisps heal nearby allies",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "IMPL and DESC agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-Emoo-A01B.BUFF-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-Emoo-A01B.SUMM-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-Emoo-A01B.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A01B",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['DMG:locust'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-Emoo-A01B.USE-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers its use.",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A01B/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "HEAL:heal"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A01B]",
+                    "targs1": "_"
+                },
+                "B": {
+                    "base": "AUls",
+                    "carrier": false
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "T2D",
+                            38149,
+                            38151
+                        ],
+                        [
+                            "T_D",
+                            38152,
+                            38176
+                        ],
+                        [
+                            "U4D",
+                            38177,
+                            38187
+                        ],
+                        [
+                            "U7D",
+                            38188,
+                            38212
+                        ],
+                        [
+                            "U8D",
+                            38213,
+                            38218
+                        ],
+                        [
+                            "ji",
+                            11954,
+                            11956
+                        ]
+                    ],
+                    "primitives": 1,
+                    "sub_abilities": [],
+                    "damage_records": [],
+                    "scan": "phase-5/player-knowledge/work/packs/Emoo.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "A0DW",
+            "ability_name": "Untouchable",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DW",
+            "version_state": "CHANGED",
+            "changed": [
+                "tooltip"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        },
+        {
+            "ability_id": "A0DY",
+            "ability_name": "Impetus",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DY",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DY",
+            "ability_type": {
+                "claim_id": "HK-Emoo-A0DY.TYPE-01",
+                "value": {
+                    "activation": "autocast",
+                    "target": "attack",
+                    "ultimate": true
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DY/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base AEpa, targs air,enemies,ground,organic, levels 3, required level 6",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base AEpa, targs air,enemies,ground,organic, levels 3, required level 6",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-Emoo-A0DY.DMG-01",
+                "value": "magical (Hero + MAGIC, category A34)",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 38245",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Damage call category A34",
+                        "line_group": "IMPL",
+                        "independence_note": "script"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.78c-ai-1.4e/mechanics-knowledge-claims.json#K-C03",
+                        "source_type": "PHASE4_MECHANICS",
+                        "evidence_label": "PARTIALLY_VERIFIED",
+                        "version_applicability": "NOT_STATED",
+                        "description": "Phase 4 K-C03/K-C04: what the category does (built on external engine documentation and reimplementations).",
+                        "line_group": "EXTERNAL",
+                        "independence_note": "Phase 4 knowledge claim; its sources are outside the map. Cap applies."
+                    }
+                ],
+                "reasoning": "Script damage category.",
+                "limitations": "Not reduced by armor (K-C03); passes spell immunity K-C08 (PROVISIONAL).",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-Emoo-A0DY.SI-01",
+                "value": "damage passes spell immunity",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.78c-ai-1.4e/mechanics-knowledge-claims.json#K-C08",
+                        "source_type": "PHASE4_MECHANICS",
+                        "evidence_label": "PARTIALLY_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "K-C08 PROVISIONAL.",
+                        "line_group": "IMPL",
+                        "independence_note": "cap"
+                    }
+                ],
+                "reasoning": "",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A0DY",
+            "control": {
+                "claim_id": "HK-Emoo-A0DY.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-Emoo-A0DY.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-Emoo-A0DY.SLOW-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['SLOW:cold arrows'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-Emoo-A0DY.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-Emoo-A0DY.HEAL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-Emoo-A0DY.BUFF-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-Emoo-A0DY.SUMM-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-Emoo-A0DY.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A0DY",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['DMG', 'DMG:A34', 'DMG:orb'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-Emoo-A0DY.USE-01",
+                "value": "Damage grows with distance.",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-093",
+                        "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Damage grows with distance.",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Emoo/abilities/A0DY/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "DMG"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A0DY]",
+                    "targs1": "air,enemies,ground,organic"
+                },
+                "B": {
+                    "base": "AEpa",
+                    "carrier": false
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "CI7",
+                            6166,
+                            6168
+                        ],
+                        [
+                            "HKG",
+                            80525,
+                            80528
+                        ],
+                        [
+                            "HOG",
+                            80529,
+                            80634
+                        ],
+                        [
+                            "Sn",
+                            38272,
+                            38287
+                        ],
+                        [
+                            "U9D",
+                            38225,
+                            38227
+                        ],
+                        [
+                            "UDD",
+                            38228,
+                            38235
+                        ],
+                        [
+                            "UED",
+                            38236,
+                            38250
+                        ],
+                        [
+                            "UGD",
+                            38251,
+                            38271
+                        ],
+                        [
+                            "UHD",
+                            38288,
+                            38299
+                        ],
+                        [
+                            "UID",
+                            38300,
+                            38305
+                        ]
+                    ],
+                    "primitives": 0,
+                    "sub_abilities": [
+                        "A1C0:Abrf",
+                        "A09V:AEpa",
+                        "AHfa:AHfa",
+                        "A0OI:AEpa",
+                        "A026:AHca",
+                        "A1WB:AEpa",
+                        "A0LZ:AEpa",
+                        "A0QN:AEpa"
+                    ],
+                    "damage_records": [
+                        38245
+                    ],
+                    "scan": "phase-5/player-knowledge/work/packs/Emoo.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "Aamk",
+            "ability_name": "Attribute Bonus",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#Aamk",
+            "version_state": "UNCHANGED",
+            "note": "Unchanged since 6.78c; the 6.78c player record had no entry for this ability."
+        }
+    ],
+    "capability_summary": {
+        "physical_damage_reliance": {
+            "claim_id": "HK-Emoo-CAP.PHYS-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "magical_damage": {
+            "claim_id": "HK-Emoo-CAP.MAG-01",
+            "value": "high",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-Emoo-A0DW.*",
+                "HK-Emoo-A0DX.*",
+                "HK-Emoo-A01B.*",
+                "HK-Emoo-A0DY.*"
+            ]
+        },
+        "pure_other_damage": {
+            "claim_id": "HK-Emoo-CAP.PURE-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "disable_control": {
+            "claim_id": "HK-Emoo-CAP.CTRL-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "slow_silence": {
+            "claim_id": "HK-Emoo-CAP.SLOW-01",
+            "value": "high",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-Emoo-A0DW.*",
+                "HK-Emoo-A0DX.*",
+                "HK-Emoo-A01B.*",
+                "HK-Emoo-A0DY.*"
+            ]
+        },
+        "escape_mobility": {
+            "claim_id": "HK-Emoo-CAP.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "healing_sustain": {
+            "claim_id": "HK-Emoo-CAP.HEAL-01",
+            "value": "high",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-Emoo-A0DW.*",
+                "HK-Emoo-A0DX.*",
+                "HK-Emoo-A01B.*",
+                "HK-Emoo-A0DY.*"
+            ]
+        },
+        "buffs_debuffs": {
+            "claim_id": "HK-Emoo-CAP.BUFF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "summoning": {
+            "claim_id": "HK-Emoo-CAP.SUMM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "pushing": {
+            "claim_id": "HK-Emoo-CAP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        }
+    },
+    "strengths_weaknesses": {
+        "offensive_strengths": [
+            {
+                "claim_id": "HK-Emoo-STR.OFF-01",
+                "value": "Ranged burst",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-093",
+                        "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Ranged burst",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Derived from this record's ability claims.",
+                        "line_group": "DERIVED",
+                        "independence_note": "derived; not an independent line"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "defensive_strengths": [
+            {
+                "claim_id": "HK-Emoo-STR.DEF-01",
+                "value": "Healing; attackers slowed",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-093",
+                        "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Healing; attackers slowed",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "claims HK-Emoo-A0DW.*, HK-Emoo-A0DX.*, HK-Emoo-A01B.*, HK-Emoo-A0DY.*",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Derived from this record's ability claims.",
+                        "line_group": "DERIVED",
+                        "independence_note": "derived; not an independent line"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "mobility_escape": {
+            "claim_id": "HK-Emoo-STR.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "farming_capability": {
+            "claim_id": "HK-Emoo-STR.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "team_fight_contribution": {
+            "claim_id": "HK-Emoo-STR.TF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "weaknesses": [
+            {
+                "claim_id": "HK-Emoo-WEAK-01",
+                "value": "Fragile; weak to nukes",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-093",
+                        "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Fragile; weak to nukes",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "vulnerabilities": []
+    },
+    "game_phase": {
+        "early": {
+            "effectiveness": {
+                "claim_id": "HK-Emoo-PH.E-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Emoo-PH.E-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Emoo-PH.E-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "mid": {
+            "effectiveness": {
+                "claim_id": "HK-Emoo-PH.M-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Emoo-PH.M-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Emoo-PH.M-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "late": {
+            "effectiveness": {
+                "claim_id": "HK-Emoo-PH.L-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Emoo-PH.L-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Emoo-PH.L-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        }
+    },
+    "gameplay": {
+        "lane_suitability": {
+            "claim_id": "HK-Emoo-GP.LANE-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "farming": {
+            "claim_id": "HK-Emoo-GP.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "ganking": {
+            "claim_id": "HK-Emoo-GP.GANK-01",
+            "value": "strong after level 6",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-093",
+                    "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "strong after level 6",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community source(s) and/or this record's map facts.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": []
+        },
+        "team_fight": {
+            "claim_id": "HK-Emoo-GP.TF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "pushing": {
+            "claim_id": "HK-Emoo-GP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "jungling": {
+            "claim_id": "HK-Emoo-GP.JUNG-01",
+            "value": "jungle start",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-093",
+                    "location": "http://dota.17173.com/hero/as.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "jungle start",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community source(s) and/or this record's map facts.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": []
+        },
+        "initiation": {
+            "claim_id": "HK-Emoo-GP.INIT-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        }
+    },
+    "matchup": {
+        "natural_advantages": [],
+        "natural_disadvantages": [],
+        "threat_categories": {
+            "claim_id": "HK-Emoo-MU.THR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "countered_by": {
+            "claim_id": "HK-Emoo-MU.CTR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        }
+    },
+    "metadata": {
+        "record_version": "v2-2",
+        "researched_on": "2026-12-10",
+        "reviewed_on": "2026-12-10 (automated checks + wave report)",
+        "sources_used": [
+            "S-093"
+        ],
+        "open_issues": [],
+        "earlier_phase5_leads": "Support (PROV), Pusher (PROV), Jungler (PROV), Babysitter (PROV) - comparison only, not evidence",
+        "line_counting": "v2 M-A1 independence groups",
+        "extraction": {
+            "tool": "extract_capabilities 1.2",
+            "reviewed": "full (researcher decisions in decisions/)"
+        },
+        "review": "overall review r1: in-map tips added (map_tips) and used to fill UNKNOWN gameplay/phase fields by keyword"
+    },
+    "map_tips": [
+        {
+            "claim_id": "HK-Emoo-TIP-01",
+            "value": "Enchant can be used on neutral creeps, meaning Enchantress can fight and use neutral creeps to engage enemy heroes effectively.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Emoo, tip 1)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-Emoo-TIP-02",
+            "value": "Nature's Attendants heals in an area AOE, so make sure you're far from creeps if you only want to heal yourself.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Emoo, tip 2)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-Emoo-TIP-04",
+            "value": "Impetus deals negligible damage at short range; switch to normal attacks if your target gets close to save mana.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Emoo, tip 4)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-Emoo-TIP-05",
+            "value": "Impetus deals pure damage, making it a great tool against heroes with a lot of resistance because it is not reduced.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Emoo, tip 5)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        }
+    ],
+    "needs_recheck": {
+        "value": true,
+        "changed_abilities": [
+            {
+                "ability_id": "A0DW",
+                "status": "CHANGED"
+            }
+        ],
+        "stats_changed": [
+            "stats.def",
+            "stats.nsight",
+            "stats.spd"
+        ],
+        "applies_to": "hero-level community claims (roles, capability summary, strengths/weaknesses, game phase, gameplay, matchup)",
+        "note": "These claims come from DotA 1 community sources that are not tied to a map build; they were written before or around 6.78c."
+    },
+    "inheritance": {
+        "from_version": "6.78c-ai-1.4e",
+        "hero_diff_status": "CHANGED",
+        "kit": "CHANGED",
+        "decided": "owner request 2026-12-11 (diff-based inheritance)"
+    }
+}

@@ -1,0 +1,656 @@
+{
+    "game_version_id": "6.83se",
+    "meta": {
+        "purpose": "Worked examples: base hero stats at levels [1, 6, 11, 16, 25] from stored values and F-01..F-07, F-13. No items, no skills, no Attribute Bonus.",
+        "evidence_class": "INFERENCE (formula applied to stored values)",
+        "status": "UNVERIFIED (dota.dll may change runtime behaviour, Q7)",
+        "armor_status": "UNVERIFIED (F-05 shape not confirmed)",
+        "assumptions": [
+            "A-1",
+            "A-2",
+            "A-3"
+        ],
+        "constants_used": {
+            "StrHitPointBonus": "19.0",
+            "IntManaBonus": "13.0",
+            "StrRegenBonus": "0.03",
+            "IntRegenBonus": "0.04",
+            "AgiDefenseBase": "-1.0",
+            "AgiDefenseBonus": "0.14",
+            "AgiAttackSpeedBonus": "0.01",
+            "StrAttackBonus": "1.0",
+            "DefenseArmor": "0.06"
+        },
+        "not_usable": "UnitBalance realHP / realM / realdef are inherited editor columns; they do not match any formula for any hero (checked) and are not used."
+    },
+    "heroes": [
+        {
+            "hero_id": "H00I",
+            "name": "Geomancer",
+            "primary": "AGI",
+            "inputs": {
+                "stats": {
+                    "STR": 23,
+                    "AGI": 23,
+                    "INT": 20,
+                    "STRplus": 1.6,
+                    "AGIplus": 1.9,
+                    "INTplus": 1.6,
+                    "HP": 150,
+                    "regenHP": 0.25,
+                    "regenMana": 0.01,
+                    "def": 2
+                },
+                "manaN": null,
+                "attack": {
+                    "dmgplus1": 15,
+                    "dice1": 1,
+                    "sides1": 7,
+                    "cool1": 1.7,
+                    "dmgpt1": 0.38,
+                    "backSw1": 0.6,
+                    "rangeN1": 128,
+                    "atkType1": "hero"
+                },
+                "source": "phase-2-3/6.83se/heroes/hero-knowledge.json [H00I]; maps/6.83se/extracted-data/tables/slk_UnitBalance.json [H00I.manaN]"
+            },
+            "flags": {
+                "relies_on_blank_manaN_as_0": true,
+                "armor_relies_on_blank_def": false
+            },
+            "levels": [
+                {
+                    "level": 1,
+                    "attributes_raw": {
+                        "STR": 23.0,
+                        "AGI": 23.0,
+                        "INT": 20.0
+                    },
+                    "attributes_used": {
+                        "STR": 23,
+                        "AGI": 23,
+                        "INT": 20
+                    },
+                    "max_hp": 587.0,
+                    "max_mana": 260.0,
+                    "hp_regen": 0.94,
+                    "mana_regen": 0.81,
+                    "armor": 4.22,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 39.0,
+                    "damage_max": 45.0,
+                    "ias_from_agility": 0.23,
+                    "attack_cooldown_s": 1.382,
+                    "attacks_per_second": 0.724
+                },
+                {
+                    "level": 6,
+                    "attributes_raw": {
+                        "STR": 31.0,
+                        "AGI": 32.5,
+                        "INT": 28.0
+                    },
+                    "attributes_used": {
+                        "STR": 31,
+                        "AGI": 32,
+                        "INT": 28
+                    },
+                    "max_hp": 739.0,
+                    "max_mana": 364.0,
+                    "hp_regen": 1.18,
+                    "mana_regen": 1.13,
+                    "armor": 5.48,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 48.0,
+                    "damage_max": 54.0,
+                    "ias_from_agility": 0.32,
+                    "attack_cooldown_s": 1.288,
+                    "attacks_per_second": 0.776
+                },
+                {
+                    "level": 11,
+                    "attributes_raw": {
+                        "STR": 39.0,
+                        "AGI": 42.0,
+                        "INT": 36.0
+                    },
+                    "attributes_used": {
+                        "STR": 39,
+                        "AGI": 42,
+                        "INT": 36
+                    },
+                    "max_hp": 891.0,
+                    "max_mana": 468.0,
+                    "hp_regen": 1.42,
+                    "mana_regen": 1.45,
+                    "armor": 6.88,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 58.0,
+                    "damage_max": 64.0,
+                    "ias_from_agility": 0.42,
+                    "attack_cooldown_s": 1.197,
+                    "attacks_per_second": 0.835
+                },
+                {
+                    "level": 16,
+                    "attributes_raw": {
+                        "STR": 47.0,
+                        "AGI": 51.5,
+                        "INT": 44.0
+                    },
+                    "attributes_used": {
+                        "STR": 47,
+                        "AGI": 51,
+                        "INT": 44
+                    },
+                    "max_hp": 1043.0,
+                    "max_mana": 572.0,
+                    "hp_regen": 1.66,
+                    "mana_regen": 1.77,
+                    "armor": 8.14,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 67.0,
+                    "damage_max": 73.0,
+                    "ias_from_agility": 0.51,
+                    "attack_cooldown_s": 1.126,
+                    "attacks_per_second": 0.888
+                },
+                {
+                    "level": 25,
+                    "attributes_raw": {
+                        "STR": 61.4,
+                        "AGI": 68.6,
+                        "INT": 58.4
+                    },
+                    "attributes_used": {
+                        "STR": 61,
+                        "AGI": 68,
+                        "INT": 58
+                    },
+                    "max_hp": 1309.0,
+                    "max_mana": 754.0,
+                    "hp_regen": 2.08,
+                    "mana_regen": 2.33,
+                    "armor": 10.52,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 84.0,
+                    "damage_max": 90.0,
+                    "ias_from_agility": 0.68,
+                    "attack_cooldown_s": 1.012,
+                    "attacks_per_second": 0.988
+                }
+            ]
+        },
+        {
+            "hero_id": "Emoo",
+            "name": "Enchantress",
+            "primary": "INT",
+            "inputs": {
+                "stats": {
+                    "STR": 16,
+                    "AGI": 19,
+                    "INT": 16,
+                    "STRplus": 1,
+                    "AGIplus": 1.8,
+                    "INTplus": 2.8,
+                    "HP": 150,
+                    "regenHP": 0.25,
+                    "regenMana": 0.01,
+                    "def": -1
+                },
+                "manaN": null,
+                "attack": {
+                    "dmgplus1": 29,
+                    "dice1": 2,
+                    "sides1": 6,
+                    "cool1": 1.7,
+                    "dmgpt1": 0.3,
+                    "backSw1": 0.7,
+                    "rangeN1": 550,
+                    "atkType1": "hero"
+                },
+                "source": "phase-2-3/6.83se/heroes/hero-knowledge.json [Emoo]; maps/6.83se/extracted-data/tables/slk_UnitBalance.json [Emoo.manaN]"
+            },
+            "flags": {
+                "relies_on_blank_manaN_as_0": true,
+                "armor_relies_on_blank_def": false
+            },
+            "levels": [
+                {
+                    "level": 1,
+                    "attributes_raw": {
+                        "STR": 16,
+                        "AGI": 19.0,
+                        "INT": 16.0
+                    },
+                    "attributes_used": {
+                        "STR": 16,
+                        "AGI": 19,
+                        "INT": 16
+                    },
+                    "max_hp": 454.0,
+                    "max_mana": 208.0,
+                    "hp_regen": 0.73,
+                    "mana_regen": 0.65,
+                    "armor": 0.66,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 47.0,
+                    "damage_max": 57.0,
+                    "ias_from_agility": 0.19,
+                    "attack_cooldown_s": 1.429,
+                    "attacks_per_second": 0.7
+                },
+                {
+                    "level": 6,
+                    "attributes_raw": {
+                        "STR": 21,
+                        "AGI": 28.0,
+                        "INT": 30.0
+                    },
+                    "attributes_used": {
+                        "STR": 21,
+                        "AGI": 28,
+                        "INT": 30
+                    },
+                    "max_hp": 549.0,
+                    "max_mana": 390.0,
+                    "hp_regen": 0.88,
+                    "mana_regen": 1.21,
+                    "armor": 1.92,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 61.0,
+                    "damage_max": 71.0,
+                    "ias_from_agility": 0.28,
+                    "attack_cooldown_s": 1.328,
+                    "attacks_per_second": 0.753
+                },
+                {
+                    "level": 11,
+                    "attributes_raw": {
+                        "STR": 26,
+                        "AGI": 37.0,
+                        "INT": 44.0
+                    },
+                    "attributes_used": {
+                        "STR": 26,
+                        "AGI": 37,
+                        "INT": 44
+                    },
+                    "max_hp": 644.0,
+                    "max_mana": 572.0,
+                    "hp_regen": 1.03,
+                    "mana_regen": 1.77,
+                    "armor": 3.18,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 75.0,
+                    "damage_max": 85.0,
+                    "ias_from_agility": 0.37,
+                    "attack_cooldown_s": 1.241,
+                    "attacks_per_second": 0.806
+                },
+                {
+                    "level": 16,
+                    "attributes_raw": {
+                        "STR": 31,
+                        "AGI": 46.0,
+                        "INT": 58.0
+                    },
+                    "attributes_used": {
+                        "STR": 31,
+                        "AGI": 46,
+                        "INT": 58
+                    },
+                    "max_hp": 739.0,
+                    "max_mana": 754.0,
+                    "hp_regen": 1.18,
+                    "mana_regen": 2.33,
+                    "armor": 4.44,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 89.0,
+                    "damage_max": 99.0,
+                    "ias_from_agility": 0.46,
+                    "attack_cooldown_s": 1.164,
+                    "attacks_per_second": 0.859
+                },
+                {
+                    "level": 25,
+                    "attributes_raw": {
+                        "STR": 40,
+                        "AGI": 62.2,
+                        "INT": 83.2
+                    },
+                    "attributes_used": {
+                        "STR": 40,
+                        "AGI": 62,
+                        "INT": 83
+                    },
+                    "max_hp": 910.0,
+                    "max_mana": 1079.0,
+                    "hp_regen": 1.45,
+                    "mana_regen": 3.33,
+                    "armor": 6.68,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 114.0,
+                    "damage_max": 124.0,
+                    "ias_from_agility": 0.62,
+                    "attack_cooldown_s": 1.049,
+                    "attacks_per_second": 0.953
+                }
+            ]
+        },
+        {
+            "hero_id": "H000",
+            "name": "Centaur Warchief",
+            "primary": "STR",
+            "inputs": {
+                "stats": {
+                    "STR": 23,
+                    "AGI": 15,
+                    "INT": 15,
+                    "STRplus": 3.8,
+                    "AGIplus": 2,
+                    "INTplus": 1.6,
+                    "HP": 150,
+                    "regenHP": 0.25,
+                    "regenMana": 0.01,
+                    "def": 2
+                },
+                "manaN": null,
+                "attack": {
+                    "dmgplus1": 30,
+                    "dice1": 2,
+                    "sides1": 2,
+                    "cool1": 1.7,
+                    "dmgpt1": 0.3,
+                    "backSw1": 0.3,
+                    "rangeN1": 128,
+                    "atkType1": "hero"
+                },
+                "source": "phase-2-3/6.83se/heroes/hero-knowledge.json [H000]; maps/6.83se/extracted-data/tables/slk_UnitBalance.json [H000.manaN]"
+            },
+            "flags": {
+                "relies_on_blank_manaN_as_0": true,
+                "armor_relies_on_blank_def": false
+            },
+            "levels": [
+                {
+                    "level": 1,
+                    "attributes_raw": {
+                        "STR": 23.0,
+                        "AGI": 15,
+                        "INT": 15.0
+                    },
+                    "attributes_used": {
+                        "STR": 23,
+                        "AGI": 15,
+                        "INT": 15
+                    },
+                    "max_hp": 587.0,
+                    "max_mana": 195.0,
+                    "hp_regen": 0.94,
+                    "mana_regen": 0.61,
+                    "armor": 3.1,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 55.0,
+                    "damage_max": 57.0,
+                    "ias_from_agility": 0.15,
+                    "attack_cooldown_s": 1.478,
+                    "attacks_per_second": 0.676
+                },
+                {
+                    "level": 6,
+                    "attributes_raw": {
+                        "STR": 42.0,
+                        "AGI": 25,
+                        "INT": 23.0
+                    },
+                    "attributes_used": {
+                        "STR": 42,
+                        "AGI": 25,
+                        "INT": 23
+                    },
+                    "max_hp": 948.0,
+                    "max_mana": 299.0,
+                    "hp_regen": 1.51,
+                    "mana_regen": 0.93,
+                    "armor": 4.5,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 74.0,
+                    "damage_max": 76.0,
+                    "ias_from_agility": 0.25,
+                    "attack_cooldown_s": 1.36,
+                    "attacks_per_second": 0.735
+                },
+                {
+                    "level": 11,
+                    "attributes_raw": {
+                        "STR": 61.0,
+                        "AGI": 35,
+                        "INT": 31.0
+                    },
+                    "attributes_used": {
+                        "STR": 61,
+                        "AGI": 35,
+                        "INT": 31
+                    },
+                    "max_hp": 1309.0,
+                    "max_mana": 403.0,
+                    "hp_regen": 2.08,
+                    "mana_regen": 1.25,
+                    "armor": 5.9,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 93.0,
+                    "damage_max": 95.0,
+                    "ias_from_agility": 0.35,
+                    "attack_cooldown_s": 1.259,
+                    "attacks_per_second": 0.794
+                },
+                {
+                    "level": 16,
+                    "attributes_raw": {
+                        "STR": 80.0,
+                        "AGI": 45,
+                        "INT": 39.0
+                    },
+                    "attributes_used": {
+                        "STR": 80,
+                        "AGI": 45,
+                        "INT": 39
+                    },
+                    "max_hp": 1670.0,
+                    "max_mana": 507.0,
+                    "hp_regen": 2.65,
+                    "mana_regen": 1.57,
+                    "armor": 7.3,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 112.0,
+                    "damage_max": 114.0,
+                    "ias_from_agility": 0.45,
+                    "attack_cooldown_s": 1.172,
+                    "attacks_per_second": 0.853
+                },
+                {
+                    "level": 25,
+                    "attributes_raw": {
+                        "STR": 114.2,
+                        "AGI": 63,
+                        "INT": 53.4
+                    },
+                    "attributes_used": {
+                        "STR": 114,
+                        "AGI": 63,
+                        "INT": 53
+                    },
+                    "max_hp": 2316.0,
+                    "max_mana": 689.0,
+                    "hp_regen": 3.67,
+                    "mana_regen": 2.13,
+                    "armor": 9.82,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 146.0,
+                    "damage_max": 148.0,
+                    "ias_from_agility": 0.63,
+                    "attack_cooldown_s": 1.043,
+                    "attacks_per_second": 0.959
+                }
+            ]
+        },
+        {
+            "hero_id": "Ofar",
+            "name": "Tidehunter",
+            "primary": "STR",
+            "inputs": {
+                "stats": {
+                    "STR": 22,
+                    "AGI": 15,
+                    "INT": 16,
+                    "STRplus": 3,
+                    "AGIplus": 1.5,
+                    "INTplus": 1.7,
+                    "HP": 150,
+                    "regenHP": 0.25,
+                    "regenMana": 0.01,
+                    "def": 2
+                },
+                "manaN": null,
+                "attack": {
+                    "dmgplus1": 23,
+                    "dice1": 2,
+                    "sides1": 4,
+                    "cool1": 1.7,
+                    "dmgpt1": 0.6,
+                    "backSw1": 0.56,
+                    "rangeN1": 128,
+                    "atkType1": "hero"
+                },
+                "source": "phase-2-3/6.83se/heroes/hero-knowledge.json [Ofar]; maps/6.83se/extracted-data/tables/slk_UnitBalance.json [Ofar.manaN]"
+            },
+            "flags": {
+                "relies_on_blank_manaN_as_0": true,
+                "armor_relies_on_blank_def": false
+            },
+            "levels": [
+                {
+                    "level": 1,
+                    "attributes_raw": {
+                        "STR": 22,
+                        "AGI": 15.0,
+                        "INT": 16.0
+                    },
+                    "attributes_used": {
+                        "STR": 22,
+                        "AGI": 15,
+                        "INT": 16
+                    },
+                    "max_hp": 568.0,
+                    "max_mana": 208.0,
+                    "hp_regen": 0.91,
+                    "mana_regen": 0.65,
+                    "armor": 3.1,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 47.0,
+                    "damage_max": 53.0,
+                    "ias_from_agility": 0.15,
+                    "attack_cooldown_s": 1.478,
+                    "attacks_per_second": 0.676
+                },
+                {
+                    "level": 6,
+                    "attributes_raw": {
+                        "STR": 37,
+                        "AGI": 22.5,
+                        "INT": 24.5
+                    },
+                    "attributes_used": {
+                        "STR": 37,
+                        "AGI": 22,
+                        "INT": 24
+                    },
+                    "max_hp": 853.0,
+                    "max_mana": 312.0,
+                    "hp_regen": 1.36,
+                    "mana_regen": 0.97,
+                    "armor": 4.08,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 62.0,
+                    "damage_max": 68.0,
+                    "ias_from_agility": 0.22,
+                    "attack_cooldown_s": 1.393,
+                    "attacks_per_second": 0.718
+                },
+                {
+                    "level": 11,
+                    "attributes_raw": {
+                        "STR": 52,
+                        "AGI": 30.0,
+                        "INT": 33.0
+                    },
+                    "attributes_used": {
+                        "STR": 52,
+                        "AGI": 30,
+                        "INT": 33
+                    },
+                    "max_hp": 1138.0,
+                    "max_mana": 429.0,
+                    "hp_regen": 1.81,
+                    "mana_regen": 1.33,
+                    "armor": 5.2,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 77.0,
+                    "damage_max": 83.0,
+                    "ias_from_agility": 0.3,
+                    "attack_cooldown_s": 1.308,
+                    "attacks_per_second": 0.765
+                },
+                {
+                    "level": 16,
+                    "attributes_raw": {
+                        "STR": 67,
+                        "AGI": 37.5,
+                        "INT": 41.5
+                    },
+                    "attributes_used": {
+                        "STR": 67,
+                        "AGI": 37,
+                        "INT": 41
+                    },
+                    "max_hp": 1423.0,
+                    "max_mana": 533.0,
+                    "hp_regen": 2.26,
+                    "mana_regen": 1.65,
+                    "armor": 6.18,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 92.0,
+                    "damage_max": 98.0,
+                    "ias_from_agility": 0.37,
+                    "attack_cooldown_s": 1.241,
+                    "attacks_per_second": 0.806
+                },
+                {
+                    "level": 25,
+                    "attributes_raw": {
+                        "STR": 94,
+                        "AGI": 51.0,
+                        "INT": 56.8
+                    },
+                    "attributes_used": {
+                        "STR": 94,
+                        "AGI": 51,
+                        "INT": 56
+                    },
+                    "max_hp": 1936.0,
+                    "max_mana": 728.0,
+                    "hp_regen": 3.07,
+                    "mana_regen": 2.25,
+                    "armor": 8.14,
+                    "armor_if_blank_def_is_0": null,
+                    "damage_min": 119.0,
+                    "damage_max": 125.0,
+                    "ias_from_agility": 0.51,
+                    "attack_cooldown_s": 1.126,
+                    "attacks_per_second": 0.888
+                }
+            ]
+        }
+    ]
+}

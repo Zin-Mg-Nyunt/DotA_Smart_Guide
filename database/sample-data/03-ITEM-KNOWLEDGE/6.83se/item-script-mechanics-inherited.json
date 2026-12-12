@@ -1,0 +1,873 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Item script mechanics inherited from 6.78c (see inheritance blocks).",
+    "skipped": {
+        "NOT_IN_6.83se_SET": 21,
+        "CHANGED_abilities": 23,
+        "CHANGED_abilities+stats": 13,
+        "NEW": 4,
+        "CHANGED_stats": 5
+    },
+    "items": {
+        "I000": {
+            "item_id": "I000",
+            "name": "Aghanim's Scepter",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0AY",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I05J": {
+            "item_id": "I05J",
+            "name": "Animal Courier",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "SCRIPT_HANDLED",
+                "stated_rules": [],
+                "handlers": [
+                    {
+                        "function": "A79",
+                        "line": 26042,
+                        "kind": "spell_effect_check",
+                        "rawcode": "A0B6"
+                    }
+                ],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I05J",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I0BJ": {
+            "item_id": "I0BJ",
+            "name": "Assault Cuirass",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0BJ",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I043": {
+            "item_id": "I043",
+            "name": "Belt of Giant Strength",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I043",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I0FZ": {
+            "item_id": "I0FZ",
+            "name": "Black King Bar",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0FZ",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I08O": {
+            "item_id": "I08O",
+            "name": "Blade Mail",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "SCRIPT_HANDLED",
+                "stated_rules": [],
+                "handlers": [
+                    {
+                        "function": "CXG",
+                        "line": 102077,
+                        "kind": "spell_effect_check",
+                        "rawcode": "A15W"
+                    }
+                ],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I08O",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I044": {
+            "item_id": "I044",
+            "name": "Blade of Alacrity",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I044",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I02R": {
+            "item_id": "I02R",
+            "name": "Boots of Elvenskin",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I02R",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I02O": {
+            "item_id": "I02O",
+            "name": "Boots of Speed",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I02O",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I046": {
+            "item_id": "I046",
+            "name": "Broadsword",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I046",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I047": {
+            "item_id": "I047",
+            "name": "Chainmail",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I047",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I02Y": {
+            "item_id": "I02Y",
+            "name": "Circlet of Nobility",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I02Y",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I048": {
+            "item_id": "I048",
+            "name": "Claymore",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I048",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I02P": {
+            "item_id": "I02P",
+            "name": "Gloves of Haste",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I02P",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I063": {
+            "item_id": "I063",
+            "name": "Headdress of Rejuvenation",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I063",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I0A9": {
+            "item_id": "I0A9",
+            "name": "Heart of Tarrasque",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [
+                    {
+                        "theme": "melee / ranged difference",
+                        "text": "Adds 40 strength, 300 hit points, and regenerates 2% hit points per second while out of combat for 6 seconds (4 for melee)"
+                    }
+                ],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0A9",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04F": {
+            "item_id": "I04F",
+            "name": "Hyperstone",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04F",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04G": {
+            "item_id": "I04G",
+            "name": "Ironwood Branch",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04G",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04K": {
+            "item_id": "I04K",
+            "name": "Mask of Death",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04K",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04L": {
+            "item_id": "I04L",
+            "name": "Messerschmidt's Reaver",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04L",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04M": {
+            "item_id": "I04M",
+            "name": "Mithril Hammer",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04M",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04N": {
+            "item_id": "I04N",
+            "name": "Mystic Staff",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04N",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I066": {
+            "item_id": "I066",
+            "name": "Nathrezim Buckler",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I066",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04O": {
+            "item_id": "I04O",
+            "name": "Ogre Axe",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04O",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I062": {
+            "item_id": "I062",
+            "name": "Perseverance",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I062",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04Q": {
+            "item_id": "I04Q",
+            "name": "Plate Mail",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [
+                    {
+                        "theme": "drops on death",
+                        "text": "Avoid dropping on feet"
+                    }
+                ],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04Q",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04R": {
+            "item_id": "I04R",
+            "name": "Point Booster",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04R",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04T": {
+            "item_id": "I04T",
+            "name": "Ring of Health",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04T",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04V": {
+            "item_id": "I04V",
+            "name": "Ring of Regeneration",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04V",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04W": {
+            "item_id": "I04W",
+            "name": "Robe of the Magi",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04W",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04X": {
+            "item_id": "I04X",
+            "name": "Sacred Relic",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04X",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04Y": {
+            "item_id": "I04Y",
+            "name": "Slippers of Agility",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04Y",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I04Z": {
+            "item_id": "I04Z",
+            "name": "Sobi Mask",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I04Z",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I0LL": {
+            "item_id": "I0LL",
+            "name": "Soul Ring",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "SCRIPT_HANDLED",
+                "stated_rules": [],
+                "handlers": [
+                    {
+                        "function": "E9H",
+                        "line": 103143,
+                        "kind": "spell_effect_check",
+                        "rawcode": "A1Q8"
+                    }
+                ],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0LL",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I050": {
+            "item_id": "I050",
+            "name": "Staff of Wizardry",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I050",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I051": {
+            "item_id": "I051",
+            "name": "Stout Shield",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I051",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I052": {
+            "item_id": "I052",
+            "name": "Ultimate Orb",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I052",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I053": {
+            "item_id": "I053",
+            "name": "Vitality Booster",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I053",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I0BG": {
+            "item_id": "I0BG",
+            "name": "Vladmir's Offering",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [
+                    {
+                        "theme": "lifesteal",
+                        "text": "Grants a +16% Lifesteal Aura (melee), +0.80 Brilliance Aura, a +5 Devotion Aura, +15% damage Aura and +2 HP Regeneration"
+                    },
+                    {
+                        "theme": "melee / ranged difference",
+                        "text": "Grants a +16% Lifesteal Aura (melee), +0.80 Brilliance Aura, a +5 Devotion Aura, +15% damage Aura and +2 HP Regeneration"
+                    }
+                ],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I0BG",
+                "allowed_because": "only gold cost / tooltip recipe text changed",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I054": {
+            "item_id": "I054",
+            "name": "Void Stone",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I054",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        "I06J": {
+            "item_id": "I06J",
+            "name": "Wraith Band",
+            "knowledge_status": "INHERITED",
+            "value": {
+                "behavior_classification": "NO_SCRIPT_HANDLER_FOUND",
+                "stated_rules": [],
+                "handlers": [],
+                "abilities_granted_by_script": [],
+                "manual_readings": []
+            },
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/item-script-mechanics.json#I06J",
+                "allowed_because": "item stored data unchanged",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        }
+    }
+}

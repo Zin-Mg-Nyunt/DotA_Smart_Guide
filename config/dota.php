@@ -11,8 +11,14 @@ return [
     'data_path' => str_starts_with($dataPath, DIRECTORY_SEPARATOR) ? $dataPath : base_path($dataPath),
 
     /*
-    | Supported map versions, keyed by version code. M2 moves this list into
-    | the game_versions table.
+    | Public folder that dota:import copies hero and item icons into. The
+    | icons are game art and are git-ignored.
+    */
+    'icons_path' => public_path('icons'),
+
+    /*
+    | Supported map versions, keyed by version code, in display order.
+    | dota:import writes them to the game_versions table.
     */
     'versions' => [
         '6.83se' => ['label' => '6.83se'],

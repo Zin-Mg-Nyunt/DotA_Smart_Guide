@@ -1,0 +1,1406 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Hero-mode profile layer. background = map lore text; aghanim_scepter = upgrade per hero; stat_profile = percentile ranks; kit_profile + data_highlights = facts for strengths/weaknesses. Every claim carries knowledge_status. 6.83se: game logic is in dota.dll (not read); kit facts are carried from 6.78c only for unchanged abilities, otherwise tooltip keywords (PROVISIONAL).",
+    "heroes": {
+        "H00I": {
+            "hero_id": "H00I",
+            "name": "Geomancer",
+            "background": {
+                "claim_id": "HP-H00I-LORE-01",
+                "value": "Originally worshipped by the pagan tribes of Germania and the black forests that encompassed it, Meepo is a mischievous spirit of the earth who enjoys burying his enemies alive in mountains of rock spikes, pinning them down into helplessness as he pummels them into submission with his mighty shovel. The most disturbing of the Geomancer's powers, however, is his ability to separate his being into multiple selves, each as powerful as the original and making him potentially four times the trouble for the unlucky who encounter him.",
+                "value_state": "PRESENT",
+                "knowledge_status": "VERIFIED",
+                "knowledge_kind": "MAP_TEXT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "research roster H00I profile.Ubertip (tavern tooltip)",
+                        "source_type": "MAP_TEXT",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "DESC"
+                    }
+                ],
+                "reasoning": "Lore text from the hero selection tooltip; verified as map text, not as game mechanics.",
+                "limitations": "Map flavour text; the stat lines of the same tooltip are left out (use stored stats).",
+                "conflicts": []
+            },
+            "aghanim_scepter": {
+                "claim_id": "HP-H00I-AGH-01",
+                "value": {
+                    "kind": "ABILITY_SWAP",
+                    "normal_ability_id": "A0MW",
+                    "normal_ability_name": "Divided We Stand",
+                    "scepter_ability_id": "A27C",
+                    "scepter_ability_name": "Divided We Stand",
+                    "tooltip_summary": "Adds an extra Geomancer and adds stat sharing.",
+                    "stored_value_changes": [
+                        {
+                            "level": 1,
+                            "changed": []
+                        },
+                        {
+                            "level": 2,
+                            "changed": []
+                        },
+                        {
+                            "level": 3,
+                            "changed": []
+                        }
+                    ],
+                    "scepter_tooltip_per_level": [
+                        "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Clones gain 100% of any extra attributes the primary has. Causes you to respawn 20% faster.",
+                        "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Clones gain 100% of any extra attributes the primary has. Causes you to respawn 20% faster.",
+                        "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Clones gain 100% of any extra attributes the primary has. Causes you to respawn 20% faster."
+                    ],
+                    "scepter_item_variant": "I0NX",
+                    "note": "The upgraded copy has the same stored values; the script applies the upgrade, so only the tooltip summary describes it."
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "MAP_TEXT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database A27D \"Aghanim Meepo\" (Engineering Upgrade ANeg, Data C-F \"old,new\")",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database A0MW vs A27C per_level",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "Swap ability exists but its stored values equal the normal ones; the effect comes from dota.dll.",
+                "limitations": "When the swap happens (pick-up, drop, Scepter variants per hero) is dota.dll behaviour and not in-game tested.",
+                "conflicts": []
+            },
+            "skill_upgrades": {
+                "claim_id": "HP-H00I-SKUP-01",
+                "value": [],
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "NOT_APPLICABLE",
+                "knowledge_kind": "STORED_VALUE",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg (Engineering Upgrade) abilities of this hero",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "One skill of the hero upgrades another skill per level (engine Engineering Upgrade); values are stored.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "kit_profile": {
+                "control": [
+                    {
+                        "ability_id": "A0NB",
+                        "ability_name": "Earthbind",
+                        "claim_id": "HK-H00I-A0NB.CTRL-01",
+                        "knowledge_status": "STRONGLY_SUPPORTED",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    }
+                ],
+                "slow": [
+                    {
+                        "ability_id": "A0N7",
+                        "ability_name": "Geostrike",
+                        "claim_id": "HK-H00I-A0N7.SLOW-01",
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    }
+                ],
+                "silence": [],
+                "mobility_escape": [
+                    {
+                        "ability_id": "A0N8",
+                        "ability_name": "Poof",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ],
+                "healing_sustain": [],
+                "summoning": [
+                    {
+                        "ability_id": "A0MW",
+                        "ability_name": "Divided We Stand",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ]
+            },
+            "stat_profile": {
+                "claim_id": "HP-H00I-STAT-01",
+                "value": [
+                    {
+                        "metric": "AGIplus",
+                        "label": "Agility gain",
+                        "level": null,
+                        "value": 1.9,
+                        "percentile_among_heroes": 49,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "INTplus",
+                        "label": "Intelligence gain",
+                        "level": null,
+                        "value": 1.6,
+                        "percentile_among_heroes": 18,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "STRplus",
+                        "label": "Strength gain",
+                        "level": null,
+                        "value": 1.6,
+                        "percentile_among_heroes": 12,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 1,
+                        "value": 4.22,
+                        "percentile_among_heroes": 72,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 16,
+                        "value": 8.14,
+                        "percentile_among_heroes": 57,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 25,
+                        "value": 10.52,
+                        "percentile_among_heroes": 56,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 1,
+                        "value": 0.724,
+                        "percentile_among_heroes": 81,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 16,
+                        "value": 0.888,
+                        "percentile_among_heroes": 59,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 25,
+                        "value": 0.988,
+                        "percentile_among_heroes": 57,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 1,
+                        "value": 42.0,
+                        "percentile_among_heroes": 9,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 16,
+                        "value": 70.0,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 25,
+                        "value": 87.0,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 1,
+                        "value": 0.94,
+                        "percentile_among_heroes": 66,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 16,
+                        "value": 1.66,
+                        "percentile_among_heroes": 32,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 25,
+                        "value": 2.08,
+                        "percentile_among_heroes": 23,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 1,
+                        "value": 587.0,
+                        "percentile_among_heroes": 74,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 16,
+                        "value": 1043.0,
+                        "percentile_among_heroes": 35,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 25,
+                        "value": 1309.0,
+                        "percentile_among_heroes": 24,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 1,
+                        "value": 260.0,
+                        "percentile_among_heroes": 57,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 16,
+                        "value": 572.0,
+                        "percentile_among_heroes": 37,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 25,
+                        "value": 754.0,
+                        "percentile_among_heroes": 29,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "rangeN1",
+                        "label": "Attack range",
+                        "level": null,
+                        "value": 128,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "value_state": "PRESENT",
+                "knowledge_status": "PARTIALLY_VERIFIED",
+                "knowledge_kind": "DERIVED_FROM_STORED_VALUES",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#H00I",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "Rank of each value among all 112 heroes (percentile). Inputs are stored values; the formulas are PARTIALLY_VERIFIED.",
+                "limitations": "Percentiles describe the numbers only; whether a high value is a strength in play depends on the hero.",
+                "conflicts": []
+            },
+            "data_highlights": {
+                "note": "Plain facts from stored values and map-fact ability claims, for the strengths/weaknesses panel. Label them \"from map data\". Community strengths and weaknesses are in player-knowledge records.",
+                "stat_extremes": [
+                    {
+                        "text": "Low attack damage (level 1)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low attack damage (level 16)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low attack damage (level 25)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low attack range",
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "kit_facts": [
+                    "Has disables: Earthbind",
+                    "Has mobility/escape: Poof",
+                    "Has summons: Divided We Stand"
+                ]
+            }
+        },
+        "Emoo": {
+            "hero_id": "Emoo",
+            "name": "Enchantress",
+            "background": {
+                "claim_id": "HP-Emoo-LORE-01",
+                "value": "Although all Dryads are Cenarius' daughters, Aiushtha is said to be his first and favorite. Because of her direct relation to him, she has borrowed much of his powers. This is demonstrated by her control over the shy Wisps which she uses to heal her allies, and her ability to bring an opponent under the will of the Sentinel. Preferring ranged combat to melee, she fashioned a spear that strikes with more force the further her target is away. Her agility is unmatched, and any opponent attempting to kill her will find she skips ahead of them with surprising ease.",
+                "value_state": "PRESENT",
+                "knowledge_status": "VERIFIED",
+                "knowledge_kind": "MAP_TEXT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "research roster Emoo profile.Ubertip (tavern tooltip)",
+                        "source_type": "MAP_TEXT",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "DESC"
+                    }
+                ],
+                "reasoning": "Lore text from the hero selection tooltip; verified as map text, not as game mechanics.",
+                "limitations": "Map flavour text; the stat lines of the same tooltip are left out (use stored stats).",
+                "conflicts": []
+            },
+            "aghanim_scepter": {
+                "claim_id": "HP-Emoo-AGH-01",
+                "value": {
+                    "kind": "ABILITY_SWAP",
+                    "normal_ability_id": "A0DY",
+                    "normal_ability_name": "Impetus",
+                    "scepter_ability_id": "A1WB",
+                    "scepter_ability_name": "Impetus",
+                    "tooltip_summary": "Increases attack range.",
+                    "stored_value_changes": [
+                        {
+                            "level": 1,
+                            "changed": {
+                                "Rng": {
+                                    "meaning": "Cast Range",
+                                    "normal": 550,
+                                    "scepter": 740
+                                }
+                            }
+                        },
+                        {
+                            "level": 2,
+                            "changed": {
+                                "Rng": {
+                                    "meaning": "Cast Range",
+                                    "normal": 550,
+                                    "scepter": 740
+                                }
+                            }
+                        },
+                        {
+                            "level": 3,
+                            "changed": {
+                                "Rng": {
+                                    "meaning": "Cast Range",
+                                    "normal": 550,
+                                    "scepter": 740
+                                }
+                            }
+                        }
+                    ],
+                    "scepter_tooltip_per_level": [
+                        "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 15% of the distance in damage. Damage type is pure.  \n\nCooldown:  0 \n\nOrb effects do not stack\nBuff placers do not stack",
+                        "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 20% of the distance in damage. Damage type is pure. \n\nCooldown:  0 \n\nOrb effects do not stack\nBuff placers do not stack",
+                        "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 25% of the distance in damage. Damage type is pure. \n\nCooldown:  0 \n\nOrb effects do not stack\nBuff placers do not stack",
+                        "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 16% of the distance in damage. Damage type is pure. \n\nCooldown:  none.\n\nOrb effects do not stack\nBuff placers do not stack"
+                    ],
+                    "scepter_item_variant": "I0MP"
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "VERIFIED",
+                "knowledge_kind": "STORED_VALUE",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database A1WC \"Aghanim Enchantress\" (Engineering Upgrade ANeg, Data C-F \"old,new\")",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database A0DY vs A1WB per_level",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "The map pairs the ability with an upgraded copy (Engineering Upgrade on the Aghanim item, or the script hero table (not available in 6.83se)); the scepter values are the stored values of the copy.",
+                "limitations": "When the swap happens (pick-up, drop, Scepter variants per hero) is dota.dll behaviour and not in-game tested.",
+                "conflicts": []
+            },
+            "skill_upgrades": {
+                "claim_id": "HP-Emoo-SKUP-01",
+                "value": [],
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "NOT_APPLICABLE",
+                "knowledge_kind": "STORED_VALUE",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg (Engineering Upgrade) abilities of this hero",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "One skill of the hero upgrades another skill per level (engine Engineering Upgrade); values are stored.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "kit_profile": {
+                "control": [],
+                "slow": [
+                    {
+                        "ability_id": "A0DX",
+                        "ability_name": "Enchant",
+                        "claim_id": "HK-Emoo-A0DX.SLOW-01",
+                        "knowledge_status": "STRONGLY_SUPPORTED",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    },
+                    {
+                        "ability_id": "A0DW",
+                        "ability_name": "Untouchable",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ],
+                "silence": [],
+                "mobility_escape": [],
+                "healing_sustain": [
+                    {
+                        "ability_id": "A01B",
+                        "ability_name": "Nature's Attendants",
+                        "claim_id": "HK-Emoo-A01B.HEAL-01",
+                        "knowledge_status": "STRONGLY_SUPPORTED",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    }
+                ],
+                "summoning": [
+                    {
+                        "ability_id": "A0DX",
+                        "ability_name": "Enchant",
+                        "claim_id": "HK-Emoo-A0DX.SUMM-01",
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    }
+                ]
+            },
+            "stat_profile": {
+                "claim_id": "HP-Emoo-STAT-01",
+                "value": [
+                    {
+                        "metric": "AGIplus",
+                        "label": "Agility gain",
+                        "level": null,
+                        "value": 1.8,
+                        "percentile_among_heroes": 44,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "INTplus",
+                        "label": "Intelligence gain",
+                        "level": null,
+                        "value": 2.8,
+                        "percentile_among_heroes": 81,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "STRplus",
+                        "label": "Strength gain",
+                        "level": null,
+                        "value": 1,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 1,
+                        "value": 0.66,
+                        "percentile_among_heroes": 10,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 16,
+                        "value": 4.44,
+                        "percentile_among_heroes": 11,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 25,
+                        "value": 6.68,
+                        "percentile_among_heroes": 17,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 1,
+                        "value": 0.7,
+                        "percentile_among_heroes": 57,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 16,
+                        "value": 0.859,
+                        "percentile_among_heroes": 48,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 25,
+                        "value": 0.953,
+                        "percentile_among_heroes": 45,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 1,
+                        "value": 52.0,
+                        "percentile_among_heroes": 57,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 16,
+                        "value": 94.0,
+                        "percentile_among_heroes": 59,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 25,
+                        "value": 119.0,
+                        "percentile_among_heroes": 59,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 1,
+                        "value": 0.73,
+                        "percentile_among_heroes": 6,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 16,
+                        "value": 1.18,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 25,
+                        "value": 1.45,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 1,
+                        "value": 454.0,
+                        "percentile_among_heroes": 8,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 16,
+                        "value": 739.0,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 25,
+                        "value": 910.0,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 1,
+                        "value": 208.0,
+                        "percentile_among_heroes": 22,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 16,
+                        "value": 754.0,
+                        "percentile_among_heroes": 66,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 25,
+                        "value": 1079.0,
+                        "percentile_among_heroes": 70,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "rangeN1",
+                        "label": "Attack range",
+                        "level": null,
+                        "value": 550,
+                        "percentile_among_heroes": 68,
+                        "band": "MID"
+                    }
+                ],
+                "value_state": "PRESENT",
+                "knowledge_status": "PARTIALLY_VERIFIED",
+                "knowledge_kind": "DERIVED_FROM_STORED_VALUES",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Emoo",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "Rank of each value among all 112 heroes (percentile). Inputs are stored values; the formulas are PARTIALLY_VERIFIED.",
+                "limitations": "Percentiles describe the numbers only; whether a high value is a strength in play depends on the hero.",
+                "conflicts": []
+            },
+            "data_highlights": {
+                "note": "Plain facts from stored values and map-fact ability claims, for the strengths/weaknesses panel. Label them \"from map data\". Community strengths and weaknesses are in player-knowledge records.",
+                "stat_extremes": [
+                    {
+                        "text": "Low strength gain",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low armor (level 1)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp regen (level 1)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp regen (level 16)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp regen (level 25)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp (level 1)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp (level 16)",
+                        "band": "BOTTOM_10"
+                    },
+                    {
+                        "text": "Low hp (level 25)",
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "kit_facts": [
+                    "Has healing/sustain: Nature's Attendants",
+                    "Has summons: Enchant",
+                    "No disable or silence in the kit",
+                    "No escape skill in the kit"
+                ]
+            }
+        },
+        "H000": {
+            "hero_id": "H000",
+            "name": "Centaur Warchief",
+            "background": {
+                "claim_id": "HP-H000-LORE-01",
+                "value": "Gifted with a tremendous body and an ever-growing fortitude, Bradwarden's courage is only matched by the size of his heart. Prophesized as a savior by the oracles of his tribe, Bradwarden is the living token of the allegiance of the centaurs to the Sentinel. He swings his axe with massive force, sometimes even hurting himself when doing so. The ground trembles every time he slams his hoof and his reflexes are impossible to surpass; allowing him to retaliate just after being attacked. Bradwarden is decided to fulfill his destiny, and he knows that the upcoming battle will become his ultimate challenge.",
+                "value_state": "PRESENT",
+                "knowledge_status": "VERIFIED",
+                "knowledge_kind": "MAP_TEXT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "research roster H000 profile.Ubertip (tavern tooltip)",
+                        "source_type": "MAP_TEXT",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "DESC"
+                    }
+                ],
+                "reasoning": "Lore text from the hero selection tooltip; verified as map text, not as game mechanics.",
+                "limitations": "Map flavour text; the stat lines of the same tooltip are left out (use stored stats).",
+                "conflicts": []
+            },
+            "aghanim_scepter": {
+                "claim_id": "HP-H000-AGH-01",
+                "value": {
+                    "kind": "NONE_FOUND"
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg abilities + ability tooltips + Aghanim item variants (6.83se)",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "No Engineering Upgrade, no \"Scepter Upgradeable\" tooltip line and no hero-specific Aghanim item names an upgrade for this hero.",
+                "limitations": "An upgrade done only inside dota.dll would be missed (not read, owner rule).",
+                "conflicts": []
+            },
+            "skill_upgrades": {
+                "claim_id": "HP-H000-SKUP-01",
+                "value": [],
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "NOT_APPLICABLE",
+                "knowledge_kind": "STORED_VALUE",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg (Engineering Upgrade) abilities of this hero",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "One skill of the hero upgrades another skill per level (engine Engineering Upgrade); values are stored.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "kit_profile": {
+                "control": [
+                    {
+                        "ability_id": "A00S",
+                        "ability_name": "Hoof Stomp",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ],
+                "slow": [
+                    {
+                        "ability_id": "A2O6",
+                        "ability_name": "Stampede",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ],
+                "silence": [],
+                "mobility_escape": [],
+                "healing_sustain": [],
+                "summoning": []
+            },
+            "stat_profile": {
+                "claim_id": "HP-H000-STAT-01",
+                "value": [
+                    {
+                        "metric": "AGIplus",
+                        "label": "Agility gain",
+                        "level": null,
+                        "value": 2,
+                        "percentile_among_heroes": 56,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "INTplus",
+                        "label": "Intelligence gain",
+                        "level": null,
+                        "value": 1.6,
+                        "percentile_among_heroes": 18,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "STRplus",
+                        "label": "Strength gain",
+                        "level": null,
+                        "value": 3.8,
+                        "percentile_among_heroes": 100,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 1,
+                        "value": 3.1,
+                        "percentile_among_heroes": 40,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 16,
+                        "value": 7.3,
+                        "percentile_among_heroes": 49,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 25,
+                        "value": 9.82,
+                        "percentile_among_heroes": 49,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 1,
+                        "value": 0.676,
+                        "percentile_among_heroes": 26,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 16,
+                        "value": 0.853,
+                        "percentile_among_heroes": 45,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 25,
+                        "value": 0.959,
+                        "percentile_among_heroes": 47,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 1,
+                        "value": 56.0,
+                        "percentile_among_heroes": 77,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 16,
+                        "value": 113.0,
+                        "percentile_among_heroes": 99,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 25,
+                        "value": 147.0,
+                        "percentile_among_heroes": 99,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 1,
+                        "value": 0.94,
+                        "percentile_among_heroes": 66,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 16,
+                        "value": 2.65,
+                        "percentile_among_heroes": 95,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 25,
+                        "value": 3.67,
+                        "percentile_among_heroes": 97,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 1,
+                        "value": 587.0,
+                        "percentile_among_heroes": 74,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 16,
+                        "value": 1670.0,
+                        "percentile_among_heroes": 99,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 25,
+                        "value": 2316.0,
+                        "percentile_among_heroes": 99,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 1,
+                        "value": 195.0,
+                        "percentile_among_heroes": 11,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 16,
+                        "value": 507.0,
+                        "percentile_among_heroes": 14,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 25,
+                        "value": 689.0,
+                        "percentile_among_heroes": 14,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "rangeN1",
+                        "label": "Attack range",
+                        "level": null,
+                        "value": 128,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "value_state": "PRESENT",
+                "knowledge_status": "PARTIALLY_VERIFIED",
+                "knowledge_kind": "DERIVED_FROM_STORED_VALUES",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#H000",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "Rank of each value among all 112 heroes (percentile). Inputs are stored values; the formulas are PARTIALLY_VERIFIED.",
+                "limitations": "Percentiles describe the numbers only; whether a high value is a strength in play depends on the hero.",
+                "conflicts": []
+            },
+            "data_highlights": {
+                "note": "Plain facts from stored values and map-fact ability claims, for the strengths/weaknesses panel. Label them \"from map data\". Community strengths and weaknesses are in player-knowledge records.",
+                "stat_extremes": [
+                    {
+                        "text": "High strength gain",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High attack damage (level 16)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High attack damage (level 25)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp regen (level 16)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp regen (level 25)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp (level 16)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp (level 25)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "Low attack range",
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "kit_facts": [
+                    "Has disables: Hoof Stomp",
+                    "No escape skill in the kit"
+                ]
+            }
+        },
+        "Ofar": {
+            "hero_id": "Ofar",
+            "name": "Tidehunter",
+            "background": {
+                "claim_id": "HP-Ofar-LORE-01",
+                "value": "Formerly considered by the Old Gods as an oeuvre of the cosmos, Leviathan was thrown into the watery abyss after an alleged connivance with the Titans whom they have fought against. Chained to an anchor and guarded by a virtually indomitable kraken, the Tidehunter had lain dormant in the unfathomable depths for eons until he finally mustered enough strength to break away. He killed his enslaver, took its shell as armor and the once loathed anchor became his weapon. Unforgiving and frigid as the sea, Leviathan had sworn to disembowel everyone who would dare disturb his much valued freedom as he knocks them out with ravaging force. The terror of the tides had come at last and all those who will try to stop him shall be swept away.",
+                "value_state": "PRESENT",
+                "knowledge_status": "VERIFIED",
+                "knowledge_kind": "MAP_TEXT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "research roster Ofar profile.Ubertip (tavern tooltip)",
+                        "source_type": "MAP_TEXT",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "DESC"
+                    }
+                ],
+                "reasoning": "Lore text from the hero selection tooltip; verified as map text, not as game mechanics.",
+                "limitations": "Map flavour text; the stat lines of the same tooltip are left out (use stored stats).",
+                "conflicts": []
+            },
+            "aghanim_scepter": {
+                "claim_id": "HP-Ofar-AGH-01",
+                "value": {
+                    "kind": "NONE_FOUND"
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg abilities + ability tooltips + Aghanim item variants (6.83se)",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "No Engineering Upgrade, no \"Scepter Upgradeable\" tooltip line and no hero-specific Aghanim item names an upgrade for this hero.",
+                "limitations": "An upgrade done only inside dota.dll would be missed (not read, owner rule).",
+                "conflicts": []
+            },
+            "skill_upgrades": {
+                "claim_id": "HP-Ofar-SKUP-01",
+                "value": [],
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "NOT_APPLICABLE",
+                "knowledge_kind": "STORED_VALUE",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "ability-database ANeg (Engineering Upgrade) abilities of this hero",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "One skill of the hero upgrades another skill per level (engine Engineering Upgrade); values are stored.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "kit_profile": {
+                "control": [
+                    {
+                        "ability_id": "A29I",
+                        "ability_name": "Ravage",
+                        "claim_id": null,
+                        "knowledge_status": "PROVISIONAL",
+                        "basis": "tooltip keyword (ability changed or new in 6.83se)"
+                    }
+                ],
+                "slow": [
+                    {
+                        "ability_id": "A046",
+                        "ability_name": "Gush",
+                        "claim_id": "HK-Ofar-A046.SLOW-01",
+                        "knowledge_status": "STRONGLY_SUPPORTED",
+                        "basis": "claim carried from 6.78c (ability unchanged)"
+                    }
+                ],
+                "silence": [],
+                "mobility_escape": [],
+                "healing_sustain": [],
+                "summoning": []
+            },
+            "stat_profile": {
+                "claim_id": "HP-Ofar-STAT-01",
+                "value": [
+                    {
+                        "metric": "AGIplus",
+                        "label": "Agility gain",
+                        "level": null,
+                        "value": 1.5,
+                        "percentile_among_heroes": 22,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "INTplus",
+                        "label": "Intelligence gain",
+                        "level": null,
+                        "value": 1.7,
+                        "percentile_among_heroes": 26,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "STRplus",
+                        "label": "Strength gain",
+                        "level": null,
+                        "value": 3,
+                        "percentile_among_heroes": 94,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 1,
+                        "value": 3.1,
+                        "percentile_among_heroes": 40,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 16,
+                        "value": 6.18,
+                        "percentile_among_heroes": 33,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "armor",
+                        "label": "Armor",
+                        "level": 25,
+                        "value": 8.14,
+                        "percentile_among_heroes": 36,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 1,
+                        "value": 0.676,
+                        "percentile_among_heroes": 26,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 16,
+                        "value": 0.806,
+                        "percentile_among_heroes": 23,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "attacks_per_second",
+                        "label": "Attack rate",
+                        "level": 25,
+                        "value": 0.888,
+                        "percentile_among_heroes": 23,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 1,
+                        "value": 50.0,
+                        "percentile_among_heroes": 41,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 16,
+                        "value": 95.0,
+                        "percentile_among_heroes": 63,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "damage_avg",
+                        "label": "Attack damage",
+                        "level": 25,
+                        "value": 122.0,
+                        "percentile_among_heroes": 69,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 1,
+                        "value": 0.91,
+                        "percentile_among_heroes": 56,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 16,
+                        "value": 2.26,
+                        "percentile_among_heroes": 88,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "hp_regen",
+                        "label": "HP regen",
+                        "level": 25,
+                        "value": 3.07,
+                        "percentile_among_heroes": 89,
+                        "band": "HIGH"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 1,
+                        "value": 568.0,
+                        "percentile_among_heroes": 64,
+                        "band": "MID"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 16,
+                        "value": 1423.0,
+                        "percentile_among_heroes": 93,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "max_hp",
+                        "label": "HP",
+                        "level": 25,
+                        "value": 1936.0,
+                        "percentile_among_heroes": 93,
+                        "band": "TOP_10"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 1,
+                        "value": 208.0,
+                        "percentile_among_heroes": 22,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 16,
+                        "value": 533.0,
+                        "percentile_among_heroes": 22,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "max_mana",
+                        "label": "Mana",
+                        "level": 25,
+                        "value": 728.0,
+                        "percentile_among_heroes": 22,
+                        "band": "LOW"
+                    },
+                    {
+                        "metric": "rangeN1",
+                        "label": "Attack range",
+                        "level": null,
+                        "value": 128,
+                        "percentile_among_heroes": 0,
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "value_state": "PRESENT",
+                "knowledge_status": "PARTIALLY_VERIFIED",
+                "knowledge_kind": "DERIVED_FROM_STORED_VALUES",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Ofar",
+                        "source_type": "OBJECT_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.83se",
+                        "line_group": "IMPL"
+                    }
+                ],
+                "reasoning": "Rank of each value among all 112 heroes (percentile). Inputs are stored values; the formulas are PARTIALLY_VERIFIED.",
+                "limitations": "Percentiles describe the numbers only; whether a high value is a strength in play depends on the hero.",
+                "conflicts": []
+            },
+            "data_highlights": {
+                "note": "Plain facts from stored values and map-fact ability claims, for the strengths/weaknesses panel. Label them \"from map data\". Community strengths and weaknesses are in player-knowledge records.",
+                "stat_extremes": [
+                    {
+                        "text": "High strength gain",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp (level 16)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "High hp (level 25)",
+                        "band": "TOP_10"
+                    },
+                    {
+                        "text": "Low attack range",
+                        "band": "BOTTOM_10"
+                    }
+                ],
+                "kit_facts": [
+                    "Has disables: Ravage",
+                    "No escape skill in the kit"
+                ]
+            }
+        }
+    }
+}

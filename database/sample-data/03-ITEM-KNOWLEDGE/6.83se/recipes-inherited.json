@@ -1,0 +1,765 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Recipes from the 6.78c script table inherited where the 6.83se recipe matches or was not parsed.",
+    "recipes": {
+        "I062": [
+            {
+                "result": "Perseverance",
+                "components": [
+                    {
+                        "name": "Ring of Health",
+                        "item_id_6.83se": "I04T",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Void Stone",
+                        "item_id_6.83se": "I054",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 18)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I063": [
+            {
+                "result": "Headdress of Rejuvenation",
+                "components": [
+                    {
+                        "name": "Ring of Regeneration",
+                        "item_id_6.83se": "I04V",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ironwood Branch",
+                        "item_id_6.83se": "I04G",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Headdress of Rejuvenation Recipe",
+                        "item_id_6.83se": "I05R",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 19)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I066": [
+            {
+                "result": "Nathrezim Buckler",
+                "components": [
+                    {
+                        "name": "Chainmail",
+                        "item_id_6.83se": "I047",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ironwood Branch",
+                        "item_id_6.83se": "I04G",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Nathrezim Buckler Recipe",
+                        "item_id_6.83se": "I05S",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 20)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I067": [
+            {
+                "result": "Ring of Basilius",
+                "components": [
+                    {
+                        "name": "Ring of Protection",
+                        "item_id_6.83se": "I04U",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Sobi Mask",
+                        "item_id_6.83se": "I04Z",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 21)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I06B": [
+            {
+                "result": "Boots of Travel",
+                "components": [
+                    {
+                        "name": "Boots of Speed",
+                        "item_id_6.83se": "I02O",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Boots of Travel Recipe",
+                        "item_id_6.83se": "I05T",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 22)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I06J": [
+            {
+                "result": "Wraith Band",
+                "components": [
+                    {
+                        "name": "Circlet of Nobility",
+                        "item_id_6.83se": "I02Y",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Slippers of Agility",
+                        "item_id_6.83se": "I04Y",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Wraith Band Recipe",
+                        "item_id_6.83se": "I05W",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 29)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I08O": [
+            {
+                "result": "Blade Mail",
+                "components": [
+                    {
+                        "name": "Broadsword",
+                        "item_id_6.83se": "I046",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Chainmail",
+                        "item_id_6.83se": "I047",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Robe of the Magi",
+                        "item_id_6.83se": "I04W",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 34)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I093": [
+            {
+                "result": "Mekansm",
+                "components": [
+                    {
+                        "name": "Headdress of Rejuvenation",
+                        "item_id_6.83se": "I063",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Nathrezim Buckler",
+                        "item_id_6.83se": "I066",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Mekansm Recipe",
+                        "item_id_6.83se": "I073",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 43)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I099": [
+            {
+                "result": "Battle Fury",
+                "components": [
+                    {
+                        "name": "Perseverance",
+                        "item_id_6.83se": "I062",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Broadsword",
+                        "item_id_6.83se": "I046",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Claymore",
+                        "item_id_6.83se": "I048",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 46)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0FZ": [
+            {
+                "result": "Black King Bar",
+                "components": [
+                    {
+                        "name": "Mithril Hammer",
+                        "item_id_6.83se": "I04M",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ogre Axe",
+                        "item_id_6.83se": "I04O",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Black King Bar Recipe",
+                        "item_id_6.83se": "I07X",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 48)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0A8": [
+            {
+                "result": "Radiance",
+                "components": [
+                    {
+                        "name": "Sacred Relic",
+                        "item_id_6.83se": "I04X",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Radiance Recipe",
+                        "item_id_6.83se": "I07F",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 63)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0A9": [
+            {
+                "result": "Heart of Tarrasque",
+                "components": [
+                    {
+                        "name": "Messerschmidt's Reaver",
+                        "item_id_6.83se": "I04L",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Vitality Booster",
+                        "item_id_6.83se": "I053",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Heart of Tarrasque Recipe",
+                        "item_id_6.83se": "I084",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 64)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I000": [
+            {
+                "result": "Aghanim's Scepter",
+                "components": [
+                    {
+                        "name": "Blade of Alacrity",
+                        "item_id_6.83se": "I044",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ogre Axe",
+                        "item_id_6.83se": "I04O",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Point Booster",
+                        "item_id_6.83se": "I04R",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Staff of Wizardry",
+                        "item_id_6.83se": "I050",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 71)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0AL": [
+            {
+                "result": "Guinsoo's Scythe of Vyse",
+                "components": [
+                    {
+                        "name": "Ultimate Orb",
+                        "item_id_6.83se": "I052",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Mystic Staff",
+                        "item_id_6.83se": "I04N",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Void Stone",
+                        "item_id_6.83se": "I054",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 73)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0BA": [
+            {
+                "result": "Vanguard",
+                "components": [
+                    {
+                        "name": "Vitality Booster",
+                        "item_id_6.83se": "I053",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Health",
+                        "item_id_6.83se": "I04T",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Stout Shield",
+                        "item_id_6.83se": "I051",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 74)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            },
+            {
+                "result": "Vanguard",
+                "components": [
+                    {
+                        "name": "Vitality Booster",
+                        "item_id_6.83se": "I053",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Health",
+                        "item_id_6.83se": "I04T",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Stout Shield",
+                        "item_id_6.83se": "I051",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 75)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0BG": [
+            {
+                "result": "Vladmir's Offering",
+                "components": [
+                    {
+                        "name": "Ring of Regeneration",
+                        "item_id_6.83se": "I04V",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Basilius",
+                        "item_id_6.83se": "I067",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Mask of Death",
+                        "item_id_6.83se": "I04K",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Vladmir's Offering Recipe",
+                        "item_id_6.83se": "I08B",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 79)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            },
+            {
+                "result": "Vladmir's Offering",
+                "components": [
+                    {
+                        "name": "Ring of Regeneration",
+                        "item_id_6.83se": "I04V",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Basilius",
+                        "item_id_6.83se": "I067",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Mask of Death",
+                        "item_id_6.83se": "I04K",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Vladmir's Offering Recipe",
+                        "item_id_6.83se": "I08B",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 80)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0BJ": [
+            {
+                "result": "Assault Cuirass",
+                "components": [
+                    {
+                        "name": "Hyperstone",
+                        "item_id_6.83se": "I04F",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Plate Mail",
+                        "item_id_6.83se": "I04Q",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Chainmail",
+                        "item_id_6.83se": "I047",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Assault Cuirass Recipe",
+                        "item_id_6.83se": "I08C",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 81)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0BM": [
+            {
+                "result": "Hood of Defiance",
+                "components": [
+                    {
+                        "name": "Ring of Regeneration",
+                        "item_id_6.83se": "I04V",
+                        "qty": 2
+                    },
+                    {
+                        "name": "Ring of Health",
+                        "item_id_6.83se": "I04T",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Planeswalker's Cloak",
+                        "item_id_6.83se": "I04P",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 83)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I00Z": [
+            {
+                "result": "Shiva's Guard",
+                "components": [
+                    {
+                        "name": "Mystic Staff",
+                        "item_id_6.83se": "I04N",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Plate Mail",
+                        "item_id_6.83se": "I04Q",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Shiva's Guard Recipe",
+                        "item_id_6.83se": "I08E",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 85)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0K6": [
+            {
+                "result": "Khadgar's Pipe of Insight",
+                "components": [
+                    {
+                        "name": "Hood of Defiance",
+                        "item_id_6.83se": "I0BM",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Headdress of Rejuvenation",
+                        "item_id_6.83se": "I063",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Khadgar's Pipe of Insight Recipe",
+                        "item_id_6.83se": "I0HZ",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 90)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0LL": [
+            {
+                "result": "Soul Ring",
+                "components": [
+                    {
+                        "name": "Sobi Mask",
+                        "item_id_6.83se": "I04Z",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Regeneration",
+                        "item_id_6.83se": "I04V",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Soul Ring Recipe",
+                        "item_id_6.83se": "I0LN",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 94)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ],
+        "I0P1": [
+            {
+                "result": "Ring of Aquila",
+                "components": [
+                    {
+                        "name": "Wraith Band",
+                        "item_id_6.83se": "I06J",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Basilius",
+                        "item_id_6.83se": "I067",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 105)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            },
+            {
+                "result": "Ring of Aquila",
+                "components": [
+                    {
+                        "name": "Wraith Band",
+                        "item_id_6.83se": "I06J",
+                        "qty": 1
+                    },
+                    {
+                        "name": "Ring of Basilius",
+                        "item_id_6.83se": "I067",
+                        "qty": 1
+                    }
+                ],
+                "knowledge_status": "INHERITED",
+                "inheritance": {
+                    "status": "INHERITED",
+                    "from_version": "6.78c-ai-1.4e",
+                    "from": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/recipes.json (recipe_no 106)",
+                    "allowed_because": "6.83se tooltip recipe has the same components",
+                    "decided": "owner decision 2026-12-11",
+                    "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+                }
+            }
+        ]
+    }
+}

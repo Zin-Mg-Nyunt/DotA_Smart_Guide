@@ -1,0 +1,1736 @@
+{
+    "record_type": "phase5_player_hero_knowledge",
+    "schema": "v2 (planning/schema-methodology-v2-amendments.md)",
+    "game_version_id": "6.83se",
+    "hero_id": "H000",
+    "hero_name": "Centaur Warchief",
+    "alternate_names": [
+        {
+            "claim_id": "HK-H000-NAME-01",
+            "value": [
+                "Bradwarden"
+            ],
+            "value_state": "PRESENT",
+            "knowledge_status": "VERIFIED",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/proper_names",
+                    "source_type": "MAP_DATA",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Proper names stored in unit data.",
+                    "line_group": "IMPL",
+                    "independence_note": "map data"
+                }
+            ],
+            "reasoning": "",
+            "limitations": "",
+            "conflicts": []
+        }
+    ],
+    "primary_attribute": {
+        "claim_id": "HK-H000-ATTR-01",
+        "value": "pkg:02-HERO-KNOWLEDGE/6.83se/heroes.json#H000/stats",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/stats",
+                "source_type": "MAP_DATA",
+                "evidence_label": "MAP_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Primary attribute {'value': 'STR', 'evidence_class': 'EXTRACTED_FACT', 'status': 'VERIFIED (stored value)', 'source': 'heroes/6.78c-ai-1.4e/hero-roster.json -> raw_stats.UnitBalance.Primary (from Units\\\\UnitBalance.slk)'}.",
+                "line_group": "IMPL",
+                "independence_note": "map data"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "attack_type": {
+        "claim_id": "HK-H000-ATK-01",
+        "value": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#H000/inputs/attack",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-4/6.78c-ai-1.4e/hero-derived-stats.json#H000",
+                "source_type": "PHASE4_MECHANICS",
+                "evidence_label": "SCRIPT_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Attack range and type from unit data.",
+                "line_group": "IMPL",
+                "independence_note": "Phase 4 stats"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "base_stats_ref": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#H000",
+    "ai_role_class": {
+        "value": null,
+        "note": "6.83se has no computer players; 6.78c AI role not carried."
+    },
+    "primary_roles": [
+        {
+            "claim_id": "HK-H000-ROLE1-01",
+            "value": "Initiator",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-100",
+                    "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "Initiator",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community: 先手 with blink.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": [],
+            "role_evidence": "C"
+        },
+        {
+            "claim_id": "HK-H000-ROLE1-02",
+            "value": "Tank/Durable",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-100",
+                    "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "Tank/Durable",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community: 肉装, draws aggro.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": [],
+            "role_evidence": "C"
+        }
+    ],
+    "primary_roles_status": "PROVISIONAL",
+    "primary_roles_note": "",
+    "secondary_roles": [
+        {
+            "claim_id": "HK-H000-ROLE2-01",
+            "value": "Disabler",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from this record's ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived; not an independent line"
+                }
+            ],
+            "reasoning": "Hoof Stomp.",
+            "limitations": "",
+            "conflicts": [],
+            "role_evidence": "M"
+        }
+    ],
+    "rejected_roles": [],
+    "position_tendency": {
+        "claim_id": "HK-H000-POS-01",
+        "value": "UNKNOWN",
+        "value_state": "PRESENT",
+        "knowledge_status": "UNKNOWN",
+        "knowledge_kind": "INTERPRETATION",
+        "evidence": [],
+        "reasoning": "",
+        "limitations": "No DotA 1 source states a farm-priority tendency in context; not a fixed identity.",
+        "conflicts": []
+    },
+    "abilities": [
+        {
+            "ability_id": "Aamk",
+            "ability_name": "Attribute Bonus",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#Aamk",
+            "version_state": "UNCHANGED",
+            "note": "Unchanged since 6.78c; the 6.78c player record had no entry for this ability."
+        },
+        {
+            "ability_id": "A2ON",
+            "ability_name": "Double Edge",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A2ON",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A2ON",
+            "ability_type": {
+                "claim_id": "HK-H000-A2ON.TYPE-01",
+                "value": {
+                    "activation": "active",
+                    "target": "unit",
+                    "ultimate": false
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/abilities/A2ON/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 82019",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "CTRL:pause (line 82019)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base ANcl, targs air,ground,organic,enemy,neutral, levels 4, required level 1",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base ANcl, targs air,ground,organic,enemy,neutral, levels 4, required level 1",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-H000-A2ON.DMG-01",
+                "value": "magical (Spells + FIRE, category AB4)",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 37025",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Damage call category AB4",
+                        "line_group": "IMPL",
+                        "independence_note": "script"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 37042",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Damage call category AB4",
+                        "line_group": "IMPL",
+                        "independence_note": "script"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.78c-ai-1.4e/mechanics-knowledge-claims.json#K-C03",
+                        "source_type": "PHASE4_MECHANICS",
+                        "evidence_label": "PARTIALLY_VERIFIED",
+                        "version_applicability": "NOT_STATED",
+                        "description": "Phase 4 K-C03/K-C04: what the category does (built on external engine documentation and reimplementations).",
+                        "line_group": "EXTERNAL",
+                        "independence_note": "Phase 4 knowledge claim; its sources are outside the map. Cap applies."
+                    }
+                ],
+                "reasoning": "Script damage category.",
+                "limitations": "Capped by K-C03/K-C04; spell immunity K-C07 CONFLICTED.",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-H000-A2ON.SI-01",
+                "value": "unknown whether AB4 damage is blocked",
+                "value_state": "PRESENT",
+                "knowledge_status": "CONFLICTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.78c-ai-1.4e/mechanics-knowledge-claims.json#K-C07",
+                        "source_type": "PHASE4_MECHANICS",
+                        "evidence_label": "PARTIALLY_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "K-C07 CONFLICTED.",
+                        "line_group": "IMPL",
+                        "independence_note": "cap"
+                    }
+                ],
+                "reasoning": "",
+                "limitations": "",
+                "conflicts": [
+                    "K-C07"
+                ]
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A2ON",
+            "control": {
+                "claim_id": "HK-H000-A2ON.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['CTRL:pause', 'CTRL:stun'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-H000-A2ON.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['SIL:silence'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-H000-A2ON.SLOW-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-H000-A2ON.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['MOB:speed'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-H000-A2ON.HEAL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-H000-A2ON.BUFF-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['BUFF:attack+move speed', 'BUFF:inner fire'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-H000-A2ON.SUMM-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['SUMM:summon'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-H000-A2ON.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A2ON",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['DMG', 'DMG:AB4'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-H000-A2ON.USE-01",
+                "value": "Interrupt or finish in fights.",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-100",
+                        "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Interrupt or finish in fights.",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/abilities/A2ON/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "DMG",
+                        "SUMM:summon"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A2ON]",
+                    "targs1": "air,ground,organic,enemy,neutral"
+                },
+                "B": {
+                    "base": "ANcl",
+                    "carrier": true
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "GC8",
+                            7943,
+                            7946
+                        ],
+                        [
+                            "GD8",
+                            7615,
+                            7621
+                        ],
+                        [
+                            "GG8",
+                            7723,
+                            7725
+                        ],
+                        [
+                            "GH8",
+                            7726,
+                            7728
+                        ],
+                        [
+                            "GJ8",
+                            7744,
+                            7746
+                        ],
+                        [
+                            "GM8",
+                            7792,
+                            7803
+                        ],
+                        [
+                            "GO8",
+                            7816,
+                            7827
+                        ],
+                        [
+                            "IC",
+                            5659,
+                            5661
+                        ],
+                        [
+                            "IH",
+                            5678,
+                            5685
+                        ],
+                        [
+                            "JKG",
+                            81584,
+                            81590
+                        ],
+                        [
+                            "JXG",
+                            81688,
+                            81714
+                        ],
+                        [
+                            "KDG",
+                            81986,
+                            82014
+                        ],
+                        [
+                            "KEG",
+                            82015,
+                            82028
+                        ],
+                        [
+                            "OK8",
+                            10179,
+                            10217
+                        ],
+                        [
+                            "OM8",
+                            10218,
+                            10246
+                        ],
+                        [
+                            "PO8",
+                            10451,
+                            10457
+                        ],
+                        [
+                            "R6D",
+                            37047,
+                            37056
+                        ],
+                        [
+                            "RBD",
+                            37024,
+                            37026
+                        ],
+                        [
+                            "RCD",
+                            37027,
+                            37046
+                        ],
+                        [
+                            "SXD",
+                            37445,
+                            37447
+                        ],
+                        [
+                            "UW8",
+                            11888,
+                            11890
+                        ],
+                        [
+                            "VF8",
+                            11975,
+                            11977
+                        ],
+                        [
+                            "VMF",
+                            66528,
+                            66534
+                        ],
+                        [
+                            "XJ7",
+                            3269,
+                            3271
+                        ],
+                        [
+                            "YO7",
+                            3640,
+                            3659
+                        ],
+                        [
+                            "i2",
+                            5579,
+                            5586
+                        ],
+                        [
+                            "k0",
+                            7940,
+                            7942
+                        ],
+                        [
+                            "k3",
+                            7957,
+                            7959
+                        ],
+                        [
+                            "kJ",
+                            7679,
+                            7684
+                        ],
+                        [
+                            "kL",
+                            7699,
+                            7716
+                        ],
+                        [
+                            "kQ",
+                            7738,
+                            7740
+                        ],
+                        [
+                            "kS",
+                            7750,
+                            7763
+                        ],
+                        [
+                            "kj",
+                            7676,
+                            7678
+                        ]
+                    ],
+                    "primitives": 1,
+                    "sub_abilities": [
+                        "A08D:AHtb",
+                        "A08A:AHtb",
+                        "A089:AHtb",
+                        "A04W:AHtb",
+                        "A08I:Ablo",
+                        "A08G:Ablo",
+                        "A08F:Ablo",
+                        "A083:Ablo",
+                        "A1P8:ANcl",
+                        "A037:Ainf",
+                        "A07M:ANsi",
+                        "A07J:ANsi",
+                        "A07I:ANsi",
+                        "A07H:ANsi",
+                        "A0P6:ANsi"
+                    ],
+                    "damage_records": [
+                        37025,
+                        37042
+                    ],
+                    "scan": "phase-5/player-knowledge/work/packs/H000.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "A00V",
+            "ability_name": "Return",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A00V",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A00V",
+            "ability_type": {
+                "claim_id": "HK-H000-A00V.TYPE-01",
+                "value": {
+                    "activation": "passive",
+                    "target": "none",
+                    "ultimate": false
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/abilities/A00V/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base AEah, targs self, levels 4, required level 1",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base AEah, targs self, levels 4, required level 1",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-H000-A00V.DMG-01",
+                "value": "physical (Hero + NORMAL, category AC4)",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 37073",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Damage call category AC4",
+                        "line_group": "IMPL",
+                        "independence_note": "script"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "pkg:01-GAME-MECHANICS/6.78c-ai-1.4e/mechanics-knowledge-claims.json#K-C03",
+                        "source_type": "PHASE4_MECHANICS",
+                        "evidence_label": "PARTIALLY_VERIFIED",
+                        "version_applicability": "NOT_STATED",
+                        "description": "Phase 4 K-C03/K-C04: what the category does (built on external engine documentation and reimplementations).",
+                        "line_group": "EXTERNAL",
+                        "independence_note": "Phase 4 knowledge claim; its sources are outside the map. Cap applies."
+                    }
+                ],
+                "reasoning": "Script damage category.",
+                "limitations": "Armor applies (K-C03).",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-H000-A00V.SI-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "Not established for this ability.",
+                "conflicts": []
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A00V",
+            "control": {
+                "claim_id": "HK-H000-A00V.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-H000-A00V.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-H000-A00V.SLOW-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-H000-A00V.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-H000-A00V.HEAL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-H000-A00V.BUFF-01",
+                "value": "returns damage to attackers",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A00V].code = AEah",
+                        "source_type": "MAP_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "BUFF:thorns (base AEah)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base AEah thorns + war3map.j AC4 call",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base AEah thorns + war3map.j AC4 call",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/abilities/A00V/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: returns damage to attackers",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "IMPL and DESC agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-H000-A00V.SUMM-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-H000-A00V.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A00V",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['DMG', 'DMG:AC4'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-H000-A00V.USE-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers its use.",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/abilities/A00V/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "DMG"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A00V]",
+                    "targs1": "self"
+                },
+                "B": {
+                    "base": "AEah",
+                    "carrier": false
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "R1D",
+                            37067,
+                            37076
+                        ]
+                    ],
+                    "primitives": 0,
+                    "sub_abilities": [],
+                    "damage_records": [
+                        37073
+                    ],
+                    "scan": "phase-5/player-knowledge/work/packs/H000.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "A00S",
+            "ability_name": "Hoof Stomp",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A00S",
+            "version_state": "CHANGED",
+            "changed": [
+                "stored_values"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        },
+        {
+            "ability_id": "A2O6",
+            "ability_name": "Stampede",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A2O6",
+            "version_state": "CHANGED",
+            "changed": [
+                "tooltip",
+                "stored_values"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        }
+    ],
+    "capability_summary": {
+        "physical_damage_reliance": {
+            "claim_id": "HK-H000-CAP.PHYS-01",
+            "value": "medium (Return)",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-H000-A00S.*",
+                "HK-H000-A2ON.*",
+                "HK-H000-A00V.*",
+                "HK-H000-A2O6.*"
+            ]
+        },
+        "magical_damage": {
+            "claim_id": "HK-H000-CAP.MAG-01",
+            "value": "high",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-H000-A00S.*",
+                "HK-H000-A2ON.*",
+                "HK-H000-A00V.*",
+                "HK-H000-A2O6.*"
+            ]
+        },
+        "pure_other_damage": {
+            "claim_id": "HK-H000-CAP.PURE-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "disable_control": {
+            "claim_id": "HK-H000-CAP.CTRL-01",
+            "value": "medium",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-H000-A00S.*",
+                "HK-H000-A2ON.*",
+                "HK-H000-A00V.*",
+                "HK-H000-A2O6.*"
+            ]
+        },
+        "slow_silence": {
+            "claim_id": "HK-H000-CAP.SLOW-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "escape_mobility": {
+            "claim_id": "HK-H000-CAP.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "healing_sustain": {
+            "claim_id": "HK-H000-CAP.HEAL-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "buffs_debuffs": {
+            "claim_id": "HK-H000-CAP.BUFF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "summoning": {
+            "claim_id": "HK-H000-CAP.SUMM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "pushing": {
+            "claim_id": "HK-H000-CAP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        }
+    },
+    "strengths_weaknesses": {
+        "offensive_strengths": [
+            {
+                "claim_id": "HK-H000-STR.OFF-01",
+                "value": "Blink initiation and stun",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-100",
+                        "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Blink initiation and stun",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Derived from this record's ability claims.",
+                        "line_group": "DERIVED",
+                        "independence_note": "derived; not an independent line"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "defensive_strengths": [
+            {
+                "claim_id": "HK-H000-STR.DEF-01",
+                "value": "High HP",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-100",
+                        "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "High HP",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "claims HK-H000-A00S.*, HK-H000-A2ON.*, HK-H000-A00V.*, HK-H000-A2O6.*",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Derived from this record's ability claims.",
+                        "line_group": "DERIVED",
+                        "independence_note": "derived; not an independent line"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "mobility_escape": {
+            "claim_id": "HK-H000-STR.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "farming_capability": {
+            "claim_id": "HK-H000-STR.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "team_fight_contribution": {
+            "claim_id": "HK-H000-STR.TF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "weaknesses": [
+            {
+                "claim_id": "HK-H000-WEAK-01",
+                "value": "Stomp stun grows slowly",
+                "value_state": "PRESENT",
+                "knowledge_status": "PROVISIONAL",
+                "knowledge_kind": "DOTA1_COMMUNITY",
+                "evidence": [
+                    {
+                        "source_id": "S-100",
+                        "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                        "source_type": "DOTA1_GUIDE",
+                        "evidence_label": "UNVERIFIED",
+                        "version_applicability": "6.7x_ERA_UNCHECKED",
+                        "description": "Stomp stun grows slowly",
+                        "line_group": "COMMUNITY",
+                        "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                    }
+                ],
+                "reasoning": "Community source(s) and/or this record's map facts.",
+                "limitations": "Single 6.7x-era source (version not checkable).",
+                "conflicts": []
+            }
+        ],
+        "vulnerabilities": []
+    },
+    "game_phase": {
+        "early": {
+            "effectiveness": {
+                "claim_id": "HK-H000-PH.E-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-H000-PH.E-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-H000-PH.E-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "mid": {
+            "effectiveness": {
+                "claim_id": "HK-H000-PH.M-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-H000-PH.M-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-H000-PH.M-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "late": {
+            "effectiveness": {
+                "claim_id": "HK-H000-PH.L-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-H000-PH.L-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-H000-PH.L-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        }
+    },
+    "gameplay": {
+        "lane_suitability": {
+            "claim_id": "HK-H000-GP.LANE-01",
+            "value": "Map tip: Return should be leveled if Centaur plans to fight neutral creeps, otherwise Double Edge is more useful in the lane.",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 13470 (phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#H000/in_map_tips)",
+                    "source_type": "MAP_TIP",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "In-map hero tip (author not identified).",
+                    "line_group": "DESC",
+                    "independence_note": "in-map tip; DESC group (PF-07)"
+                }
+            ],
+            "reasoning": "Filled from an in-map tip that covers this topic (keyword match, reviewed r1).",
+            "limitations": "One DESC line; tip wording, not a community-verified judgement.",
+            "conflicts": [],
+            "filled_in": "review-r1"
+        },
+        "farming": {
+            "claim_id": "HK-H000-GP.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "ganking": {
+            "claim_id": "HK-H000-GP.GANK-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "team_fight": {
+            "claim_id": "HK-H000-GP.TF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "pushing": {
+            "claim_id": "HK-H000-GP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "jungling": {
+            "claim_id": "HK-H000-GP.JUNG-01",
+            "value": "early jungling mentioned",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-100",
+                    "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "early jungling mentioned",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community source(s) and/or this record's map facts.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": []
+        },
+        "initiation": {
+            "claim_id": "HK-H000-GP.INIT-01",
+            "value": "blink then stomp",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "DOTA1_COMMUNITY",
+            "evidence": [
+                {
+                    "source_id": "S-100",
+                    "location": "http://dota.17173.com/hero/cw.html - section \"hero page\" (checked 2026-12-10)",
+                    "source_type": "DOTA1_GUIDE",
+                    "evidence_label": "UNVERIFIED",
+                    "version_applicability": "6.7x_ERA_UNCHECKED",
+                    "description": "blink then stomp",
+                    "line_group": "COMMUNITY",
+                    "independence_note": "17173 hero page; site editorial text; no copying from Dota 2 or English sources found"
+                }
+            ],
+            "reasoning": "Community source(s) and/or this record's map facts.",
+            "limitations": "Single 6.7x-era source (version not checkable).",
+            "conflicts": []
+        }
+    },
+    "matchup": {
+        "natural_advantages": [],
+        "natural_disadvantages": [],
+        "threat_categories": {
+            "claim_id": "HK-H000-MU.THR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "countered_by": {
+            "claim_id": "HK-H000-MU.CTR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        }
+    },
+    "metadata": {
+        "record_version": "v2-2",
+        "researched_on": "2026-12-10",
+        "reviewed_on": "2026-12-10 (automated checks + wave report)",
+        "sources_used": [
+            "S-100"
+        ],
+        "open_issues": [],
+        "earlier_phase5_leads": "Carry (PROV), Disabler (PROV), Initiator (PROV), Nuker (PROV), Pusher (STRO), Durable (STRO) - comparison only, not evidence",
+        "line_counting": "v2 M-A1 independence groups",
+        "extraction": {
+            "tool": "extract_capabilities 1.2",
+            "reviewed": "full (researcher decisions in decisions/)"
+        },
+        "review": "overall review r1: in-map tips added (map_tips) and used to fill UNKNOWN gameplay/phase fields by keyword"
+    },
+    "map_tips": [
+        {
+            "claim_id": "HK-H000-TIP-01",
+            "value": "Return should be leveled if Centaur plans to fight neutral creeps, otherwise Double Edge is more useful in the lane.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero H000, tip 1)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-H000-TIP-02",
+            "value": "Thanks to a high strength gain and the bonus strength from your ultimate, Centaur is a great at heading into battle first and receiving damage.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero H000, tip 2)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-H000-TIP-03",
+            "value": "A Hood of Defiance can prove to be just as useful as a Vanguard depending on whether the other team has a lot of magical spells.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero H000, tip 3)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-H000-TIP-04",
+            "value": "Avoid putting yourself at risk after using Double Edge. You can use it to commit suicide if you are about to die to deny opponents experience and gold.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero H000, tip 4)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-H000-TIP-05",
+            "value": "Kelen's Dagger is a great way of initiating on opponents and dealing with his slow casting animation of Stomp.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero H000, tip 5)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        }
+    ],
+    "needs_recheck": {
+        "value": true,
+        "changed_abilities": [
+            {
+                "ability_id": "A00S",
+                "status": "CHANGED"
+            },
+            {
+                "ability_id": "A2O6",
+                "status": "CHANGED"
+            }
+        ],
+        "stats_changed": [],
+        "applies_to": "hero-level community claims (roles, capability summary, strengths/weaknesses, game phase, gameplay, matchup)",
+        "note": "These claims come from DotA 1 community sources that are not tied to a map build; they were written before or around 6.78c."
+    },
+    "inheritance": {
+        "from_version": "6.78c-ai-1.4e",
+        "hero_diff_status": "CHANGED",
+        "kit": "CHANGED",
+        "decided": "owner request 2026-12-11 (diff-based inheritance)"
+    }
+}

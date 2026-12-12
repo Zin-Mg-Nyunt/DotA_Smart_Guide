@@ -1,0 +1,398 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Recipe results missing from items.json (ambiguous names in 6.83se). Use together with items.json. Labelled values are included per item because labelled-ability-values.json does not list these items.",
+    "items": [
+        {
+            "game_version_id": "6.83se",
+            "item_id": "I05G",
+            "name": "Observer Wards",
+            "identity": {
+                "status": "PARTIALLY_VERIFIED",
+                "note": "Object named like the tooltip recipe result \"Observer Wards | iCCup \"Hidden Mechanics: DotA 6.83s\" (S-183) describes observer ward placement\"; DLL delivery not read.",
+                "source": "items/6.83se/item-objects.json"
+            },
+            "availability": "standard (object data; named by a 6.83s source, shop slot not identified)",
+            "stored": {
+                "evidence_class": "EXTRACTED_FACT",
+                "status": "VERIFIED (stored value)",
+                "source": "items/6.83se/item-objects.json [I05G]",
+                "class": "Artifact",
+                "goldcost": 150,
+                "uses": 2,
+                "usable": 1,
+                "perishable": 1,
+                "droppable": 1,
+                "sellable": 1,
+                "pawnable": 1,
+                "stockMax": 1,
+                "stockRegen": null,
+                "cooldownID": "A2WH",
+                "Level": 1,
+                "prio": 200
+            },
+            "abilities": [
+                {
+                    "ability_id": "A2WH",
+                    "name": "Observer Ward (New, item)",
+                    "base_code": "ANcl"
+                }
+            ],
+            "labelled_abilities": [
+                {
+                    "ability_id": "A2WH",
+                    "name": "Observer Ward (New, item)",
+                    "base_code": "ANcl",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "targs": {
+                                    "meaning": "Targets Allowed",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:targs1",
+                                    "value": "air,friend,ground,hero"
+                                },
+                                "Cool": {
+                                    "meaning": "Cooldown",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Cool1",
+                                    "value": 1
+                                },
+                                "Cost": {
+                                    "meaning": "Mana Cost",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Cost1",
+                                    "value": 5
+                                },
+                                "Rng": {
+                                    "meaning": "Cast Range",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Rng1",
+                                    "value": 420
+                                },
+                                "DataB": {
+                                    "meaning": "Target Type",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataB1",
+                                    "value": 3
+                                },
+                                "DataC": {
+                                    "meaning": "Options",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataC1",
+                                    "value": 1
+                                },
+                                "DataD": {
+                                    "meaning": "Art Duration",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataD1",
+                                    "value": 0.5
+                                },
+                                "DataF": {
+                                    "meaning": "Base Order ID",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataF1",
+                                    "value": "acidbomb"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "tooltip": {
+                "text": "Drops an Observer Ward to spy upon an area. Does not have True Sight. \nLasts 7 minutes. ",
+                "source": "profile.json [I05G]",
+                "evidence_class": "EXTRACTED_FACT (text)"
+            },
+            "tooltip_claims": [],
+            "stated_rules": [],
+            "shared_cooldown_group": "A2WH",
+            "sold_at": [],
+            "recipes_as_result": [],
+            "used_in_recipes": [],
+            "behavior": {
+                "classification": "NOT_AVAILABLE (dota.dll)"
+            }
+        },
+        {
+            "game_version_id": "6.83se",
+            "item_id": "I0A8",
+            "name": "Radiance (On)",
+            "identity": {
+                "status": "PARTIALLY_VERIFIED",
+                "note": "Object named like the tooltip recipe result \"Radiance\"; DLL delivery not read.",
+                "source": "items/6.83se/item-objects.json"
+            },
+            "availability": "standard (recipe result added from object data)",
+            "stored": {
+                "evidence_class": "EXTRACTED_FACT",
+                "status": "VERIFIED (stored value)",
+                "source": "items/6.83se/item-objects.json [I0A8]",
+                "class": "Permanent",
+                "goldcost": 5150,
+                "uses": null,
+                "usable": 1,
+                "perishable": null,
+                "droppable": 1,
+                "sellable": 1,
+                "pawnable": 1,
+                "stockMax": 1,
+                "stockRegen": 1,
+                "cooldownID": "A1IO",
+                "Level": 1,
+                "prio": 200
+            },
+            "abilities": [
+                {
+                    "ability_id": "A1IO",
+                    "name": "RadSwap",
+                    "base_code": "ANcl"
+                },
+                {
+                    "ability_id": "A09T",
+                    "name": "Item Damage Bonus (+65)",
+                    "base_code": "AIat"
+                }
+            ],
+            "labelled_abilities": [
+                {
+                    "ability_id": "A1IO",
+                    "name": "RadSwap",
+                    "base_code": "ANcl",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "Cool": {
+                                    "meaning": "Cooldown",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Cool1",
+                                    "value": 3
+                                },
+                                "Rng": {
+                                    "meaning": "Cast Range",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Rng1",
+                                    "value": 500
+                                },
+                                "DataD": {
+                                    "meaning": "Art Duration",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataD1",
+                                    "value": 0.98
+                                },
+                                "DataF": {
+                                    "meaning": "Base Order ID",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataF1",
+                                    "value": "channel"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ability_id": "A09T",
+                    "name": "Item Damage Bonus (+65)",
+                    "base_code": "AIat",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "DataA": {
+                                    "meaning": "Attack Bonus",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataA1",
+                                    "value": 65
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "tooltip": {
+                "text": "A divine weapon that gives +65 damage and a bright burning effect that damages nearby units for 50 damage a second.",
+                "source": "profile.json [I0A8]",
+                "evidence_class": "EXTRACTED_FACT (text)"
+            },
+            "tooltip_claims": [],
+            "stated_rules": [],
+            "shared_cooldown_group": "A1IO",
+            "sold_at": [],
+            "recipes_as_result": [],
+            "used_in_recipes": [],
+            "behavior": {
+                "classification": "NOT_AVAILABLE (dota.dll)"
+            }
+        },
+        {
+            "game_version_id": "6.83se",
+            "item_id": "I0FZ",
+            "name": "Black King Bar (10)",
+            "identity": {
+                "status": "PARTIALLY_VERIFIED",
+                "note": "Object named like the tooltip recipe result \"Black King Bar\"; DLL delivery not read.",
+                "source": "items/6.83se/item-objects.json"
+            },
+            "availability": "standard (recipe result added from object data)",
+            "stored": {
+                "evidence_class": "EXTRACTED_FACT",
+                "status": "VERIFIED (stored value)",
+                "source": "items/6.83se/item-objects.json [I0FZ]",
+                "class": "Permanent",
+                "goldcost": 3975,
+                "uses": null,
+                "usable": 1,
+                "perishable": null,
+                "droppable": 1,
+                "sellable": 1,
+                "pawnable": null,
+                "stockMax": 1,
+                "stockRegen": 1,
+                "cooldownID": "A0S3",
+                "Level": 1,
+                "prio": 200
+            },
+            "abilities": [
+                {
+                    "ability_id": "A11F",
+                    "name": "Avatar",
+                    "base_code": "AHwe"
+                },
+                {
+                    "ability_id": "A015",
+                    "name": "Item Strength Bonus",
+                    "base_code": "AIab"
+                },
+                {
+                    "ability_id": "AIti",
+                    "name": "Item Damage Bonus",
+                    "base_code": "AIat"
+                },
+                {
+                    "ability_id": "AItx",
+                    "name": "Item Damage Bonus",
+                    "base_code": "AIat"
+                }
+            ],
+            "labelled_abilities": [
+                {
+                    "ability_id": "A11F",
+                    "name": "Avatar",
+                    "base_code": "AHwe",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "Dur": {
+                                    "meaning": "Duration - Normal",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Dur1",
+                                    "value": 9
+                                },
+                                "HeroDur": {
+                                    "meaning": "Duration - Hero",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:HeroDur1",
+                                    "value": 9
+                                },
+                                "Cool": {
+                                    "meaning": "Cooldown",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Cool1",
+                                    "value": 80
+                                },
+                                "Area": {
+                                    "meaning": "Area of Effect",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:Area1",
+                                    "value": 200
+                                },
+                                "UnitID": {
+                                    "meaning": null,
+                                    "meaning_status": "UNKNOWN",
+                                    "source": "slk:UnitID1",
+                                    "value": "n00I"
+                                },
+                                "BuffID": {
+                                    "meaning": "Buffs",
+                                    "meaning_status": "VERIFIED (generic field)",
+                                    "source": "slk:BuffID1",
+                                    "value": "Bmec"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ability_id": "A015",
+                    "name": "Item Strength Bonus",
+                    "base_code": "AIab",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "DataC": {
+                                    "meaning": "Strength Bonus",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataC1",
+                                    "value": 10
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ability_id": "AIti",
+                    "name": "Item Damage Bonus",
+                    "base_code": "AIat",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "DataA": {
+                                    "meaning": "Attack Bonus",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataA1",
+                                    "value": 4
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "ability_id": "AItx",
+                    "name": "Item Damage Bonus",
+                    "base_code": "AIat",
+                    "levels": [
+                        {
+                            "level": 1,
+                            "fields": {
+                                "DataA": {
+                                    "meaning": "Attack Bonus",
+                                    "meaning_status": "PARTIALLY_VERIFIED",
+                                    "source": "slk:DataA1",
+                                    "value": 20
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "tooltip": {
+                "text": "A powerful rod imbued with the strength of giants.  Adds +10 Strength, +24 damage, and the Avatar ability, which lasts 10 seconds. \n\n|cff99ccffCooldown: |r 80",
+                "source": "profile.json [I0FZ]",
+                "evidence_class": "EXTRACTED_FACT (text)"
+            },
+            "tooltip_claims": [],
+            "stated_rules": [],
+            "shared_cooldown_group": "A0S3",
+            "sold_at": [],
+            "recipes_as_result": [],
+            "used_in_recipes": [],
+            "behavior": {
+                "classification": "NOT_AVAILABLE (dota.dll)"
+            }
+        }
+    ]
+}

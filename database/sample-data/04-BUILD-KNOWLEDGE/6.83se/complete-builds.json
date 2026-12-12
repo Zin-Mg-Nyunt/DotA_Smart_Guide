@@ -1,0 +1,751 @@
+{
+    "game_version_id": "6.83se",
+    "targets": {
+        "START": 4,
+        "EARLY": 3,
+        "CORE": 3,
+        "LATE": 6
+    },
+    "note": "Complete recommendation lists. Each item carries source (OWN_CLAIM / DERIVED_RULE / ROLE_TIMING / AI_BUILD / TEMPLATE), a ref, and knowledge_status for own claims. Show the source badge; AI_BUILD is map AI data, not player advice; TEMPLATE is an aggregate. The full claim lists stay in hero-builds-r2.json.",
+    "source_order": [
+        "OWN_CLAIM",
+        "DERIVED_RULE",
+        "ROLE_TIMING",
+        "TEMPLATE"
+    ],
+    "incomplete": [],
+    "heroes": {
+        "H00I": {
+            "hero_id": "H00I",
+            "hero_name": "Geomancer",
+            "phases": {
+                "START": {
+                    "items": [
+                        {
+                            "item_id": "I051",
+                            "item_name": "Stout Shield",
+                            "cost": 250,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:AGI_MELEE",
+                            "knowledge_status": null,
+                            "reason": "28% of heroes in ATTR_ATTACK:AGI_MELEE name it"
+                        },
+                        {
+                            "item_id": "I0HR",
+                            "item_name": "Quelling Blade",
+                            "cost": 225,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:AGI_MELEE",
+                            "knowledge_status": null,
+                            "reason": "11% of heroes in ATTR_ATTACK:AGI_MELEE name it"
+                        },
+                        {
+                            "item_id": "I04G",
+                            "item_name": "Ironwood Branch",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ROLE:Carry",
+                            "knowledge_status": null,
+                            "reason": "19% of heroes in ROLE:Carry name it"
+                        },
+                        {
+                            "item_id": "I02Y",
+                            "item_name": "Circlet of Nobility",
+                            "cost": 165,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ROLE:Carry",
+                            "knowledge_status": null,
+                            "reason": "10% of heroes in ROLE:Carry name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "EARLY": {
+                    "items": [
+                        {
+                            "item_id": "I02T",
+                            "item_name": "Power Treads",
+                            "cost": 1400,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:AGI_MELEE",
+                            "knowledge_status": null,
+                            "reason": "39% of heroes in ATTR_ATTACK:AGI_MELEE name it"
+                        },
+                        {
+                            "item_id": "I067",
+                            "item_name": "Ring of Basilius",
+                            "cost": 525,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR:AGI",
+                            "knowledge_status": null,
+                            "reason": "17% of heroes in ATTR:AGI name it"
+                        },
+                        {
+                            "item_id": "I0P1",
+                            "item_name": "Ring of Aquila",
+                            "cost": 1010,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR:AGI",
+                            "knowledge_status": null,
+                            "reason": "6% of heroes in ATTR:AGI name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "CORE": {
+                    "items": [
+                        {
+                            "item_id": "I099",
+                            "item_name": "Battle Fury",
+                            "cost": 4350,
+                            "source": "ROLE_TIMING",
+                            "ref": "RT-683-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "Battle Fury item for the carry role, typical at 15-18 min (iCCup 6.83s article)"
+                        },
+                        {
+                            "item_id": "I0BA",
+                            "item_name": "Vanguard",
+                            "cost": 2275,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:AGI_MELEE",
+                            "knowledge_status": null,
+                            "reason": "39% of heroes in ATTR_ATTACK:AGI_MELEE name it"
+                        },
+                        {
+                            "item_id": "I0FZ",
+                            "item_name": "Black King Bar",
+                            "cost": 3975,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:AGI_MELEE",
+                            "knowledge_status": null,
+                            "reason": "28% of heroes in ATTR_ATTACK:AGI_MELEE name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "LATE": {
+                    "items": [
+                        {
+                            "item_id": "I02T",
+                            "item_name": "Power Treads",
+                            "cost": 1400,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-01",
+                            "knowledge_status": "STRONGLY_SUPPORTED",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0K6",
+                            "item_name": "Khadgar's Pipe of Insight",
+                            "cost": 3525,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-03",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I093",
+                            "item_name": "Mekansm",
+                            "cost": 2300,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BG",
+                            "item_name": "Vladmir's Offering",
+                            "cost": 2075,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-05",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0A9",
+                            "item_name": "Heart of Tarrasque",
+                            "cost": 5500,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-06",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BJ",
+                            "item_name": "Assault Cuirass",
+                            "cost": 5250,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H00I-LATE-07",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        }
+                    ],
+                    "complete": true
+                }
+            },
+            "time_view": {
+                "early": [
+                    "START",
+                    "EARLY"
+                ],
+                "mid": [
+                    "CORE"
+                ],
+                "late": [
+                    "LATE"
+                ]
+            },
+            "own_claim_share": 0.38
+        },
+        "Emoo": {
+            "hero_id": "Emoo",
+            "hero_name": "Enchantress",
+            "phases": {
+                "START": {
+                    "items": [
+                        {
+                            "item_id": "I05G",
+                            "item_name": "Observer Wards",
+                            "cost": 150,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "22% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        },
+                        {
+                            "item_id": "I05J",
+                            "item_name": "Animal Courier",
+                            "cost": 120,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "19% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        },
+                        {
+                            "item_id": "I05D",
+                            "item_name": "Clarity Potion",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "11% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        },
+                        {
+                            "item_id": "I04G",
+                            "item_name": "Ironwood Branch",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "11% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "EARLY": {
+                    "items": [
+                        {
+                            "item_id": "I02T",
+                            "item_name": "Power Treads",
+                            "cost": 1400,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-CORE-02",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero (first boots shown in EARLY)"
+                        },
+                        {
+                            "item_id": "I0LL",
+                            "item_name": "Soul Ring",
+                            "cost": 800,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "5% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        },
+                        {
+                            "item_id": "I0HR",
+                            "item_name": "Quelling Blade",
+                            "cost": 225,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ALL",
+                            "knowledge_status": null,
+                            "reason": "5% of heroes in ALL name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "CORE": {
+                    "items": [
+                        {
+                            "item_id": "I000",
+                            "item_name": "Aghanim's Scepter",
+                            "cost": 4200,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-CORE-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I099",
+                            "item_name": "Battle Fury",
+                            "cost": 4350,
+                            "source": "ROLE_TIMING",
+                            "ref": "RT-683-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "Battle Fury item for the carry role, typical at 15-18 min (iCCup 6.83s article)"
+                        },
+                        {
+                            "item_id": "I093",
+                            "item_name": "Mekansm",
+                            "cost": 2300,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:INT_RANGED",
+                            "knowledge_status": null,
+                            "reason": "35% of heroes in ATTR_ATTACK:INT_RANGED name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "LATE": {
+                    "items": [
+                        {
+                            "item_id": "I0AL",
+                            "item_name": "Guinsoo's Scythe of Vyse",
+                            "cost": 5675,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-05",
+                            "knowledge_status": "STRONGLY_SUPPORTED",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I00Z",
+                            "item_name": "Shiva's Guard",
+                            "cost": 5060,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-06",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0FZ",
+                            "item_name": "Black King Bar",
+                            "cost": 3975,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-07",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I06B",
+                            "item_name": "Boots of Travel",
+                            "cost": 2450,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-09",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BJ",
+                            "item_name": "Assault Cuirass",
+                            "cost": 5250,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-10",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0A9",
+                            "item_name": "Heart of Tarrasque",
+                            "cost": 5500,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Emoo-LATE-11",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        }
+                    ],
+                    "complete": true
+                }
+            },
+            "time_view": {
+                "early": [
+                    "START",
+                    "EARLY"
+                ],
+                "mid": [
+                    "CORE"
+                ],
+                "late": [
+                    "LATE"
+                ]
+            },
+            "own_claim_share": 0.5
+        },
+        "H000": {
+            "hero_id": "H000",
+            "hero_name": "Centaur Warchief",
+            "phases": {
+                "START": {
+                    "items": [
+                        {
+                            "item_id": "I05G",
+                            "item_name": "Observer Wards",
+                            "cost": 150,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "16% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I05D",
+                            "item_name": "Clarity Potion",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "10% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I04U",
+                            "item_name": "Ring of Protection",
+                            "cost": 200,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "6% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I04G",
+                            "item_name": "Ironwood Branch",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR:STR",
+                            "knowledge_status": null,
+                            "reason": "12% of heroes in ATTR:STR name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "EARLY": {
+                    "items": [
+                        {
+                            "item_id": "I051",
+                            "item_name": "Stout Shield",
+                            "cost": 250,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-EARLY-02",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I02T",
+                            "item_name": "Power Treads",
+                            "cost": 1400,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "42% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I0HR",
+                            "item_name": "Quelling Blade",
+                            "cost": 225,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "10% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "CORE": {
+                    "items": [
+                        {
+                            "item_id": "I0BM",
+                            "item_name": "Hood of Defiance",
+                            "cost": 2125,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-CORE-05",
+                            "knowledge_status": "STRONGLY_SUPPORTED",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I06B",
+                            "item_name": "Boots of Travel",
+                            "cost": 2450,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-CORE-12",
+                            "knowledge_status": "STRONGLY_SUPPORTED",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0K6",
+                            "item_name": "Khadgar's Pipe of Insight",
+                            "cost": 3525,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-CORE-06",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        }
+                    ],
+                    "complete": true
+                },
+                "LATE": {
+                    "items": [
+                        {
+                            "item_id": "I0A8",
+                            "item_name": "Radiance",
+                            "cost": 5150,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-LATE-13",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0A9",
+                            "item_name": "Heart of Tarrasque",
+                            "cost": 5500,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-LATE-14",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BJ",
+                            "item_name": "Assault Cuirass",
+                            "cost": 5250,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-LATE-15",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BA",
+                            "item_name": "Vanguard",
+                            "cost": 2275,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-SITUATIONAL-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero (phase SITUATIONAL)"
+                        },
+                        {
+                            "item_id": "I06B",
+                            "item_name": "Boots of Travel",
+                            "cost": 2450,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-CORE-12",
+                            "knowledge_status": "STRONGLY_SUPPORTED",
+                            "reason": "build claim for this hero (kept from CORE)"
+                        },
+                        {
+                            "item_id": "I0K6",
+                            "item_name": "Khadgar's Pipe of Insight",
+                            "cost": 3525,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-H000-CORE-06",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero (kept from CORE)"
+                        }
+                    ],
+                    "complete": true
+                }
+            },
+            "time_view": {
+                "early": [
+                    "START",
+                    "EARLY"
+                ],
+                "mid": [
+                    "CORE"
+                ],
+                "late": [
+                    "LATE"
+                ]
+            },
+            "own_claim_share": 0.62
+        },
+        "Ofar": {
+            "hero_id": "Ofar",
+            "hero_name": "Tidehunter",
+            "phases": {
+                "START": {
+                    "items": [
+                        {
+                            "item_id": "I05G",
+                            "item_name": "Observer Wards",
+                            "cost": 150,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "16% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I05D",
+                            "item_name": "Clarity Potion",
+                            "cost": 50,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "10% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I04U",
+                            "item_name": "Ring of Protection",
+                            "cost": 200,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "6% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I051",
+                            "item_name": "Stout Shield",
+                            "cost": 250,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "6% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "EARLY": {
+                    "items": [
+                        {
+                            "item_id": "I02T",
+                            "item_name": "Power Treads",
+                            "cost": 1400,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "42% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I0HR",
+                            "item_name": "Quelling Blade",
+                            "cost": 225,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "10% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I0P1",
+                            "item_name": "Ring of Aquila",
+                            "cost": 1010,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ALL",
+                            "knowledge_status": null,
+                            "reason": "2% of heroes in ALL name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "CORE": {
+                    "items": [
+                        {
+                            "item_id": "I000",
+                            "item_name": "Aghanim's Scepter",
+                            "cost": 4200,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "19% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I093",
+                            "item_name": "Mekansm",
+                            "cost": 2300,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "19% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        },
+                        {
+                            "item_id": "I08O",
+                            "item_name": "Blade Mail",
+                            "cost": 2200,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "13% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        }
+                    ],
+                    "complete": true
+                },
+                "LATE": {
+                    "items": [
+                        {
+                            "item_id": "I0BM",
+                            "item_name": "Hood of Defiance",
+                            "cost": 2125,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Ofar-LATE-02",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I06B",
+                            "item_name": "Boots of Travel",
+                            "cost": 2450,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Ofar-LATE-03",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BA",
+                            "item_name": "Vanguard",
+                            "cost": 2275,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Ofar-LATE-04",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I099",
+                            "item_name": "Battle Fury",
+                            "cost": 4350,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Ofar-LATE-05",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0A9",
+                            "item_name": "Heart of Tarrasque",
+                            "cost": 5500,
+                            "source": "OWN_CLAIM",
+                            "ref": "HB-Ofar-LATE-06",
+                            "knowledge_status": "PROVISIONAL",
+                            "reason": "build claim for this hero"
+                        },
+                        {
+                            "item_id": "I0BJ",
+                            "item_name": "Assault Cuirass",
+                            "cost": 5250,
+                            "source": "TEMPLATE",
+                            "ref": "build-templates.json#ATTR_ATTACK:STR_MELEE",
+                            "knowledge_status": null,
+                            "reason": "61% of heroes in ATTR_ATTACK:STR_MELEE name it"
+                        }
+                    ],
+                    "complete": true
+                }
+            },
+            "time_view": {
+                "early": [
+                    "START",
+                    "EARLY"
+                ],
+                "mid": [
+                    "CORE"
+                ],
+                "late": [
+                    "LATE"
+                ]
+            },
+            "own_claim_share": 0.31
+        }
+    }
+}

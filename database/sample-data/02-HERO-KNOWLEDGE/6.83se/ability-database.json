@@ -1,0 +1,2926 @@
+{
+    "meta": {
+        "game_version_id": "6.83se",
+        "rule": "RULE-W3A-LEVEL (see tools/build_abilities.py docstring)",
+        "generic_w3a_map": {
+            "acdn": "Cool",
+            "amcs": "Cost",
+            "aran": "Rng",
+            "aare": "Area",
+            "adur": "Dur",
+            "ahdu": "HeroDur",
+            "atar": "targs",
+            "abuf": "BuffID",
+            "aeff": "EfctID",
+            "acas": "Cast"
+        },
+        "total_abilities": 4373,
+        "hero_abilities_referenced": 450,
+        "hero_ability_ids_missing_in_AbilityData": [],
+        "abilities_with_w3a_mods": 1364,
+        "w3a_unmapped_mod_count": 12,
+        "hero_abilities_stored_values_status": {
+            "VERIFIED": 445,
+            "PARTIALLY_VERIFIED": 5
+        }
+    },
+    "abilities": {
+        "Aamk": {
+            "game_version_id": "6.83se",
+            "ability_id": "Aamk",
+            "name": "Attribute Bonus",
+            "static": {
+                "code": "Aamk",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 10,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "DataA": {
+                            "value": 2,
+                            "source": "slk:DataA1"
+                        },
+                        "DataB": {
+                            "value": 2,
+                            "source": "slk:DataB1"
+                        },
+                        "DataC": {
+                            "value": 2,
+                            "source": "slk:DataC1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "DataA": {
+                            "value": 4,
+                            "source": "slk:DataA2"
+                        },
+                        "DataB": {
+                            "value": 4,
+                            "source": "slk:DataB2"
+                        },
+                        "DataC": {
+                            "value": 4,
+                            "source": "slk:DataC2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "DataA": {
+                            "value": 6,
+                            "source": "slk:DataA3"
+                        },
+                        "DataB": {
+                            "value": 6,
+                            "source": "slk:DataB3"
+                        },
+                        "DataC": {
+                            "value": 6,
+                            "source": "slk:DataC3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "DataA": {
+                            "value": 8,
+                            "source": "w3a:Iagi@L4"
+                        },
+                        "DataB": {
+                            "value": 8,
+                            "source": "w3a:Iint@L4"
+                        },
+                        "DataC": {
+                            "value": 8,
+                            "source": "w3a:Istr@L4"
+                        }
+                    }
+                },
+                {
+                    "level": 5,
+                    "values": {
+                        "DataA": {
+                            "value": 10,
+                            "source": "w3a:Iagi@L5"
+                        },
+                        "DataB": {
+                            "value": 10,
+                            "source": "w3a:Iint@L5"
+                        },
+                        "DataC": {
+                            "value": 10,
+                            "source": "w3a:Istr@L5"
+                        }
+                    }
+                },
+                {
+                    "level": 6,
+                    "values": {
+                        "DataA": {
+                            "value": 12,
+                            "source": "slk:DataA4(fallback L6)"
+                        },
+                        "DataB": {
+                            "value": 12,
+                            "source": "slk:DataB4(fallback L6)"
+                        },
+                        "DataC": {
+                            "value": 12,
+                            "source": "slk:DataC4(fallback L6)"
+                        }
+                    }
+                },
+                {
+                    "level": 7,
+                    "values": {
+                        "DataA": {
+                            "value": 14,
+                            "source": "w3a:Iagi@L7"
+                        },
+                        "DataB": {
+                            "value": 14,
+                            "source": "w3a:Iint@L7"
+                        },
+                        "DataC": {
+                            "value": 14,
+                            "source": "w3a:Istr@L7"
+                        }
+                    }
+                },
+                {
+                    "level": 8,
+                    "values": {
+                        "DataA": {
+                            "value": 16,
+                            "source": "w3a:Iagi@L8"
+                        },
+                        "DataB": {
+                            "value": 16,
+                            "source": "w3a:Iint@L8"
+                        },
+                        "DataC": {
+                            "value": 16,
+                            "source": "w3a:Istr@L8"
+                        }
+                    }
+                },
+                {
+                    "level": 9,
+                    "values": {
+                        "DataA": {
+                            "value": 18,
+                            "source": "w3a:Iagi@L9"
+                        },
+                        "DataB": {
+                            "value": 18,
+                            "source": "w3a:Iint@L9"
+                        },
+                        "DataC": {
+                            "value": 18,
+                            "source": "w3a:Istr@L9"
+                        }
+                    }
+                },
+                {
+                    "level": 10,
+                    "values": {
+                        "DataA": {
+                            "value": 20,
+                            "source": "w3a:Iagi@L10"
+                        },
+                        "DataB": {
+                            "value": 20,
+                            "source": "w3a:Iint@L10"
+                        },
+                        "DataC": {
+                            "value": 20,
+                            "source": "w3a:Istr@L10"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "Attribute Bonus",
+                "Researchhotkey": "\"U\"",
+                "Order": "attributemodskill",
+                "Art": "ReplaceableTextures\\PassiveButtons\\PASBTNStatUp.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNStatUp.blp",
+                "Buttonpos": "1,1",
+                "Tip": [
+                    "Attribute Bonus - [Level 1]",
+                    "Attribute Bonus - [Level 2]",
+                    "Attribute Bonus - [Level 3]",
+                    "Attribute Bonus - [Level 4]",
+                    "Attribute Bonus - [Level 5]",
+                    "Attribute Bonus - [Level 6]",
+                    "Attribute Bonus - [Level 7]",
+                    "Attribute Bonus - [Level 8]",
+                    "Attribute Bonus - [Level 9]",
+                    "Attribute Bonus - [Level 10]",
+                    "Attribute Bonus - [Level 11]",
+                    "Attribute Bonus - [Level 12]",
+                    "Attribute Bonus - [Level 13]"
+                ],
+                "Ubertip": [
+                    "Gives a total of 2 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 4 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 6 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 8 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 10 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 12 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 14 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 16 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 18 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 20 points to Agility, Intelligence and Strength.",
+                    "Gives a total of 22 points to Agility, Intelligence, and Strength",
+                    "Gives a total of 24 points to Agility, Intelligence, and Strength",
+                    "Gives a total of 26 points to Agility, Intelligence, and Strength"
+                ],
+                "Researchtip": [
+                    "Learn Attribute Bonus - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Gives +2 permanent bonus to Agility, Intelligence and Strength. "
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": "maps/6.83se/extracted-data/tables/w3a.json",
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "PARTIALLY_VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A00S": {
+            "game_version_id": "6.83se",
+            "ability_id": "A00S",
+            "name": "Hoof Stomp",
+            "static": {
+                "code": "AOws",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "ground,organic",
+                            "source": "slk:targs1"
+                        },
+                        "Dur": {
+                            "value": 2,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 2,
+                            "source": "slk:HeroDur1"
+                        },
+                        "Cool": {
+                            "value": 13,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 130,
+                            "source": "slk:Cost1"
+                        },
+                        "Area": {
+                            "value": 315,
+                            "source": "slk:Area1"
+                        },
+                        "DataA": {
+                            "value": 100,
+                            "source": "slk:DataA1"
+                        },
+                        "BuffID": {
+                            "value": "BPSE",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "ground,organic",
+                            "source": "slk:targs2"
+                        },
+                        "Dur": {
+                            "value": 2.25,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 2.25,
+                            "source": "slk:HeroDur2"
+                        },
+                        "Cool": {
+                            "value": 13,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 130,
+                            "source": "slk:Cost2"
+                        },
+                        "Area": {
+                            "value": 315,
+                            "source": "slk:Area2"
+                        },
+                        "DataA": {
+                            "value": 150,
+                            "source": "slk:DataA2"
+                        },
+                        "BuffID": {
+                            "value": "BPSE",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "ground,organic",
+                            "source": "slk:targs3"
+                        },
+                        "Dur": {
+                            "value": 2.5,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 2.5,
+                            "source": "slk:HeroDur3"
+                        },
+                        "Cool": {
+                            "value": 13,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 130,
+                            "source": "slk:Cost3"
+                        },
+                        "Area": {
+                            "value": 315,
+                            "source": "slk:Area3"
+                        },
+                        "DataA": {
+                            "value": 200,
+                            "source": "slk:DataA3"
+                        },
+                        "BuffID": {
+                            "value": "BPSE",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "ground,organic",
+                            "source": "slk:targs4"
+                        },
+                        "Dur": {
+                            "value": 2.75,
+                            "source": "slk:Dur4"
+                        },
+                        "HeroDur": {
+                            "value": 2.75,
+                            "source": "slk:HeroDur4"
+                        },
+                        "Cool": {
+                            "value": 13,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 130,
+                            "source": "slk:Cost4"
+                        },
+                        "Area": {
+                            "value": 315,
+                            "source": "slk:Area4"
+                        },
+                        "DataA": {
+                            "value": 250,
+                            "source": "slk:DataA4"
+                        },
+                        "BuffID": {
+                            "value": "BPSE",
+                            "source": "slk:BuffID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Hoof Stomp\"",
+                "Hotkey": "F",
+                "Researchhotkey": "\"F\"",
+                "Order": "stomp",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNWarStomp.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNWarStomp.blp",
+                "Buttonpos": "0,2",
+                "Tip": [
+                    "Hoof Stomp - [Level 1]",
+                    "Hoof Stomp - [Level 2]",
+                    "Hoof Stomp - [Level 3]",
+                    "Hoof Stomp - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Slams the ground, dealing 100 damage to nearby enemy land units and stunning them for 2 seconds. |n|nCooldown:  13",
+                    "Slams the ground, dealing 150 damage to nearby enemy land units and stunning them for 2.25 seconds. |n|nCooldown:  13",
+                    "Slams the ground, dealing 200 damage to nearby enemy land units and stunning them for 2.5 seconds. |n|nCooldown:  13",
+                    "Slams the ground, dealing 250 damage to nearby enemy land units and stunning them for 2.75 seconds. |n|nCooldown:  13"
+                ],
+                "Researchtip": [
+                    "Learn Hoof Stomp - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Slams the ground, stunning and damaging nearby enemy land units. |n|nLevel 1 - 100 damage, 2 second stun. |nLevel 2 - 150 damage, 2.25 second stun. |nLevel 3 - 200 damage, 2.5 second stun.|nLevel 4 - 250 damage, 2.75 second stun. |n|nCooldown:  13"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A00V": {
+            "game_version_id": "6.83se",
+            "ability_id": "A00V",
+            "name": "Return",
+            "static": {
+                "code": "AEah",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "self",
+                            "source": "slk:targs1"
+                        },
+                        "Area": {
+                            "value": 1000,
+                            "source": "slk:Area1"
+                        },
+                        "BuffID": {
+                            "value": "B00M",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "self",
+                            "source": "slk:targs2"
+                        },
+                        "Area": {
+                            "value": 1000,
+                            "source": "slk:Area2"
+                        },
+                        "BuffID": {
+                            "value": "B00M",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "self",
+                            "source": "slk:targs3"
+                        },
+                        "Area": {
+                            "value": 1000,
+                            "source": "slk:Area3"
+                        },
+                        "BuffID": {
+                            "value": "B00M",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "self",
+                            "source": "slk:targs4"
+                        },
+                        "Area": {
+                            "value": 1000,
+                            "source": "slk:Area4"
+                        },
+                        "BuffID": {
+                            "value": "B00M",
+                            "source": "slk:BuffID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Return\"",
+                "Researchhotkey": "R",
+                "Art": "ReplaceableTextures\\PassiveButtons\\PASBTNThorns.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNThorns.blp",
+                "Buttonpos": "2,2",
+                "Tip": [
+                    "Return - [Level 1]",
+                    "Return - [Level 2]",
+                    "Return - [Level 3]",
+                    "Return - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Any attack against the Centaur Warchief gets a swift stroke returned, dealing 16 + 26% of STR as damage to enemy units.",
+                    "Any attack against the Centaur Warchief gets a swift stroke returned, dealing 18 + 34% of STR as damage to enemy units.",
+                    "Any attack against the Centaur Warchief gets a swift stroke returned, dealing 20 + 42% of STR as damage to enemy units.",
+                    "Any attack against the Centaur Warchief gets a swift stroke returned, dealing 22 + 50% of STR as damage to enemy units."
+                ],
+                "Researchtip": [
+                    "Learn Return - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "The Centaur Warchief immediately counters every attack against him with a swift strike. |n|nLevel 1 - Returns 16 + 26% of STR as damage. |nLevel 2 - Returns 18 + 34% of STR as damage. |nLevel 3 - Returns 20 + 42% of STR as damage.|nLevel 4 - Returns 22 + 50% of STR as damage."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A046": {
+            "game_version_id": "6.83se",
+            "ability_id": "A046",
+            "name": "Gush",
+            "static": {
+                "code": "ANab",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "ground,enemy,neutral,organic,air",
+                            "source": "slk:targs1"
+                        },
+                        "Dur": {
+                            "value": 4,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 4,
+                            "source": "slk:HeroDur1"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 120,
+                            "source": "slk:Cost1"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng1"
+                        },
+                        "DataA": {
+                            "value": -0.4,
+                            "source": "slk:DataA1"
+                        },
+                        "DataC": {
+                            "value": 2,
+                            "source": "slk:DataC1"
+                        },
+                        "DataF": {
+                            "value": 1,
+                            "source": "slk:DataF1"
+                        },
+                        "BuffID": {
+                            "value": "BNab",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "ground,enemy,neutral,organic,air",
+                            "source": "slk:targs2"
+                        },
+                        "Dur": {
+                            "value": 4,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 4,
+                            "source": "slk:HeroDur2"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 120,
+                            "source": "slk:Cost2"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng2"
+                        },
+                        "DataA": {
+                            "value": -0.4,
+                            "source": "slk:DataA2"
+                        },
+                        "DataC": {
+                            "value": 3,
+                            "source": "slk:DataC2"
+                        },
+                        "DataF": {
+                            "value": 1,
+                            "source": "slk:DataF2"
+                        },
+                        "BuffID": {
+                            "value": "BNab",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "ground,enemy,neutral,organic,air",
+                            "source": "slk:targs3"
+                        },
+                        "Dur": {
+                            "value": 4,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 4,
+                            "source": "slk:HeroDur3"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 120,
+                            "source": "slk:Cost3"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng3"
+                        },
+                        "DataA": {
+                            "value": -0.4,
+                            "source": "slk:DataA3"
+                        },
+                        "DataC": {
+                            "value": 4,
+                            "source": "slk:DataC3"
+                        },
+                        "DataF": {
+                            "value": 1,
+                            "source": "slk:DataF3"
+                        },
+                        "BuffID": {
+                            "value": "BNab",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "ground,enemy,neutral,organic,air",
+                            "source": "slk:targs4"
+                        },
+                        "Dur": {
+                            "value": 4,
+                            "source": "slk:Dur4"
+                        },
+                        "HeroDur": {
+                            "value": 4,
+                            "source": "slk:HeroDur4"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 120,
+                            "source": "slk:Cost4"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng4"
+                        },
+                        "DataA": {
+                            "value": -0.4,
+                            "source": "slk:DataA4"
+                        },
+                        "DataC": {
+                            "value": 5,
+                            "source": "slk:DataC4"
+                        },
+                        "DataF": {
+                            "value": 1,
+                            "source": "slk:DataF4"
+                        },
+                        "BuffID": {
+                            "value": "BNab",
+                            "source": "slk:BuffID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Gush\"",
+                "Hotkey": "G",
+                "Researchhotkey": "\"G\"",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNSummonWaterElemental.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNSummonWaterElemental.blp",
+                "Buttonpos": "0,2",
+                "Tip": [
+                    "Gush - [Level 1]",
+                    "Gush - [Level 2]",
+                    "Gush - [Level 3]",
+                    "Gush - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Attacks an enemy unit with a powerful tidal spirit.  Deals 110 damage, reduces the target's armor by 2, and slows its speed by 40%.|nLasts 4 seconds. |n|nCooldown:  12 seconds.",
+                    "Attacks an enemy unit with a powerful tidal spirit.  Deals 160 damage, reduces the target's armor by 3, and slows its speed by 40%.|nLasts 4 seconds. |n|nCooldown:  12 seconds.",
+                    "Attacks an enemy unit with a powerful tidal spirit.  Deals 210 damage, reduces the target's armor by 4, and slows its speed by 40%.|nLasts 4 seconds. |n|nCooldown:  12 seconds.",
+                    "Attacks an enemy unit with a powerful tidal spirit.  Deals 260 damage, reduces the target's armor by 5, and slows its speed by 40%.|nLasts 4 seconds. |n|nCooldown:  12 seconds."
+                ],
+                "Researchtip": [
+                    "Learn Gush - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Summons a spirit of the tides to damage an enemy unit. Reduces the movement speed by 40% and armor of the enemy unit.|nLasts 4 seconds.|n|nLevel 1 - Reduces armor by 2, deals 110 damage.|nLevel 2 - Reduces armor by 3, deals 160 damage.|nLevel 3 - Reduces armor by 4, deals 210 damage.|nLevel 4 - Reduces armor by 5, deals 260 damage. |n|nCooldown:  12 seconds."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A04E": {
+            "game_version_id": "6.83se",
+            "ability_id": "A04E",
+            "name": "Kraken Shell",
+            "static": {
+                "code": "Assk",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "enemy,ally",
+                            "source": "slk:targs1"
+                        },
+                        "DataA": {
+                            "value": 100,
+                            "source": "slk:DataA1"
+                        },
+                        "DataC": {
+                            "value": 10,
+                            "source": "slk:DataC1"
+                        },
+                        "DataD": {
+                            "value": 1,
+                            "source": "slk:DataD1"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "enemy,ally",
+                            "source": "slk:targs2"
+                        },
+                        "DataA": {
+                            "value": 100,
+                            "source": "slk:DataA2"
+                        },
+                        "DataC": {
+                            "value": 20,
+                            "source": "slk:DataC2"
+                        },
+                        "DataD": {
+                            "value": 1,
+                            "source": "slk:DataD2"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "enemy,ally",
+                            "source": "slk:targs3"
+                        },
+                        "DataA": {
+                            "value": 100,
+                            "source": "slk:DataA3"
+                        },
+                        "DataC": {
+                            "value": 30,
+                            "source": "slk:DataC3"
+                        },
+                        "DataD": {
+                            "value": 1,
+                            "source": "slk:DataD3"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "enemy,ally",
+                            "source": "slk:targs4"
+                        },
+                        "DataA": {
+                            "value": 100,
+                            "source": "slk:DataA4"
+                        },
+                        "DataC": {
+                            "value": 40,
+                            "source": "slk:DataC4"
+                        },
+                        "DataD": {
+                            "value": 1,
+                            "source": "slk:DataD4"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Kraken Shell\"",
+                "Hotkey": "R",
+                "Researchhotkey": "\"R\"",
+                "Art": "ReplaceableTextures\\PassiveButtons\\BTNNagaArmorUp3.blp",
+                "Buttonpos": "1,2",
+                "Tip": [
+                    "Kraken Shell - [Level 1]",
+                    "Kraken Shell - [Level 2]",
+                    "Kraken Shell - [Level 3]",
+                    "Kraken Shell - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Reduces attack damage by 10 and whenever he loses 600 hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard.",
+                    "Reduces attack damage by 20 and whenever he loses 550 hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard.",
+                    "Reduces attack damage by 30 and whenever he loses 500 hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard.",
+                    "Reduces attack damage by 40 and whenever he loses 450 hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard."
+                ],
+                "Researchtip": [
+                    "Learn Kraken Shell - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Creates a thick armor shell around Leviathan that protects him against attacks.  Whenever he loses enough hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard. |n|nLevel 1 - Reduces attack damage by 10, 600 HP threshold.  |nLevel 2 - Reduces attack damage by 20, 550 HP threshold.  |nLevel 3 - Reduces attack damage by 30, 500 HP threshold. |nLevel 4 - Reduces attack damage by 40, 450 HP threshold."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0DW": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0DW",
+            "name": "Untouchable",
+            "static": {
+                "code": "AEev",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": 2,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": []
+                },
+                {
+                    "level": 2,
+                    "values": []
+                },
+                {
+                    "level": 3,
+                    "values": []
+                },
+                {
+                    "level": 4,
+                    "values": []
+                }
+            ],
+            "text": {
+                "Name": "\"Untouchable\"",
+                "Researchhotkey": "\"N\"",
+                "Art": "ReplaceableTextures\\PassiveButtons\\PASBTNMagicImmunity.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNMagicImmunity.blp",
+                "Buttonpos": "0,2",
+                "Tip": [
+                    "Untouchable - [Level 1]",
+                    "Untouchable - [Level 2]",
+                    "Untouchable - [Level 3]",
+                    "Untouchable - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Whenever Aiushtha is attacked she beguiles the attacking unit into slowing its attack by 30%.",
+                    "Whenever Aiushtha is attacked she beguiles the attacking unit into slowing its attack by 60%.",
+                    "Whenever Aiushtha is attacked she beguiles the attacking unit into slowing its attack by 90%.",
+                    "Whenever Aiushtha is attacked she beguiles the attacking unit into slowing its attack by 120%."
+                ],
+                "Researchtip": [
+                    "Learn Untouchable - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Whenever the Enchantress is attacked, she beguiles the unit into slowing its attack. |n|nLevel 1 - 30% reduction.|nLevel 2 - 60% reduction.|nLevel 3 - 90% reduction. |nLevel 4 - 120% reduction."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0DX": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0DX",
+            "name": "Enchant",
+            "static": {
+                "code": "Aslo",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": 2,
+                "checkDep": 1,
+                "priority": 3
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,nonancient,organic",
+                            "source": "slk:targs1"
+                        },
+                        "Dur": {
+                            "value": 0.01,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 5.5,
+                            "source": "slk:HeroDur1"
+                        },
+                        "Cool": {
+                            "value": 30,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 65,
+                            "source": "slk:Cost1"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng1"
+                        },
+                        "DataA": {
+                            "value": 0.2,
+                            "source": "slk:DataA1"
+                        },
+                        "BuffID": {
+                            "value": "Bslo",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,nonancient,organic",
+                            "source": "slk:targs2"
+                        },
+                        "Dur": {
+                            "value": 0.01,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 5.5,
+                            "source": "slk:HeroDur2"
+                        },
+                        "Cool": {
+                            "value": 25,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 65,
+                            "source": "slk:Cost2"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng2"
+                        },
+                        "DataA": {
+                            "value": 0.3,
+                            "source": "slk:DataA2"
+                        },
+                        "BuffID": {
+                            "value": "Bslo",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,nonancient,organic",
+                            "source": "slk:targs3"
+                        },
+                        "Dur": {
+                            "value": 0.01,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 5.5,
+                            "source": "slk:HeroDur3"
+                        },
+                        "Cool": {
+                            "value": 20,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 65,
+                            "source": "slk:Cost3"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng3"
+                        },
+                        "DataA": {
+                            "value": 0.4,
+                            "source": "slk:DataA3"
+                        },
+                        "BuffID": {
+                            "value": "Bslo",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,nonancient,organic",
+                            "source": "slk:targs4"
+                        },
+                        "Dur": {
+                            "value": 0.01,
+                            "source": "slk:Dur4"
+                        },
+                        "HeroDur": {
+                            "value": 5.5,
+                            "source": "slk:HeroDur4"
+                        },
+                        "Cool": {
+                            "value": 15,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 65,
+                            "source": "slk:Cost4"
+                        },
+                        "Rng": {
+                            "value": 700,
+                            "source": "slk:Rng4"
+                        },
+                        "DataA": {
+                            "value": 0.5,
+                            "source": "slk:DataA4"
+                        },
+                        "BuffID": {
+                            "value": "Bslo",
+                            "source": "slk:BuffID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Enchant\"",
+                "Hotkey": "C",
+                "Researchhotkey": "\"C\"",
+                "Order": "slow",
+                "Orderon": "slowon",
+                "Orderoff": "slowoff",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNSlowOn.blp",
+                "Buttonpos": "1,2",
+                "Tip": [
+                    "Enchant - [Level 1]",
+                    "Enchant - [Level 2]",
+                    "Enchant - [Level 3]",
+                    "Enchant - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Converts target unit to serve the Enchantress.  If the unit cannot be converted it will be slowed by 20% for 5.5 seconds.   |n|nCooldown:  30 seconds.",
+                    "Converts target unit to serve the Enchantress.  If the unit cannot be converted it will be slowed by 30% for 5.5 seconds.   |n|nCooldown:  25 seconds.",
+                    "Converts target unit to serve the Enchantress.  If the unit cannot be converted it will be slowed by 40% for 5.5 seconds.   |n|nCooldown:  20 seconds.",
+                    "Converts target unit to serve the Enchantress.  If the unit cannot be converted it will be slowed by 50% for 5.5 seconds.   |n|nCooldown:  15 seconds."
+                ],
+                "Researchtip": [
+                    "Learn Enchant - [Level %d]."
+                ],
+                "Researchubertip": [
+                    "Brings target unit under control of Aiushtha.  If the unit cannot be converted, it will be slowed instead. |n|nLevel 1 - 20% slow if unit cannot be converted.|nLevel 2 - 30% slow if unit cannot be converted.|nLevel 3 - 40% slow if unit cannot be converted.|nLevel 4 - 50% slow if unit cannot be converted. |n|nCooldown:  30/25/20/15 seconds."
+                ],
+                "Untip": [
+                    "Right-click to activate auto-casting."
+                ],
+                "Unubertip": [
+                    "Right-click to deactivate auto-casting."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0DY": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0DY",
+            "name": "Impetus",
+            "static": {
+                "code": "AEpa",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 3,
+                "reqLevel": 6,
+                "levelSkip": 5,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs1"
+                        },
+                        "Dur": {
+                            "value": 1,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 1,
+                            "source": "slk:HeroDur1"
+                        },
+                        "Cost": {
+                            "value": 55,
+                            "source": "slk:Cost1"
+                        },
+                        "Rng": {
+                            "value": 550,
+                            "source": "slk:Rng1"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE1"
+                        },
+                        "BuffID": {
+                            "value": "B03U,B03U,B03U",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs2"
+                        },
+                        "Dur": {
+                            "value": 1,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 1,
+                            "source": "slk:HeroDur2"
+                        },
+                        "Cost": {
+                            "value": 60,
+                            "source": "slk:Cost2"
+                        },
+                        "Rng": {
+                            "value": 550,
+                            "source": "slk:Rng2"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE2"
+                        },
+                        "BuffID": {
+                            "value": "B03U,B03U,B03U",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs3"
+                        },
+                        "Dur": {
+                            "value": 1,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 1,
+                            "source": "slk:HeroDur3"
+                        },
+                        "Cost": {
+                            "value": 65,
+                            "source": "slk:Cost3"
+                        },
+                        "Rng": {
+                            "value": 550,
+                            "source": "slk:Rng3"
+                        },
+                        "DataE": {
+                            "value": 1,
+                            "source": "slk:DataE3"
+                        },
+                        "BuffID": {
+                            "value": "B03U,B03U,B03U",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Impetus\"",
+                "Hotkey": "T",
+                "Researchhotkey": "\"T\"",
+                "Order": "poisonarrowstarg",
+                "Orderon": "poisonarrows",
+                "Orderoff": "unpoisonarrows",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNDryadDispelMagicOn.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNDryadDispelMagic.blp",
+                "Buttonpos": "3,2",
+                "Tip": [
+                    "Impetus - [Level 1]",
+                    "Impetus - [Level 2]",
+                    "Impetus - [Level 3]",
+                    "Impetus - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 15% of the distance in damage. Damage type is pure.  |n|nCooldown:  0 |n|nOrb effects do not stack|nBuff placers do not stack |n|nScepter Upgradeable: Increases attack range.",
+                    "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 20% of the distance in damage. Damage type is pure. |n|nCooldown:  0 |n|nOrb effects do not stack|nBuff placers do not stack |n|nScepter Upgradeable: Increases attack range.",
+                    "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 25% of the distance in damage. Damage type is pure. |n|nCooldown:  0 |n|nOrb effects do not stack|nBuff placers do not stack |n|nScepter Upgradeable: Increases attack range.",
+                    "Causes Aiushtha's attacks to deal more damage the further away the target is.  Deals 16% of the distance in damage. Damage type is pure. |n|nCooldown:  none.|n|nOrb effects do not stack|nBuff placers do not stack"
+                ],
+                "Researchtip": [
+                    "Learn Impetus - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Gives strength to the Enchantress' attacks, causing them to deal greater damage the further away the target is. Damage type is pure. |n|nLevel 1 - Deals 15% of the distance in damage.|nLevel 2 - Deals 20% of the distance in damage.|nLevel 3 - Deals 25% of the distance in damage. |n|nCooldown:  0 |nManacost:  55/60/65 |n|nOrb effects do not stack|nBuff placers do not stack |n|nScepter Upgradeable: Increases attack range."
+                ],
+                "Untip": [
+                    "Right-click to activate auto-casting."
+                ],
+                "Unubertip": [
+                    "Right-click to deactivate auto-casting."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": "maps/6.83se/extracted-data/tables/w3a.json",
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A01B": {
+            "game_version_id": "6.83se",
+            "ability_id": "A01B",
+            "name": "Nature's Attendants",
+            "static": {
+                "code": "AUls",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "Dur": {
+                            "value": 12,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 12,
+                            "source": "slk:HeroDur1"
+                        },
+                        "Cool": {
+                            "value": 45,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 125,
+                            "source": "slk:Cost1"
+                        },
+                        "Area": {
+                            "value": 300,
+                            "source": "slk:Area1"
+                        },
+                        "DataA": {
+                            "value": 3,
+                            "source": "slk:DataA1"
+                        },
+                        "DataB": {
+                            "value": 0.1,
+                            "source": "slk:DataB1"
+                        },
+                        "DataD": {
+                            "value": 0.01,
+                            "source": "slk:DataD1"
+                        },
+                        "DataE": {
+                            "value": 0.01,
+                            "source": "slk:DataE1"
+                        },
+                        "UnitID": {
+                            "value": "u00I",
+                            "source": "slk:UnitID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "Dur": {
+                            "value": 12,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 12,
+                            "source": "slk:HeroDur2"
+                        },
+                        "Cool": {
+                            "value": 45,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 140,
+                            "source": "slk:Cost2"
+                        },
+                        "Area": {
+                            "value": 300,
+                            "source": "slk:Area2"
+                        },
+                        "DataA": {
+                            "value": 5,
+                            "source": "slk:DataA2"
+                        },
+                        "DataB": {
+                            "value": 0.1,
+                            "source": "slk:DataB2"
+                        },
+                        "DataD": {
+                            "value": 0.01,
+                            "source": "slk:DataD2"
+                        },
+                        "DataE": {
+                            "value": 0.01,
+                            "source": "slk:DataE2"
+                        },
+                        "UnitID": {
+                            "value": "u00I",
+                            "source": "slk:UnitID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "Dur": {
+                            "value": 12,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 12,
+                            "source": "slk:HeroDur3"
+                        },
+                        "Cool": {
+                            "value": 45,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 155,
+                            "source": "slk:Cost3"
+                        },
+                        "Area": {
+                            "value": 300,
+                            "source": "slk:Area3"
+                        },
+                        "DataA": {
+                            "value": 7,
+                            "source": "slk:DataA3"
+                        },
+                        "DataB": {
+                            "value": 0.1,
+                            "source": "slk:DataB3"
+                        },
+                        "DataD": {
+                            "value": 0.01,
+                            "source": "slk:DataD3"
+                        },
+                        "DataE": {
+                            "value": 0.01,
+                            "source": "slk:DataE3"
+                        },
+                        "UnitID": {
+                            "value": "u00I",
+                            "source": "slk:UnitID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "Dur": {
+                            "value": 12,
+                            "source": "slk:Dur4"
+                        },
+                        "HeroDur": {
+                            "value": 12,
+                            "source": "slk:HeroDur4"
+                        },
+                        "Cool": {
+                            "value": 45,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 170,
+                            "source": "slk:Cost4"
+                        },
+                        "Area": {
+                            "value": 300,
+                            "source": "slk:Area4"
+                        },
+                        "DataA": {
+                            "value": 9,
+                            "source": "slk:DataA4"
+                        },
+                        "DataB": {
+                            "value": 0.1,
+                            "source": "slk:DataB4"
+                        },
+                        "DataD": {
+                            "value": 0.01,
+                            "source": "slk:DataD4"
+                        },
+                        "DataE": {
+                            "value": 0.01,
+                            "source": "slk:DataE4"
+                        },
+                        "UnitID": {
+                            "value": "u00I",
+                            "source": "slk:UnitID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Nature's Attendants\"",
+                "Hotkey": "R",
+                "Researchhotkey": "\"R\"",
+                "Order": "tornado",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNNaturesAttendants",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNNaturesAttendants",
+                "Buttonpos": "2,2",
+                "Tip": [
+                    "Nature's Attendants - [Level 1]",
+                    "Nature's Attendants - [Level 2]",
+                    "Nature's Attendants - [Level 3]",
+                    "Nature's Attendants - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Releases 3 curative wisps into the area around Aiushtha.  These wisps heal for 10 health each second. |n|nCooldown:  45 seconds.",
+                    "Releases 5 curative wisps into the area around Aiushtha.  These wisps heal for 10 health each second. |n|nCooldown:  45 seconds.",
+                    "Releases 7 curative wisps into the area around Aiushtha.  These wisps heal for 10 health each second. |n|nCooldown:  45 seconds.",
+                    "Releases 9 curative wisps into the area around Aiushtha.  These wisps heal for 10 health each second. |n|nCooldown:  45 seconds."
+                ],
+                "Researchtip": [
+                    "Learn Nature's Attendants - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Releases a swarm of wisps to heal nearby allies in a 275 radius. Each wisp lasts 10 seconds and heals 10hp/sec.|n|nLevel 1 - 3 Wisps.|nLevel 2 - 5 Wisps.|nLevel 3 - 7 Wisps.|nLevel 4 - 9 Wisps. |n|nCooldown:  45 seconds."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0MW": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0MW",
+            "name": "Divided We Stand",
+            "static": {
+                "code": "AEev",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 3,
+                "reqLevel": 3,
+                "levelSkip": 7,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": []
+                },
+                {
+                    "level": 2,
+                    "values": []
+                },
+                {
+                    "level": 3,
+                    "values": []
+                }
+            ],
+            "text": {
+                "Name": "\"Divided We Stand\"",
+                "Researchhotkey": "\"D\"",
+                "Art": "ReplaceableTextures\\PassiveButtons\\BTNDividedWeStand",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNDividedWeStand.blp",
+                "Buttonpos": "3,2",
+                "Tip": [
+                    "Divided We Stand - [Level 1]",
+                    "Divided We Stand - [Level 2]",
+                    "Divided We Stand - [Level 3]"
+                ],
+                "Ubertip": [
+                    "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Causes you to respawn 20% faster.  |n|nScepter Upgradeable: Adds an extra Geomancer and adds stat sharing.",
+                    "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Causes you to respawn 20% faster.  |n|nScepter Upgradeable: Adds an extra Geomancer and adds stat sharing.",
+                    "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Causes you to respawn 20% faster.  |n|nScepter Upgradeable: Adds an extra Geomancer and adds stat sharing."
+                ],
+                "Researchtip": [
+                    "Learn Divided We Stand - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Causes you to respawn faster. |n|nLevel 1 - 1 Geomancer. 20% faster respawn time. |nLevel 2 - 2 Geomancers. 20% faster respawn time. |nLevel 3 - 3 Geomancers. 20% faster respawn time.  |n|nScepter Upgradeable: Adds an extra Geomancer and adds stat sharing."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0N7": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0N7",
+            "name": "Geostrike",
+            "static": {
+                "code": "Aven",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": 2,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs1"
+                        },
+                        "Dur": {
+                            "value": 2,
+                            "source": "slk:Dur1"
+                        },
+                        "HeroDur": {
+                            "value": 2,
+                            "source": "slk:HeroDur1"
+                        },
+                        "DataA": {
+                            "value": 7,
+                            "source": "slk:DataA1"
+                        },
+                        "DataB": {
+                            "value": 0.05,
+                            "source": "slk:DataB1"
+                        },
+                        "DataD": {
+                            "value": 15,
+                            "source": "slk:DataD1"
+                        },
+                        "BuffID": {
+                            "value": "B079,B079",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs2"
+                        },
+                        "Dur": {
+                            "value": 2,
+                            "source": "slk:Dur2"
+                        },
+                        "HeroDur": {
+                            "value": 2,
+                            "source": "slk:HeroDur2"
+                        },
+                        "DataA": {
+                            "value": 14,
+                            "source": "slk:DataA2"
+                        },
+                        "DataB": {
+                            "value": 0.1,
+                            "source": "slk:DataB2"
+                        },
+                        "DataD": {
+                            "value": 15,
+                            "source": "slk:DataD2"
+                        },
+                        "BuffID": {
+                            "value": "B079,B079",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs3"
+                        },
+                        "Dur": {
+                            "value": 2,
+                            "source": "slk:Dur3"
+                        },
+                        "HeroDur": {
+                            "value": 2,
+                            "source": "slk:HeroDur3"
+                        },
+                        "DataA": {
+                            "value": 21,
+                            "source": "slk:DataA3"
+                        },
+                        "DataB": {
+                            "value": 0.15,
+                            "source": "slk:DataB3"
+                        },
+                        "DataD": {
+                            "value": 15,
+                            "source": "slk:DataD3"
+                        },
+                        "BuffID": {
+                            "value": "B079,B079",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "air,enemies,ground,organic",
+                            "source": "slk:targs4"
+                        },
+                        "Dur": {
+                            "value": 2,
+                            "source": "slk:Dur4"
+                        },
+                        "HeroDur": {
+                            "value": 2,
+                            "source": "slk:HeroDur4"
+                        },
+                        "DataA": {
+                            "value": 28,
+                            "source": "slk:DataA4"
+                        },
+                        "DataB": {
+                            "value": 0.2,
+                            "source": "slk:DataB4"
+                        },
+                        "DataD": {
+                            "value": 15,
+                            "source": "slk:DataD4"
+                        },
+                        "BuffID": {
+                            "value": "B079,B079",
+                            "source": "slk:BuffID4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Geostrike\"",
+                "Researchhotkey": "\"G\"",
+                "Art": "ReplaceableTextures\\PassiveButtons\\BTNGeostrike",
+                "Buttonpos": "2,2",
+                "Tip": [
+                    "Geostrike - [Level 1]",
+                    "Geostrike - [Level 2]",
+                    "Geostrike - [Level 3]",
+                    "Geostrike - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Deals 7 damage per second for 2 seconds and slows movement speed by 5%. Stacks with other Geomancers.|n|nBuff placers do not stack",
+                    "Deals 14 damage per second for 2 seconds and slows movement speed by 10%. Stacks with other Geomancers.|n|nBuff placers do not stack",
+                    "Deals 21 damage per second for 2 seconds and slows movement speed by 15%. Stacks with other Geomancers.|n|nBuff placers do not stack",
+                    "Deals 28 damage per second for 2 seconds and slows movement speed by 20%. Stacks with other Geomancers.|n|nBuff placers do not stack"
+                ],
+                "Researchtip": [
+                    "Learn Geostrike - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "The Geomancer enchants his weapon with the essence of the earth, crushing the life from his enemies and numbing their legs. Slows target movement speed and deals damage per second. These effects are additive with other geomancers. Lasts 2 seconds. |n|nLevel 1 - 5% slow. 7 dps.  |nLevel 2 - 10% slow. 14 dps.  |nLevel 3 - 15% slow. 21 dps.  |nLevel 4 - 20% slow. 28 dps. |n|nBuff placers do not stack"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0N8": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0N8",
+            "name": "Poof",
+            "static": {
+                "code": "ANcl",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "ground,air,organic",
+                            "source": "slk:targs1"
+                        },
+                        "Cast": {
+                            "value": 1.2,
+                            "source": "slk:Cast1"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 80,
+                            "source": "slk:Cost1"
+                        },
+                        "Rng": {
+                            "value": 99999,
+                            "source": "slk:Rng1"
+                        },
+                        "DataB": {
+                            "value": 3,
+                            "source": "slk:DataB1"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC1"
+                        },
+                        "DataD": {
+                            "value": 0.98,
+                            "source": "slk:DataD1"
+                        },
+                        "DataF": {
+                            "value": "carrionscarabsoff",
+                            "source": "slk:DataF1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "ground,air,organic",
+                            "source": "slk:targs2"
+                        },
+                        "Cast": {
+                            "value": 1.2,
+                            "source": "slk:Cast2"
+                        },
+                        "Cool": {
+                            "value": 10,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 80,
+                            "source": "slk:Cost2"
+                        },
+                        "Rng": {
+                            "value": 99999,
+                            "source": "slk:Rng2"
+                        },
+                        "DataB": {
+                            "value": 3,
+                            "source": "slk:DataB2"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC2"
+                        },
+                        "DataD": {
+                            "value": 0.98,
+                            "source": "slk:DataD2"
+                        },
+                        "DataF": {
+                            "value": "carrionscarabsoff",
+                            "source": "slk:DataF2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "ground,air,organic",
+                            "source": "slk:targs3"
+                        },
+                        "Cast": {
+                            "value": 1.2,
+                            "source": "slk:Cast3"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 80,
+                            "source": "slk:Cost3"
+                        },
+                        "Rng": {
+                            "value": 99999,
+                            "source": "slk:Rng3"
+                        },
+                        "DataB": {
+                            "value": 3,
+                            "source": "slk:DataB3"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC3"
+                        },
+                        "DataD": {
+                            "value": 0.98,
+                            "source": "slk:DataD3"
+                        },
+                        "DataF": {
+                            "value": "carrionscarabsoff",
+                            "source": "slk:DataF3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "ground,air,organic",
+                            "source": "slk:targs4"
+                        },
+                        "Cast": {
+                            "value": 1.2,
+                            "source": "slk:Cast4"
+                        },
+                        "Cool": {
+                            "value": 6,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 80,
+                            "source": "slk:Cost4"
+                        },
+                        "Rng": {
+                            "value": 99999,
+                            "source": "slk:Rng4"
+                        },
+                        "DataB": {
+                            "value": 3,
+                            "source": "slk:DataB4"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC4"
+                        },
+                        "DataD": {
+                            "value": 0.98,
+                            "source": "slk:DataD4"
+                        },
+                        "DataF": {
+                            "value": "carrionscarabsoff",
+                            "source": "slk:DataF4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Poof\"",
+                "Hotkey": "F",
+                "Researchhotkey": "\"F\"",
+                "Order": "channel",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNDispelMagic.blp",
+                "Buttonpos": "1,2",
+                "Tip": [
+                    "Poof - [Level 1]",
+                    "Poof - [Level 2]",
+                    "Poof - [Level 3]",
+                    "Poof - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing 80 damage in 375 AOE in the departure and arrival locations.|n|nCooldown:  12",
+                    "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing 100 damage in 375 AOE in the departure and arrival locations.|n|nCooldown:  10",
+                    "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing 120 damage in 375 AOE in the departure and arrival locations.|n|nCooldown:  8",
+                    "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing 140 damage in 375 AOE in the departure and arrival locations. |n|nCooldown:  6"
+                ],
+                "Researchtip": [
+                    "Learn Poof - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing damage in 375 AOE in the departure and arrival locations. |n|nLevel 1 - 80 damage. |nLevel 2 - 100 damage. |nLevel 3 - 120 damage. |nLevel 4 - 140 damage. |n|nCooldown:  12/10/8/6 |nManacost:  80"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A0NB": {
+            "game_version_id": "6.83se",
+            "ability_id": "A0NB",
+            "name": "Earthbind",
+            "static": {
+                "code": "AHbz",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": 2,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground,neutral",
+                            "source": "slk:targs1"
+                        },
+                        "Cool": {
+                            "value": 20,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost1"
+                        },
+                        "Area": {
+                            "value": 220,
+                            "source": "slk:Area1"
+                        },
+                        "Rng": {
+                            "value": 500,
+                            "source": "slk:Rng1"
+                        },
+                        "DataA": {
+                            "value": 1,
+                            "source": "slk:DataA1"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground,neutral",
+                            "source": "slk:targs2"
+                        },
+                        "Cool": {
+                            "value": 16,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost2"
+                        },
+                        "Area": {
+                            "value": 220,
+                            "source": "slk:Area2"
+                        },
+                        "Rng": {
+                            "value": 750,
+                            "source": "slk:Rng2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground,neutral",
+                            "source": "slk:targs3"
+                        },
+                        "Cool": {
+                            "value": 12,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost3"
+                        },
+                        "Area": {
+                            "value": 220,
+                            "source": "slk:Area3"
+                        },
+                        "Rng": {
+                            "value": 1000,
+                            "source": "slk:Rng3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground,neutral",
+                            "source": "slk:targs4"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost4"
+                        },
+                        "Area": {
+                            "value": 220,
+                            "source": "slk:Area4"
+                        },
+                        "Rng": {
+                            "value": 1250,
+                            "source": "slk:Rng4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Earthbind\"",
+                "Hotkey": "E",
+                "Researchhotkey": "\"E\"",
+                "Order": "blizzard",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNEarthbind.blp",
+                "Buttonpos": "0,2",
+                "Tip": [
+                    "Earthbind - [Level 1]",
+                    "Earthbind - [Level 2]",
+                    "Earthbind - [Level 3]",
+                    "Earthbind - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE. Lasts 2 seconds. 500 casting range.  |n|nCooldown:  20 seconds.",
+                    "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE.  Lasts 2 seconds. 750 casting range.  |n|nCooldown:  16 seconds.",
+                    "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE.  Lasts 2 seconds. 1000 casting range.  |n|nCooldown:  12 seconds.",
+                    "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE.  Lasts 2 seconds. 1250 casting range.  |n|nCooldown:  8 seconds."
+                ],
+                "Researchtip": [
+                    "Learn Earthbind - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE. Lasts 2 seconds. |n|nLevel 1 - 500 casting range. |nLevel 2 - 750 casting range. |nLevel 3 - 1000 casting range. |nLevel 4 - 1250 casting range. |n|nCooldown:  20/16/12/8 seconds."
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A226": {
+            "game_version_id": "6.83se",
+            "ability_id": "A226",
+            "name": "Anchor Smash",
+            "static": {
+                "code": "Aroa",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": null,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs1"
+                        },
+                        "Cast": {
+                            "value": 0.2,
+                            "source": "slk:Cast1"
+                        },
+                        "Cool": {
+                            "value": 7,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 30,
+                            "source": "slk:Cost1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs2"
+                        },
+                        "Cast": {
+                            "value": 0.2,
+                            "source": "slk:Cast2"
+                        },
+                        "Cool": {
+                            "value": 6,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 40,
+                            "source": "slk:Cost2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs3"
+                        },
+                        "Cast": {
+                            "value": 0.2,
+                            "source": "slk:Cast3"
+                        },
+                        "Cool": {
+                            "value": 5,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 50,
+                            "source": "slk:Cost3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs4"
+                        },
+                        "Cast": {
+                            "value": 0.2,
+                            "source": "slk:Cast4"
+                        },
+                        "Cool": {
+                            "value": 4,
+                            "source": "slk:Cool4"
+                        },
+                        "Cost": {
+                            "value": 60,
+                            "source": "slk:Cost4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Anchor Smash\"",
+                "Hotkey": "C",
+                "Researchhotkey": "\"C\"",
+                "Order": "roar",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNAnchorSmash.blp",
+                "Buttonpos": "2,2",
+                "Tip": [
+                    "Anchor Smash - [Level 1]",
+                    "Anchor Smash - [Level 2]",
+                    "Anchor Smash - [Level 3]",
+                    "Anchor Smash - [Level 4]",
+                    "Quas - [Level 5]",
+                    "Quas - [Level 6]",
+                    "Quas - [Level 7]"
+                ],
+                "Ubertip": [
+                    "Leviathan swings his mighty anchor with a vengeance. Deals 75 physical damage to nearby enemy units and reduces their base attack damage by 45% for 6 seconds. |n|nCooldown:  7",
+                    "Leviathan swings his mighty anchor with a vengeance. Deals 125 physical damage to nearby enemy units and reduces their base attack damage by 50%  for 6 seconds. |n|nCooldown:  6",
+                    "Leviathan swings his mighty anchor with a vengeance. Deals 175 physical damage to nearby enemy units and reduces their base attack damage by 55%  for 6 seconds. |n|nCooldown:  5",
+                    "Leviathan swings his mighty anchor with a vengeance. Deals 225 physical damage to nearby enemy units and reduces their base attack damage by 60%  for 6 seconds. |n|nCooldown:  4",
+                    "1 HP regen per level per instance. |n|nUpgrading this skill will give you +2 Strength.",
+                    "1 HP regen per level per instance. |n|nUpgrading this skill will give you +2 Strength.",
+                    "1 HP regen per level per instance. |n|nUpgrading this skill will give you +2 Strength."
+                ],
+                "Researchtip": [
+                    "Learn Anchor Smash - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Leviathan swings his mighty anchor with a vengeance. Deals physical damage to nearby enemy units and reduces their base attack damage for 6 seconds. |n|nLevel 1 - 75 damage. 45% damage reduction. |nLevel 2 - 125 damage. 50% damage reduction.  |nLevel 3 - 175 damage. 55% damage reduction.  |nLevel 4 - 225 damage. 60% damage reduction.  |n|nCooldown:  7/6/5/4 |nManacost:  30/40/50/60"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": "maps/6.83se/extracted-data/tables/w3a.json",
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A29I": {
+            "game_version_id": "6.83se",
+            "ability_id": "A29I",
+            "name": "Ravage",
+            "static": {
+                "code": "ANht",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 3,
+                "reqLevel": 6,
+                "levelSkip": 5,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs1"
+                        },
+                        "Cool": {
+                            "value": 150,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 150,
+                            "source": "slk:Cost1"
+                        },
+                        "BuffID": {
+                            "value": "BNht",
+                            "source": "slk:BuffID1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs2"
+                        },
+                        "Cool": {
+                            "value": 150,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 225,
+                            "source": "slk:Cost2"
+                        },
+                        "BuffID": {
+                            "value": "BNht",
+                            "source": "slk:BuffID2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "none",
+                            "source": "slk:targs3"
+                        },
+                        "Cool": {
+                            "value": 150,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 325,
+                            "source": "slk:Cost3"
+                        },
+                        "BuffID": {
+                            "value": "BNht",
+                            "source": "slk:BuffID3"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Ravage\"",
+                "Hotkey": "V",
+                "Researchhotkey": "\"V\"",
+                "Order": "howlofterror",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNSeaGiantWarStomp.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNSeaGiantWarStomp.blp",
+                "Buttonpos": "3,2",
+                "Tip": [
+                    "Ravage - [Level 1]",
+                    "Ravage - [Level 2]",
+                    "Ravage - [Level 3]",
+                    "Howl of Terror - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Slams the ground, causing waves of spikes to propagate from the hero in all directions.  Deals 200 damage and stuns for 1.5 seconds. |n|nCooldown:  150",
+                    "Slams the ground, causing waves of spikes to propagate from the hero in all directions.  Deals 290 damage and stuns for 1.8 seconds. |n|nCooldown:  150",
+                    "Slams the ground, causing waves of spikes to propagate from the hero in all directions.  Deals 380 damage and stuns for 2.25 seconds. |n|nCooldown:  150",
+                    "The Hero lets loose a terrifying howl that reduces nearby enemy units' attack damage by 40% and armor by 6 for 20 seconds."
+                ],
+                "Researchtip": [
+                    "Learn Ravage - [Level %d]."
+                ],
+                "Researchubertip": [
+                    "Slams the ground, causing waves of spikes to ring the hero in all directions.  Deals damage and stuns. Area increases per level. |n|nLevel 1 - Deals 200 damage. 1.5 seconds stun. |nLevel 2 - Deals 290 damage. 1.8 seconds stun. |nLevel 3 - Deals 380 damage. 2.25 seconds stun. |n|nCooldown:  150"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": "maps/6.83se/extracted-data/tables/w3a.json",
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A2O6": {
+            "game_version_id": "6.83se",
+            "ability_id": "A2O6",
+            "name": "Stampede",
+            "static": {
+                "code": "AEfk",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 3,
+                "reqLevel": 6,
+                "levelSkip": 5,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground",
+                            "source": "slk:targs1"
+                        },
+                        "Cool": {
+                            "value": 90,
+                            "source": "slk:Cool1"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost1"
+                        },
+                        "DataB": {
+                            "value": 9999,
+                            "source": "slk:DataB1"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC1"
+                        },
+                        "DataD": {
+                            "value": 100,
+                            "source": "slk:DataD1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground",
+                            "source": "slk:targs2"
+                        },
+                        "Cool": {
+                            "value": 75,
+                            "source": "slk:Cool2"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost2"
+                        },
+                        "DataB": {
+                            "value": 9999,
+                            "source": "slk:DataB2"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC2"
+                        },
+                        "DataD": {
+                            "value": 100,
+                            "source": "slk:DataD2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "enemies,ground",
+                            "source": "slk:targs3"
+                        },
+                        "Cool": {
+                            "value": 60,
+                            "source": "slk:Cool3"
+                        },
+                        "Cost": {
+                            "value": 100,
+                            "source": "slk:Cost3"
+                        },
+                        "DataB": {
+                            "value": 9999,
+                            "source": "slk:DataB3"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC3"
+                        },
+                        "DataD": {
+                            "value": 100,
+                            "source": "slk:DataD3"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Stampede\"",
+                "Hotkey": "T",
+                "Researchhotkey": "\"T\"",
+                "Order": "fanofknives",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNStampede.blp",
+                "Researchart": "ReplaceableTextures\\CommandButtons\\BTNStampede.blp",
+                "Buttonpos": "3,2",
+                "Tip": [
+                    "Stampede - [Level 1]",
+                    "Stampede - [Level 2]",
+                    "Stampede - [Level 3]",
+                    "Plasma Field - [Level 4]"
+                ],
+                "Ubertip": [
+                    "Grants you and all allied player units max movement speed and zero collision for 3.75 seconds. Any units you or your allies come into collision with take 1x str damage and get slowed for 1.5 seconds. Enemies can only be affected by stampede impact once.  |n|nCooldown:  90",
+                    "Grants you and all allied player units max movement speed and zero collision for 3.75 seconds. Any units you or your allies come into collision with take 2x str damage and get slowed for 1.5 seconds. Enemies can only be affected by stampede impact once.  |n|nCooldown:  75",
+                    "Grants you and all allied player units max movement speed and zero collision for 3.75 seconds. Any units you or your allies come into collision with take 3x str damage and get slowed for 1.5 seconds. Enemies can only be affected by stampede impact once.  |n|nCooldown:  60",
+                    "Razor releases a wave energetic plasma which grows in power as it extends outwards. Deals damage to units both on expansion and on contraction. The further the plasma is from razor the more energy it has. 90 minimum damage and 185 maximum. Hits twice. |n|nCooldown:  14"
+                ],
+                "Researchtip": [
+                    "Learn Stampede - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "Grants you and all allied player units max movement speed and zero collision for a short duration. Any units you or your allies come into collision with take some damage and get slowed. Enemies can only be affected by stampede impact once. Lasts for 3.75 seconds. |n|nLevel 1 -  Deals 1x str damage and 1.5 seconds slow. |nLevel 2 - Deals 2x str damage and 1.5 seconds slow.  |nLevel 3 - Deals 3x str damage and 1.5 seconds slow.  |n|nCooldown:  90/75/60 |nManacost:  100"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": "maps/6.83se/extracted-data/tables/w3a.json",
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        },
+        "A2ON": {
+            "game_version_id": "6.83se",
+            "ability_id": "A2ON",
+            "name": "Double Edge",
+            "static": {
+                "code": "ANcl",
+                "comments": null,
+                "hero": null,
+                "item": null,
+                "race": null,
+                "levels": 4,
+                "reqLevel": 1,
+                "levelSkip": null,
+                "checkDep": 1,
+                "priority": null
+            },
+            "per_level": [
+                {
+                    "level": 1,
+                    "values": {
+                        "targs": {
+                            "value": "air,ground,organic,enemy,neutral",
+                            "source": "slk:targs1"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool1"
+                        },
+                        "Rng": {
+                            "value": 150,
+                            "source": "slk:Rng1"
+                        },
+                        "DataB": {
+                            "value": 1,
+                            "source": "slk:DataB1"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC1"
+                        },
+                        "DataD": {
+                            "value": 0.5,
+                            "source": "slk:DataD1"
+                        },
+                        "DataF": {
+                            "value": "acidbomb",
+                            "source": "slk:DataF1"
+                        }
+                    }
+                },
+                {
+                    "level": 2,
+                    "values": {
+                        "targs": {
+                            "value": "air,ground,organic,enemy,neutral",
+                            "source": "slk:targs2"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool2"
+                        },
+                        "Rng": {
+                            "value": 150,
+                            "source": "slk:Rng2"
+                        },
+                        "DataB": {
+                            "value": 1,
+                            "source": "slk:DataB2"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC2"
+                        },
+                        "DataD": {
+                            "value": 0.5,
+                            "source": "slk:DataD2"
+                        },
+                        "DataF": {
+                            "value": "acidbomb",
+                            "source": "slk:DataF2"
+                        }
+                    }
+                },
+                {
+                    "level": 3,
+                    "values": {
+                        "targs": {
+                            "value": "air,ground,organic,enemy,neutral",
+                            "source": "slk:targs3"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool3"
+                        },
+                        "Rng": {
+                            "value": 150,
+                            "source": "slk:Rng3"
+                        },
+                        "DataB": {
+                            "value": 1,
+                            "source": "slk:DataB3"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC3"
+                        },
+                        "DataD": {
+                            "value": 0.5,
+                            "source": "slk:DataD3"
+                        },
+                        "DataF": {
+                            "value": "acidbomb",
+                            "source": "slk:DataF3"
+                        }
+                    }
+                },
+                {
+                    "level": 4,
+                    "values": {
+                        "targs": {
+                            "value": "air,ground,organic,enemy,neutral",
+                            "source": "slk:targs4"
+                        },
+                        "Cool": {
+                            "value": 8,
+                            "source": "slk:Cool4"
+                        },
+                        "Rng": {
+                            "value": 150,
+                            "source": "slk:Rng4"
+                        },
+                        "DataB": {
+                            "value": 1,
+                            "source": "slk:DataB4"
+                        },
+                        "DataC": {
+                            "value": 1,
+                            "source": "slk:DataC4"
+                        },
+                        "DataD": {
+                            "value": 0.5,
+                            "source": "slk:DataD4"
+                        },
+                        "DataF": {
+                            "value": "acidbomb",
+                            "source": "slk:DataF4"
+                        }
+                    }
+                }
+            ],
+            "text": {
+                "Name": "\"Double Edge\"",
+                "Hotkey": "D",
+                "Researchhotkey": "\"D\"",
+                "Order": "channel",
+                "Art": "ReplaceableTextures\\CommandButtons\\BTNArcaniteMelee.blp",
+                "Buttonpos": "1,2",
+                "Tip": [
+                    "Double Edge - [Level 1]",
+                    "Double Edge - [Level 2]",
+                    "Double Edge - [Level 3]",
+                    "Double Edge - [Level 4]"
+                ],
+                "Ubertip": [
+                    "The Warchief reaches inward and expends a tremendous amount of energy in a powerful attack.  It deals 175 damage around his enemy and to himself. |n|nCooldown:  8",
+                    "The Warchief reaches inward and expends a tremendous amount of energy in a powerful attack.  It deals 250 damage around his enemy and to himself. |n|nCooldown:  8",
+                    "The Warchief reaches inward and expends a tremendous amount of energy in a powerful attack.  It deals 325 damage around his enemy and to himself. |n|nCooldown:  8",
+                    "The Warchief reaches inward and expends a tremendous amount of energy in a powerful attack.  It deals 400 damage around his enemy and to himself. |n|nCooldown:  8"
+                ],
+                "Researchtip": [
+                    "Learn Double Edge - [Level %d]"
+                ],
+                "Researchubertip": [
+                    "The Centaur summons a tremendous amount of inner strength and releases a very powerful attack. It can only be done at melee range, and it damages both the Warchief and the enemy units around the target. |n|nLevel 1 - Deals 175 damage. |nLevel 2 - Deals 250 damage. |nLevel 3 - Deals 325 damage.|nLevel 4 - Deals 400 damage. |n|nCooldown:  8"
+                ]
+            },
+            "w3a_unmapped": [],
+            "sources": {
+                "slk": "maps/6.83se/extracted-data/tables/slk_AbilityData.json",
+                "w3a": null,
+                "profile": "maps/6.83se/extracted-data/tables/profile.json"
+            },
+            "status": {
+                "stored_values": "VERIFIED",
+                "stored_values_note": "VERIFIED = every value read directly from one AbilityData.slk cell (TC-002). PARTIALLY_VERIFIED = at least one value depends on RULE-W3A-LEVEL (TC-001).",
+                "gameplay_effect": "NOT_AVAILABLE",
+                "gameplay_effect_note": "Stored values are what the object editor holds. DotA implements many spells in script, so whether a stored field is actually used is not established. Game logic for this version is a native DLL (not analysed by owner decision B1)."
+            }
+        }
+    }
+}

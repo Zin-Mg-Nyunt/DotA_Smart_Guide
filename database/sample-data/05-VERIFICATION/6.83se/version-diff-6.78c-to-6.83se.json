@@ -1,0 +1,1365 @@
+{
+    "from": "6.78c-ai-1.4e",
+    "to": "6.83se",
+    "note": "Diff of stored data. UNCHANGED means the stored data and tooltip text are equal; it does not prove that 6.83se dota.dll behaves the same.",
+    "reading_notes": [
+        "A hero ability CHANGED only in \"tooltip\" usually means a balance change done in dota.dll: the tooltip shows new numbers while the stored values stayed the same. Trust the 6.83se tooltip numbers over the stored values there.",
+        "Items: cost/stats/abilities compare stored values; components compare the first recipe (6.83se recipes come from tooltips)."
+    ],
+    "heroes": {
+        "Emoo": {
+            "status": "CHANGED",
+            "name": "Enchantress",
+            "stats_changed": [
+                "stats.def",
+                "stats.nsight",
+                "stats.spd"
+            ],
+            "stats_detail": {
+                "stats.def": [
+                    null,
+                    -1
+                ],
+                "stats.nsight": [
+                    1800,
+                    800
+                ],
+                "stats.spd": [
+                    310,
+                    335
+                ]
+            },
+            "kit": "CHANGED",
+            "abilities": {
+                "A01B": "UNCHANGED",
+                "A0DW": "CHANGED",
+                "A0DX": "UNCHANGED",
+                "A0DY": "UNCHANGED",
+                "Aamk": "UNCHANGED"
+            }
+        },
+        "H000": {
+            "status": "CHANGED",
+            "name": "Centaur Warchief",
+            "stats_changed": [],
+            "stats_detail": [],
+            "kit": "CHANGED",
+            "abilities": {
+                "A00S": "CHANGED",
+                "A00V": "UNCHANGED",
+                "A2O6": "CHANGED",
+                "A2ON": "UNCHANGED",
+                "Aamk": "UNCHANGED"
+            }
+        },
+        "H00I": {
+            "status": "CHANGED",
+            "name": "Geomancer",
+            "stats_changed": [
+                "movement.turnRate",
+                "stats.def",
+                "stats.nsight",
+                "stats.spd"
+            ],
+            "stats_detail": {
+                "movement.turnRate": [
+                    0.5,
+                    0.65
+                ],
+                "stats.def": [
+                    3,
+                    2
+                ],
+                "stats.nsight": [
+                    1800,
+                    800
+                ],
+                "stats.spd": [
+                    305,
+                    315
+                ]
+            },
+            "kit": "CHANGED",
+            "abilities": {
+                "A0MW": "CHANGED",
+                "A0N7": "UNCHANGED",
+                "A0N8": "CHANGED",
+                "A0NB": "UNCHANGED",
+                "Aamk": "UNCHANGED"
+            }
+        },
+        "Ofar": {
+            "status": "CHANGED",
+            "name": "Tidehunter",
+            "stats_changed": [
+                "stats.spd"
+            ],
+            "stats_detail": {
+                "stats.spd": [
+                    310,
+                    305
+                ]
+            },
+            "kit": "CHANGED",
+            "abilities": {
+                "A046": "UNCHANGED",
+                "A04E": "CHANGED",
+                "A226": "CHANGED",
+                "A29I": "CHANGED",
+                "Aamk": "UNCHANGED"
+            }
+        }
+    },
+    "abilities": {
+        "Emoo/A01B": {
+            "status": "UNCHANGED",
+            "name": "Nature's Attendants",
+            "changed": []
+        },
+        "Emoo/A0DW": {
+            "status": "CHANGED",
+            "name": "Untouchable",
+            "changed": [
+                "tooltip"
+            ]
+        },
+        "Emoo/A0DX": {
+            "status": "UNCHANGED",
+            "name": "Enchant",
+            "changed": []
+        },
+        "Emoo/A0DY": {
+            "status": "UNCHANGED",
+            "name": "Impetus",
+            "changed": []
+        },
+        "Emoo/Aamk": {
+            "status": "UNCHANGED",
+            "name": "Attribute Bonus",
+            "changed": []
+        },
+        "H000/A00S": {
+            "status": "CHANGED",
+            "name": "Hoof Stomp",
+            "changed": [
+                "stored_values"
+            ]
+        },
+        "H000/A00V": {
+            "status": "UNCHANGED",
+            "name": "Return",
+            "changed": []
+        },
+        "H000/A2O6": {
+            "status": "CHANGED",
+            "name": "Stampede",
+            "changed": [
+                "tooltip",
+                "stored_values"
+            ]
+        },
+        "H000/A2ON": {
+            "status": "UNCHANGED",
+            "name": "Double Edge",
+            "changed": []
+        },
+        "H000/Aamk": {
+            "status": "UNCHANGED",
+            "name": "Attribute Bonus",
+            "changed": []
+        },
+        "H00I/A0MW": {
+            "status": "CHANGED",
+            "name": "Divided We Stand",
+            "changed": [
+                "tooltip"
+            ]
+        },
+        "H00I/A0N7": {
+            "status": "UNCHANGED",
+            "name": "Geostrike",
+            "changed": []
+        },
+        "H00I/A0N8": {
+            "status": "CHANGED",
+            "name": "Poof",
+            "changed": [
+                "stored_values"
+            ]
+        },
+        "H00I/A0NB": {
+            "status": "UNCHANGED",
+            "name": "Earthbind",
+            "changed": []
+        },
+        "H00I/Aamk": {
+            "status": "UNCHANGED",
+            "name": "Attribute Bonus",
+            "changed": []
+        },
+        "Ofar/A046": {
+            "status": "UNCHANGED",
+            "name": "Gush",
+            "changed": []
+        },
+        "Ofar/A04E": {
+            "status": "CHANGED",
+            "name": "Kraken Shell",
+            "changed": [
+                "tooltip",
+                "stored_values"
+            ]
+        },
+        "Ofar/A226": {
+            "status": "CHANGED",
+            "name": "Anchor Smash",
+            "changed": [
+                "tooltip"
+            ]
+        },
+        "Ofar/A29I": {
+            "status": "CHANGED",
+            "name": "Ravage",
+            "changed": [
+                "tooltip"
+            ]
+        },
+        "Ofar/Aamk": {
+            "status": "UNCHANGED",
+            "name": "Attribute Bonus",
+            "changed": []
+        }
+    },
+    "items": {
+        "Aghanim's Scepter": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I0AY",
+            "item_id_6.83se": "I000",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Arcane Sanctum"
+                ]
+            }
+        },
+        "Animal Courier": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I05J",
+            "item_id_6.83se": "I05J",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    150,
+                    120
+                ]
+            },
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Ancient of Wonders",
+                    "Tomb of Relics"
+                ],
+                "6.83se": [
+                    "Ancient of Wonders",
+                    "Tomb of Relics"
+                ]
+            }
+        },
+        "Assault Cuirass": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0BJ",
+            "item_id_6.83se": "I0BJ",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    5350,
+                    5250
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Battle Fury": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I099",
+            "item_id_6.83se": "I099",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Ancient Weaponry"
+                ]
+            }
+        },
+        "Belt of Giant Strength": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I043",
+            "item_id_6.83se": "I043",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Black King Bar": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0FZ",
+            "item_id_6.83se": "I0FZ",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    3910,
+                    3975
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Blade Mail": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I08O",
+            "item_id_6.83se": "I08O",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Protectorate"
+                ]
+            }
+        },
+        "Blade of Alacrity": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I044",
+            "item_id_6.83se": "I044",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Boots of Elvenskin": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I02R",
+            "item_id_6.83se": "I02R",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Boots of Speed": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I02O",
+            "item_id_6.83se": "I02O",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ]
+            }
+        },
+        "Boots of Travel": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I06B",
+            "item_id_6.83se": "I06B",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Broadsword": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I046",
+            "item_id_6.83se": "I046",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Chainmail": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I047",
+            "item_id_6.83se": "I047",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Circlet of Nobility": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I02Y",
+            "item_id_6.83se": "I02Y",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    185,
+                    165
+                ]
+            },
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Clarity Potion": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I05D",
+            "item_id_6.83se": "I05D",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Ancient of Wonders",
+                    "Tomb of Relics"
+                ],
+                "6.83se": [
+                    "Ancient of Wonders",
+                    "Tomb of Relics"
+                ]
+            }
+        },
+        "Claymore": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I048",
+            "item_id_6.83se": "I048",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Crimson Guard": {
+            "status": "NEW",
+            "item_id_6.83se": "I0QY"
+        },
+        "Gloves of Haste": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I02P",
+            "item_id_6.83se": "I02P",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Merchant"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Merchant"
+                ]
+            }
+        },
+        "Guinsoo's Scythe of Vyse": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0AL",
+            "item_id_6.83se": "I0AL",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Arcane Sanctum"
+                ]
+            }
+        },
+        "Headdress of Rejuvenation": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I063",
+            "item_id_6.83se": "I063",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    603,
+                    600
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Heart of Tarrasque": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I0A9",
+            "item_id_6.83se": "I0A9",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Hood of Defiance": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0BM",
+            "item_id_6.83se": "I0BM",
+            "changed": [
+                "stats",
+                "abilities"
+            ],
+            "detail": {
+                "stats": [
+                    {
+                        "HP_REGEN": 8.0
+                    },
+                    {
+                        "HP_REGEN": 9.0
+                    }
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Protectorate"
+                ]
+            }
+        },
+        "Hyperstone": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I04F",
+            "item_id_6.83se": "I04F",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    2100,
+                    2000
+                ]
+            },
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Ironwood Branch": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I04G",
+            "item_id_6.83se": "I04G",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    53,
+                    50
+                ]
+            },
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Khadgar's Pipe of Insight": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0K6",
+            "item_id_6.83se": "I0K6",
+            "changed": [
+                "cost",
+                "stats",
+                "abilities"
+            ],
+            "detail": {
+                "cost": [
+                    3628,
+                    3525
+                ],
+                "stats": [
+                    {
+                        "HP_REGEN": 11.0
+                    },
+                    {
+                        "HP_REGEN": 9.0
+                    }
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Mask of Death": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04K",
+            "item_id_6.83se": "I04K",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ]
+            }
+        },
+        "Mekansm": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I093",
+            "item_id_6.83se": "I093",
+            "changed": [
+                "cost",
+                "abilities"
+            ],
+            "detail": {
+                "cost": [
+                    2306,
+                    2300
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Messerschmidt's Reaver": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04L",
+            "item_id_6.83se": "I04L",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Mithril Hammer": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04M",
+            "item_id_6.83se": "I04M",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Mystic Staff": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04N",
+            "item_id_6.83se": "I04N",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Nathrezim Buckler": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I066",
+            "item_id_6.83se": "I066",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    803,
+                    800
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Observer Wards": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I05G",
+            "item_id_6.83se": "I05G",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Ogre Axe": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04O",
+            "item_id_6.83se": "I04O",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Perseverance": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I062",
+            "item_id_6.83se": "I062",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Gateway Relics"
+                ]
+            }
+        },
+        "Planeswalker's Cloak": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I04P",
+            "item_id_6.83se": "I04P",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ]
+            }
+        },
+        "Plate Mail": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04Q",
+            "item_id_6.83se": "I04Q",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Point Booster": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04R",
+            "item_id_6.83se": "I04R",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Power Treads": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I02T",
+            "item_id_6.83se": "I02T",
+            "changed": [
+                "stats",
+                "components"
+            ],
+            "detail": {
+                "stats": [
+                    {
+                        "AGI": 8.0,
+                        "MOVE_SPEED": 55.0,
+                        "ATTACK_SPEED": 0.3
+                    },
+                    {
+                        "AGI": 8.0,
+                        "MOVE_SPEED": 50.0,
+                        "ATTACK_SPEED": 0.3
+                    }
+                ],
+                "components": [
+                    [
+                        "bootsofelvenskin",
+                        "bootsofspeed",
+                        "glovesofhaste"
+                    ],
+                    [
+                        "beltofgiantstrength",
+                        "bootsofelvenskin",
+                        "bootsofspeed",
+                        "glovesofhaste",
+                        "none",
+                        "none",
+                        "robeofthemagi"
+                    ]
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Gateway Relics"
+                ]
+            }
+        },
+        "Quelling Blade": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0HR",
+            "item_id_6.83se": "I0HR",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Radiance": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0A8",
+            "item_id_6.83se": "I0A8",
+            "changed": [
+                "stats",
+                "abilities"
+            ],
+            "detail": {
+                "stats": [
+                    {
+                        "DAMAGE": 60.0
+                    },
+                    {
+                        "DAMAGE": 65.0
+                    }
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Ring of Aquila": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0P1",
+            "item_id_6.83se": "I0P1",
+            "changed": [
+                "cost",
+                "stats",
+                "abilities"
+            ],
+            "detail": {
+                "cost": [
+                    985,
+                    1010
+                ],
+                "stats": [
+                    {
+                        "ARMOR": 1.0,
+                        "STR": 3.0,
+                        "AGI": 6.0,
+                        "INT": 3.0,
+                        "DAMAGE": 9.0
+                    },
+                    {
+                        "ARMOR": 1.0,
+                        "STR": 3.0,
+                        "AGI": 9.0,
+                        "INT": 3.0,
+                        "DAMAGE": 9.0
+                    }
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Supportive Vestments"
+                ]
+            }
+        },
+        "Ring of Basilius": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I067",
+            "item_id_6.83se": "I067",
+            "changed": [
+                "cost",
+                "abilities"
+            ],
+            "detail": {
+                "cost": [
+                    500,
+                    525
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Supportive Vestments"
+                ]
+            }
+        },
+        "Ring of Health": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04T",
+            "item_id_6.83se": "I04T",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Laboratory",
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Goblin Laboratory",
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Ring of Protection": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I04U",
+            "item_id_6.83se": "I04U",
+            "changed": [
+                "cost",
+                "stats"
+            ],
+            "detail": {
+                "cost": [
+                    175,
+                    200
+                ],
+                "stats": [
+                    {
+                        "ARMOR": 2.0
+                    },
+                    {
+                        "ARMOR": 3.0
+                    }
+                ]
+            },
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Ring of Regeneration": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04V",
+            "item_id_6.83se": "I04V",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ]
+            }
+        },
+        "Robe of the Magi": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04W",
+            "item_id_6.83se": "I04W",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Sacred Relic": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04X",
+            "item_id_6.83se": "I04X",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Shiva's Guard": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I00Z",
+            "item_id_6.83se": "I00Z",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Slippers of Agility": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04Y",
+            "item_id_6.83se": "I04Y",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Sobi Mask": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I04Z",
+            "item_id_6.83se": "I04Z",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ],
+                "6.83se": [
+                    "Cache of the Quel'thelan",
+                    "Demonic Artifacts",
+                    "Goblin Laboratory"
+                ]
+            }
+        },
+        "Soul Ring": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I0LL",
+            "item_id_6.83se": "I0LL",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Staff of Wizardry": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I050",
+            "item_id_6.83se": "I050",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Stout Shield": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I051",
+            "item_id_6.83se": "I051",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Laboratory",
+                    "Weapons Dealer"
+                ],
+                "6.83se": [
+                    "Goblin Laboratory",
+                    "Weapons Dealer"
+                ]
+            }
+        },
+        "Ultimate Orb": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I052",
+            "item_id_6.83se": "I052",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ],
+                "6.83se": [
+                    "Goblin Merchant",
+                    "Sena The Accessorizer"
+                ]
+            }
+        },
+        "Vanguard": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0BA",
+            "item_id_6.83se": "I0BA",
+            "changed": [
+                "abilities"
+            ],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": [
+                    "Protectorate"
+                ]
+            }
+        },
+        "Vitality Booster": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I053",
+            "item_id_6.83se": "I053",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Vladmir's Offering": {
+            "status": "CHANGED",
+            "item_id_6.78c": "I0BG",
+            "item_id_6.83se": "I0BG",
+            "changed": [
+                "cost"
+            ],
+            "detail": {
+                "cost": [
+                    2050,
+                    2075
+                ]
+            },
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        },
+        "Void Stone": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I054",
+            "item_id_6.83se": "I054",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": false,
+            "shops": {
+                "6.78c": [
+                    "Leragas The Vile"
+                ],
+                "6.83se": [
+                    "Leragas The Vile"
+                ]
+            }
+        },
+        "Wraith Band": {
+            "status": "UNCHANGED",
+            "item_id_6.78c": "I06J",
+            "item_id_6.83se": "I06J",
+            "changed": [],
+            "detail": [],
+            "recipe_compared": true,
+            "shops": {
+                "6.78c": null,
+                "6.83se": null
+            }
+        }
+    },
+    "constants": {
+        "DayLength": {
+            "status": "CHANGED",
+            "values": [
+                "450.0",
+                "300.0"
+            ]
+        },
+        "HeroExpRange": {
+            "status": "CHANGED",
+            "values": [
+                "1225.0",
+                "0.0"
+            ]
+        }
+    }
+}

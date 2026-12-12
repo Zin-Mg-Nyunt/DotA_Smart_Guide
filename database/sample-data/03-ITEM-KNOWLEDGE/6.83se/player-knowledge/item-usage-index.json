@@ -1,0 +1,512 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Derived index of 6.83se build claims per item.",
+    "items": {
+        "I0BA": {
+            "item_id": "I0BA",
+            "item_family": "Vanguard",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "SITUATIONAL",
+                    "claim_id": "HB-H000-SITUATIONAL-04",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "by game state"
+                },
+                {
+                    "hero_id": "Ofar",
+                    "hero": "Tidehunter",
+                    "phase": "LATE",
+                    "claim_id": "HB-Ofar-LATE-04",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I02T": {
+            "item_id": "I02T",
+            "item_family": "Power Treads",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "CORE",
+                    "claim_id": "HB-Emoo-CORE-02",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-09",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "one of 假腿 or 相位"
+                },
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-01",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I02O": {
+            "item_id": "I02O",
+            "item_family": "Boots of Speed",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-11",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0K6": {
+            "item_id": "I0K6",
+            "item_family": "Khadgar's Pipe of Insight",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-06",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "upgrade from 挑战 when affordable"
+                },
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-03",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I06B": {
+            "item_id": "I06B",
+            "item_family": "Boots of Travel",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-09",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-12",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-02",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "Ofar",
+                    "hero": "Tidehunter",
+                    "phase": "LATE",
+                    "claim_id": "HB-Ofar-LATE-03",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0A8": {
+            "item_id": "I0A8",
+            "item_family": "Radiance",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "LATE",
+                    "claim_id": "HB-H000-LATE-13",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I04Y": {
+            "item_id": "I04Y",
+            "item_family": "Slippers of Agility",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04G": {
+            "item_id": "I04G",
+            "item_family": "Ironwood Branch",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I0LL": {
+            "item_id": "I0LL",
+            "item_family": "Soul Ring",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I06J": {
+            "item_id": "I06J",
+            "item_family": "Wraith Band",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I0FZ": {
+            "item_id": "I0FZ",
+            "item_family": "Black King Bar",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-07",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0AL": {
+            "item_id": "I0AL",
+            "item_family": "Guinsoo's Scythe of Vyse",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-05",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I05J": {
+            "item_id": "I05J",
+            "item_family": "Animal Courier",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I067": {
+            "item_id": "I067",
+            "item_family": "Ring of Basilius",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "START",
+                    "claim_id": "HB-Emoo-START-01",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "tree-eating start suits a jungling style"
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I093": {
+            "item_id": "I093",
+            "item_family": "Mekansm",
+            "recommended_for": [
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-04",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I000": {
+            "item_id": "I000",
+            "item_family": "Aghanim's Scepter",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "CORE",
+                    "claim_id": "HB-Emoo-CORE-04",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I05G": {
+            "item_id": "I05G",
+            "item_family": "Observer Wards",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I0HR": {
+            "item_id": "I0HR",
+            "item_family": "Quelling Blade",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I051": {
+            "item_id": "I051",
+            "item_family": "Stout Shield",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "EARLY",
+                    "claim_id": "HB-H000-EARLY-02",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "can be replaced by consumables"
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I04X": {
+            "item_id": "I04X",
+            "item_family": "Sacred Relic",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I08O": {
+            "item_id": "I08O",
+            "item_family": "Blade Mail",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-08",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0A9": {
+            "item_id": "I0A9",
+            "item_family": "Heart of Tarrasque",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-11",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "LATE",
+                    "claim_id": "HB-H000-LATE-14",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-06",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "Ofar",
+                    "hero": "Tidehunter",
+                    "phase": "LATE",
+                    "claim_id": "HB-Ofar-LATE-06",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0BG": {
+            "item_id": "I0BG",
+            "item_family": "Vladmir's Offering",
+            "recommended_for": [
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-05",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0BJ": {
+            "item_id": "I0BJ",
+            "item_family": "Assault Cuirass",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-10",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "LATE",
+                    "claim_id": "HB-H000-LATE-15",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                },
+                {
+                    "hero_id": "H00I",
+                    "hero": "Geomancer",
+                    "phase": "LATE",
+                    "claim_id": "HB-H00I-LATE-07",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I04R": {
+            "item_id": "I04R",
+            "item_family": "Point Booster",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04P": {
+            "item_id": "I04P",
+            "item_family": "Planeswalker's Cloak",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I0BM": {
+            "item_id": "I0BM",
+            "item_family": "Hood of Defiance",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "CORE",
+                    "claim_id": "HB-H000-CORE-05",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "condition": "usually needed; later to 笛子"
+                },
+                {
+                    "hero_id": "Ofar",
+                    "hero": "Tidehunter",
+                    "phase": "LATE",
+                    "claim_id": "HB-Ofar-LATE-02",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I099": {
+            "item_id": "I099",
+            "item_family": "Battle Fury",
+            "recommended_for": [
+                {
+                    "hero_id": "Ofar",
+                    "hero": "Tidehunter",
+                    "phase": "LATE",
+                    "claim_id": "HB-Ofar-LATE-05",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I02Y": {
+            "item_id": "I02Y",
+            "item_family": "Circlet of Nobility",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I05D": {
+            "item_id": "I05D",
+            "item_family": "Clarity Potion",
+            "recommended_for": [
+                {
+                    "hero_id": "H000",
+                    "hero": "Centaur Warchief",
+                    "phase": "EARLY",
+                    "claim_id": "HB-H000-EARLY-01",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": "early mana needs"
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I00Z": {
+            "item_id": "I00Z",
+            "item_family": "Shiva's Guard",
+            "recommended_for": [
+                {
+                    "hero_id": "Emoo",
+                    "hero": "Enchantress",
+                    "phase": "LATE",
+                    "claim_id": "HB-Emoo-LATE-06",
+                    "knowledge_status": "PROVISIONAL",
+                    "condition": null
+                }
+            ],
+            "advised_against_for": []
+        },
+        "I0P1": {
+            "item_id": "I0P1",
+            "item_family": "Ring of Aquila",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04K": {
+            "item_id": "I04K",
+            "item_family": "Mask of Death",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I053": {
+            "item_id": "I053",
+            "item_family": "Vitality Booster",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04U": {
+            "item_id": "I04U",
+            "item_family": "Ring of Protection",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04F": {
+            "item_id": "I04F",
+            "item_family": "Hyperstone",
+            "recommended_for": [],
+            "advised_against_for": []
+        },
+        "I04Q": {
+            "item_id": "I04Q",
+            "item_family": "Plate Mail",
+            "recommended_for": [],
+            "advised_against_for": []
+        }
+    }
+}

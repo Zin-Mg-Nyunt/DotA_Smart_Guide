@@ -1,0 +1,434 @@
+{
+    "game_version_id": "6.83se",
+    "meta": {
+        "formulas": [
+            "F-09",
+            "F-10"
+        ],
+        "armor_reduction_constant": {
+            "DefenseArmor": 0.06,
+            "origin": "engine default (S-014, patch 1.27.1 copy)"
+        },
+        "status": "UNVERIFIED (dota.dll, Q7)",
+        "column_order_evidence": "S-014 comment lists SMALL, MEDIUM, LARGE, FORT, NORMAL, HERO, DIVINE, NONE; the engine-default Pierce row (2.00, 0.75, 1.00, 0.35, -, 0.50, -, 1.50) equals the official S-015 chart for Light, Medium, Heavy, Fort, Hero, Unarmored."
+    },
+    "attack_vs_armor": {
+        "normal": {
+            "multipliers": {
+                "Small (Light)": 1.0,
+                "Medium": 1.5,
+                "Large (Heavy)": 1.25,
+                "Fortified": 0.7,
+                "Normal": 1.0,
+                "Hero": 0.75,
+                "Divine": 0.05,
+                "Unarmored": 1.0
+            },
+            "origin": "map (war3mapMisc)",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusNormal"
+        },
+        "pierce": {
+            "multipliers": {
+                "Small (Light)": 2.0,
+                "Medium": 0.75,
+                "Large (Heavy)": 0.75,
+                "Fortified": 0.35,
+                "Normal": 1.0,
+                "Hero": 0.5,
+                "Divine": 0.05,
+                "Unarmored": 1.5
+            },
+            "origin": "map (war3mapMisc)",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusPierce"
+        },
+        "siege": {
+            "multipliers": {
+                "Small (Light)": 1.0,
+                "Medium": 0.5,
+                "Large (Heavy)": 1.25,
+                "Fortified": 1.5,
+                "Normal": 1.0,
+                "Hero": 0.75,
+                "Divine": 0.05,
+                "Unarmored": 1.0
+            },
+            "origin": "map (war3mapMisc)",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusSiege"
+        },
+        "magic": {
+            "multipliers": {
+                "Small (Light)": 1.25,
+                "Medium": 0.75,
+                "Large (Heavy)": 2.0,
+                "Fortified": 0.35,
+                "Normal": 1.0,
+                "Hero": 0.75,
+                "Divine": 0.05,
+                "Unarmored": 1.0
+            },
+            "origin": "map (war3mapMisc)",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusMagic"
+        },
+        "chaos": {
+            "multipliers": {
+                "Small (Light)": 1.0,
+                "Medium": 1.0,
+                "Large (Heavy)": 1.0,
+                "Fortified": 0.4,
+                "Normal": 1.0,
+                "Hero": 1.0,
+                "Divine": 1.0,
+                "Unarmored": 1.0
+            },
+            "origin": "map (war3mapMisc)",
+            "status": "VERIFIED (stored value); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusChaos"
+        },
+        "spells": {
+            "multipliers": {
+                "Small (Light)": 1.0,
+                "Medium": 1.0,
+                "Large (Heavy)": 1.0,
+                "Fortified": 1.0,
+                "Normal": 1.0,
+                "Hero": 0.7,
+                "Divine": 0.05,
+                "Unarmored": 1.0
+            },
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusSpells"
+        },
+        "hero": {
+            "multipliers": {
+                "Small (Light)": 1.0,
+                "Medium": 1.0,
+                "Large (Heavy)": 1.0,
+                "Fortified": 0.5,
+                "Normal": 1.0,
+                "Hero": 1.0,
+                "Divine": 0.05,
+                "Unarmored": 1.0
+            },
+            "origin": "engine default (S-014, patch 1.27.1 copy)",
+            "status": "PARTIALLY_VERIFIED (assumption A-3); runtime use NOT_AVAILABLE (dota.dll, Q7)",
+            "constant": "DamageBonusHero"
+        }
+    },
+    "armor_multiplier_table": [
+        {
+            "armor": -20,
+            "damage_multiplier": 1.7099,
+            "reduction_pct": -70.99
+        },
+        {
+            "armor": -19,
+            "damage_multiplier": 1.6914,
+            "reduction_pct": -69.14
+        },
+        {
+            "armor": -18,
+            "damage_multiplier": 1.6717,
+            "reduction_pct": -67.17
+        },
+        {
+            "armor": -17,
+            "damage_multiplier": 1.6507,
+            "reduction_pct": -65.07
+        },
+        {
+            "armor": -16,
+            "damage_multiplier": 1.6284,
+            "reduction_pct": -62.84
+        },
+        {
+            "armor": -15,
+            "damage_multiplier": 1.6047,
+            "reduction_pct": -60.47
+        },
+        {
+            "armor": -14,
+            "damage_multiplier": 1.5795,
+            "reduction_pct": -57.95
+        },
+        {
+            "armor": -13,
+            "damage_multiplier": 1.5526,
+            "reduction_pct": -55.26
+        },
+        {
+            "armor": -12,
+            "damage_multiplier": 1.5241,
+            "reduction_pct": -52.41
+        },
+        {
+            "armor": -11,
+            "damage_multiplier": 1.4937,
+            "reduction_pct": -49.37
+        },
+        {
+            "armor": -10,
+            "damage_multiplier": 1.4614,
+            "reduction_pct": -46.14
+        },
+        {
+            "armor": -9,
+            "damage_multiplier": 1.427,
+            "reduction_pct": -42.7
+        },
+        {
+            "armor": -8,
+            "damage_multiplier": 1.3904,
+            "reduction_pct": -39.04
+        },
+        {
+            "armor": -7,
+            "damage_multiplier": 1.3515,
+            "reduction_pct": -35.15
+        },
+        {
+            "armor": -6,
+            "damage_multiplier": 1.3101,
+            "reduction_pct": -31.01
+        },
+        {
+            "armor": -5,
+            "damage_multiplier": 1.2661,
+            "reduction_pct": -26.61
+        },
+        {
+            "armor": -4,
+            "damage_multiplier": 1.2193,
+            "reduction_pct": -21.93
+        },
+        {
+            "armor": -3,
+            "damage_multiplier": 1.1694,
+            "reduction_pct": -16.94
+        },
+        {
+            "armor": -2,
+            "damage_multiplier": 1.1164,
+            "reduction_pct": -11.64
+        },
+        {
+            "armor": -1,
+            "damage_multiplier": 1.06,
+            "reduction_pct": -6.0
+        },
+        {
+            "armor": 0,
+            "damage_multiplier": 1.0,
+            "reduction_pct": 0.0
+        },
+        {
+            "armor": 1,
+            "damage_multiplier": 0.9434,
+            "reduction_pct": 5.66
+        },
+        {
+            "armor": 2,
+            "damage_multiplier": 0.8929,
+            "reduction_pct": 10.71
+        },
+        {
+            "armor": 3,
+            "damage_multiplier": 0.8475,
+            "reduction_pct": 15.25
+        },
+        {
+            "armor": 4,
+            "damage_multiplier": 0.8065,
+            "reduction_pct": 19.35
+        },
+        {
+            "armor": 5,
+            "damage_multiplier": 0.7692,
+            "reduction_pct": 23.08
+        },
+        {
+            "armor": 6,
+            "damage_multiplier": 0.7353,
+            "reduction_pct": 26.47
+        },
+        {
+            "armor": 7,
+            "damage_multiplier": 0.7042,
+            "reduction_pct": 29.58
+        },
+        {
+            "armor": 8,
+            "damage_multiplier": 0.6757,
+            "reduction_pct": 32.43
+        },
+        {
+            "armor": 9,
+            "damage_multiplier": 0.6494,
+            "reduction_pct": 35.06
+        },
+        {
+            "armor": 10,
+            "damage_multiplier": 0.625,
+            "reduction_pct": 37.5
+        },
+        {
+            "armor": 11,
+            "damage_multiplier": 0.6024,
+            "reduction_pct": 39.76
+        },
+        {
+            "armor": 12,
+            "damage_multiplier": 0.5814,
+            "reduction_pct": 41.86
+        },
+        {
+            "armor": 13,
+            "damage_multiplier": 0.5618,
+            "reduction_pct": 43.82
+        },
+        {
+            "armor": 14,
+            "damage_multiplier": 0.5435,
+            "reduction_pct": 45.65
+        },
+        {
+            "armor": 15,
+            "damage_multiplier": 0.5263,
+            "reduction_pct": 47.37
+        },
+        {
+            "armor": 16,
+            "damage_multiplier": 0.5102,
+            "reduction_pct": 48.98
+        },
+        {
+            "armor": 17,
+            "damage_multiplier": 0.495,
+            "reduction_pct": 50.5
+        },
+        {
+            "armor": 18,
+            "damage_multiplier": 0.4808,
+            "reduction_pct": 51.92
+        },
+        {
+            "armor": 19,
+            "damage_multiplier": 0.4673,
+            "reduction_pct": 53.27
+        },
+        {
+            "armor": 20,
+            "damage_multiplier": 0.4545,
+            "reduction_pct": 54.55
+        },
+        {
+            "armor": 21,
+            "damage_multiplier": 0.4425,
+            "reduction_pct": 55.75
+        },
+        {
+            "armor": 22,
+            "damage_multiplier": 0.431,
+            "reduction_pct": 56.9
+        },
+        {
+            "armor": 23,
+            "damage_multiplier": 0.4202,
+            "reduction_pct": 57.98
+        },
+        {
+            "armor": 24,
+            "damage_multiplier": 0.4098,
+            "reduction_pct": 59.02
+        },
+        {
+            "armor": 25,
+            "damage_multiplier": 0.4,
+            "reduction_pct": 60.0
+        },
+        {
+            "armor": 26,
+            "damage_multiplier": 0.3906,
+            "reduction_pct": 60.94
+        },
+        {
+            "armor": 27,
+            "damage_multiplier": 0.3817,
+            "reduction_pct": 61.83
+        },
+        {
+            "armor": 28,
+            "damage_multiplier": 0.3731,
+            "reduction_pct": 62.69
+        },
+        {
+            "armor": 29,
+            "damage_multiplier": 0.365,
+            "reduction_pct": 63.5
+        },
+        {
+            "armor": 30,
+            "damage_multiplier": 0.3571,
+            "reduction_pct": 64.29
+        },
+        {
+            "armor": 31,
+            "damage_multiplier": 0.3497,
+            "reduction_pct": 65.03
+        },
+        {
+            "armor": 32,
+            "damage_multiplier": 0.3425,
+            "reduction_pct": 65.75
+        },
+        {
+            "armor": 33,
+            "damage_multiplier": 0.3356,
+            "reduction_pct": 66.44
+        },
+        {
+            "armor": 34,
+            "damage_multiplier": 0.3289,
+            "reduction_pct": 67.11
+        },
+        {
+            "armor": 35,
+            "damage_multiplier": 0.3226,
+            "reduction_pct": 67.74
+        },
+        {
+            "armor": 36,
+            "damage_multiplier": 0.3165,
+            "reduction_pct": 68.35
+        },
+        {
+            "armor": 37,
+            "damage_multiplier": 0.3106,
+            "reduction_pct": 68.94
+        },
+        {
+            "armor": 38,
+            "damage_multiplier": 0.3049,
+            "reduction_pct": 69.51
+        },
+        {
+            "armor": 39,
+            "damage_multiplier": 0.2994,
+            "reduction_pct": 70.06
+        },
+        {
+            "armor": 40,
+            "damage_multiplier": 0.2941,
+            "reduction_pct": 70.59
+        }
+    ],
+    "ethereal_bonus": {
+        "value": "1.40,1.00,1.00,1.40,1.00,1.40,1.00",
+        "order": "NORMAL, PIERCE, SIEGE, MAGIC, CHAOS, SPELLS, HERO (S-014 comment)",
+        "origin": "map (war3mapMisc)"
+    }
+}

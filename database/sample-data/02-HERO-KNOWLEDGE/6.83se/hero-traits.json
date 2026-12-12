@@ -1,0 +1,314 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Trait vectors used by the matchup table. Basis per trait.",
+    "heroes": {
+        "H00I": {
+            "hero_id": "H00I",
+            "name": "Geomancer",
+            "traits": {
+                "CHANNELING": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Poof"
+                    ]
+                },
+                "AOE_DAMAGE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Poof"
+                    ]
+                },
+                "MAGIC_NUKE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Geostrike",
+                        "Poof"
+                    ]
+                },
+                "BLINK": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Poof"
+                    ]
+                },
+                "SLOW": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Geostrike"
+                    ]
+                },
+                "STUN": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Earthbind"
+                    ]
+                },
+                "ESCAPE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Poof"
+                    ]
+                },
+                "SUMMONS": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Divided We Stand"
+                    ]
+                },
+                "MELEE": {
+                    "basis": "STAT",
+                    "value": 128
+                },
+                "PRIMARY_AGI": {
+                    "basis": "STAT"
+                },
+                "INTPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 18
+                },
+                "STRPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 12
+                },
+                "DAMAGE_AVG_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "RANGEN1_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "ILLUSIONS_OR_SUMMONS": {
+                    "basis": "COMMUNITY",
+                    "via": "situational rule hook ILLUSIONS_SUMMONS"
+                },
+                "MAGIC_BURST": {
+                    "basis": "TOOLTIP",
+                    "note": "two or more damaging spells"
+                }
+            }
+        },
+        "Emoo": {
+            "hero_id": "Emoo",
+            "name": "Enchantress",
+            "traits": {
+                "MAGIC_NUKE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Impetus"
+                    ]
+                },
+                "SLOW": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Enchant",
+                        "Untouchable"
+                    ]
+                },
+                "HEALING": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Nature's Attendants"
+                    ]
+                },
+                "SUMMONS": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Enchant"
+                    ]
+                },
+                "RANGED": {
+                    "basis": "STAT",
+                    "value": 550
+                },
+                "PRIMARY_INT": {
+                    "basis": "STAT"
+                },
+                "INTPLUS_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 81
+                },
+                "STRPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "ARMOR_LOW": {
+                    "basis": "STAT",
+                    "percentile": 11
+                },
+                "HP_REGEN_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "MAX_HP_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "MAGIC_BURST": {
+                    "basis": "COMMUNITY",
+                    "level": 2,
+                    "claim_id": "HK-Emoo-CAP.MAG-01"
+                },
+                "STUN": {
+                    "basis": "COMMUNITY",
+                    "via": "situational rule hook DISABLES"
+                },
+                "ILLUSIONS_OR_SUMMONS": {
+                    "basis": "TOOLTIP"
+                }
+            }
+        },
+        "H000": {
+            "hero_id": "H000",
+            "name": "Centaur Warchief",
+            "traits": {
+                "AOE_DAMAGE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Double Edge"
+                    ]
+                },
+                "MAGIC_NUKE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Double Edge",
+                        "Stampede"
+                    ]
+                },
+                "STUN": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Hoof Stomp"
+                    ]
+                },
+                "SLOW": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Stampede"
+                    ]
+                },
+                "MELEE": {
+                    "basis": "STAT",
+                    "value": 128
+                },
+                "PRIMARY_STR": {
+                    "basis": "STAT"
+                },
+                "INTPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 18
+                },
+                "STRPLUS_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 100
+                },
+                "DAMAGE_AVG_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 99
+                },
+                "HP_REGEN_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 95
+                },
+                "MAX_HP_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 99
+                },
+                "MAX_MANA_LOW": {
+                    "basis": "STAT",
+                    "percentile": 14
+                },
+                "RANGEN1_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "MAGIC_BURST": {
+                    "basis": "COMMUNITY",
+                    "level": 2,
+                    "claim_id": "HK-H000-CAP.MAG-01"
+                }
+            }
+        },
+        "Ofar": {
+            "hero_id": "Ofar",
+            "name": "Tidehunter",
+            "traits": {
+                "DISPEL": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Kraken Shell"
+                    ]
+                },
+                "AOE_DAMAGE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Anchor Smash"
+                    ]
+                },
+                "MAGIC_NUKE": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Anchor Smash",
+                        "Gush",
+                        "Ravage"
+                    ]
+                },
+                "STUN": {
+                    "basis": "TOOLTIP",
+                    "abilities": [
+                        "Ravage"
+                    ]
+                },
+                "SLOW": {
+                    "basis": "MAP_CLAIM",
+                    "abilities": [
+                        "Gush"
+                    ]
+                },
+                "MELEE": {
+                    "basis": "STAT",
+                    "value": 128
+                },
+                "PRIMARY_STR": {
+                    "basis": "STAT"
+                },
+                "AGIPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 22
+                },
+                "INTPLUS_LOW": {
+                    "basis": "STAT",
+                    "percentile": 26
+                },
+                "STRPLUS_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 94
+                },
+                "ATTACKS_PER_SECOND_LOW": {
+                    "basis": "STAT",
+                    "percentile": 23
+                },
+                "HP_REGEN_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 88
+                },
+                "MAX_HP_HIGH": {
+                    "basis": "STAT",
+                    "percentile": 93
+                },
+                "MAX_MANA_LOW": {
+                    "basis": "STAT",
+                    "percentile": 22
+                },
+                "RANGEN1_LOW": {
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                "MAGIC_BURST": {
+                    "basis": "TOOLTIP",
+                    "note": "two or more damaging spells"
+                }
+            }
+        }
+    }
+}

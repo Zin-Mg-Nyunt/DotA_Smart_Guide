@@ -1,0 +1,610 @@
+{
+    "game_version_id": "6.83se",
+    "stage": "carried from 6.78c with re-checks",
+    "rules": [
+        {
+            "claim_id": "SI-INVISIBILITY-01",
+            "value": {
+                "threat": "INVISIBILITY",
+                "description": "Enemy hero can turn invisible",
+                "hero_hook": {
+                    "ability_value_contains": [
+                        "invis"
+                    ]
+                },
+                "answer_categories": [
+                    "DETECTION"
+                ],
+                "answer_items": [],
+                "heroes_matching_hook": []
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I04D-CAT-01, IK-I05H-CAT-01, IK-I0GH-CAT-01",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                },
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json#HC92 (tip 5, war3map.j line 13198); claim HK-HC92-TIP-05",
+                    "source_type": "MAP_TIP",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DESC",
+                    "independence_note": "in-map tip names Dust, Sentry Wards and Gem as threats to an invisible hero"
+                }
+            ],
+            "reasoning": "Detection items reveal invisible units (item category DETECTION). Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-ILLUSIONS_SUMMONS-01",
+            "value": {
+                "threat": "ILLUSIONS_SUMMONS",
+                "description": "Enemy hero relies on illusions or summoned units",
+                "hero_hook": {
+                    "summary": {
+                        "summoning": [
+                            "high",
+                            "medium"
+                        ]
+                    },
+                    "ability_value_contains": [
+                        "illusion"
+                    ]
+                },
+                "answer_categories": [
+                    "AREA_DAMAGE"
+                ],
+                "answer_items": {
+                    "AREA_DAMAGE": [
+                        {
+                            "item_id": "I099",
+                            "name": "Battle Fury",
+                            "category_claim": "IK-I099-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0A8",
+                            "name": "Radiance",
+                            "category_claim": "IK-I0A8-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": [
+                    {
+                        "hero_id": "H00I",
+                        "basis": [
+                            "summoning=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    }
+                ]
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I08P-CAT-04, IK-I099-CAT-05, IK-I0A8-CAT-03",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Area damage (cleave, chain lightning, burning damage around the bearer) hits many units at once. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-DISABLES-01",
+            "value": {
+                "threat": "DISABLES",
+                "description": "Enemy hero has strong disables",
+                "hero_hook": {
+                    "summary": {
+                        "disable_control": [
+                            "high",
+                            "very high"
+                        ],
+                        "slow_silence": [
+                            "high"
+                        ]
+                    }
+                },
+                "answer_categories": [
+                    "MAGIC_IMMUNITY",
+                    "SPELL_BLOCK"
+                ],
+                "answer_items": {
+                    "MAGIC_IMMUNITY": [
+                        {
+                            "item_id": "I0FZ",
+                            "name": "Black King Bar",
+                            "category_claim": "IK-I0FZ-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": [
+                    {
+                        "hero_id": "Emoo",
+                        "basis": [
+                            "slow_silence=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    },
+                    {
+                        "hero_id": "H00I",
+                        "basis": [
+                            "disable_control=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    },
+                    {
+                        "hero_id": "Ofar",
+                        "basis": [
+                            "disable_control=very high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    }
+                ]
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I0FZ-CAT-03, IK-I01D-CAT-01, IK-I09Z-CAT-07",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Magic immunity and spell block stop many targeted disables. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-MAGIC_DAMAGE-01",
+            "value": {
+                "threat": "MAGIC_DAMAGE",
+                "description": "Enemy hero deals mostly magical damage",
+                "hero_hook": {
+                    "summary": {
+                        "magical_damage": [
+                            "high",
+                            "very high"
+                        ]
+                    }
+                },
+                "answer_categories": [
+                    "MAGIC_RESISTANCE",
+                    "MAGIC_IMMUNITY"
+                ],
+                "answer_items": {
+                    "MAGIC_RESISTANCE": [
+                        {
+                            "item_id": "I04P",
+                            "name": "Planeswalker's Cloak",
+                            "category_claim": "IK-I04P-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0BM",
+                            "name": "Hood of Defiance",
+                            "category_claim": "IK-I0BM-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0K6",
+                            "name": "Khadgar's Pipe of Insight",
+                            "category_claim": "IK-I0K6-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ],
+                    "MAGIC_IMMUNITY": [
+                        {
+                            "item_id": "I0FZ",
+                            "name": "Black King Bar",
+                            "category_claim": "IK-I0FZ-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": [
+                    {
+                        "hero_id": "Emoo",
+                        "basis": [
+                            "magical_damage=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    },
+                    {
+                        "hero_id": "H000",
+                        "basis": [
+                            "magical_damage=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    }
+                ]
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I04P-CAT-01, IK-I0BM-CAT-02, IK-I0K6-CAT-02, IK-I0FZ-CAT-03, IK-I01D-CAT-01",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Spell damage reduction and magic immunity lower magical damage taken. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-PHYSICAL_DAMAGE-01",
+            "value": {
+                "threat": "PHYSICAL_DAMAGE",
+                "description": "Enemy hero relies on physical attacks",
+                "hero_hook": {
+                    "summary": {
+                        "physical_damage_reliance": [
+                            "high",
+                            "high late"
+                        ]
+                    }
+                },
+                "answer_categories": [
+                    "ARMOR",
+                    "EVASION",
+                    "DAMAGE_BLOCK"
+                ],
+                "answer_items": {
+                    "ARMOR": [
+                        {
+                            "item_id": "I047",
+                            "name": "Chainmail",
+                            "category_claim": "IK-I047-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I04Q",
+                            "name": "Plate Mail",
+                            "category_claim": "IK-I04Q-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I04U",
+                            "name": "Ring of Protection",
+                            "category_claim": "IK-I04U-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I066",
+                            "name": "Nathrezim Buckler",
+                            "category_claim": "IK-I066-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I067",
+                            "name": "Ring of Basilius",
+                            "category_claim": "IK-I067-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I08O",
+                            "name": "Blade Mail",
+                            "category_claim": "IK-I08O-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I093",
+                            "name": "Mekansm",
+                            "category_claim": "IK-I093-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0BG",
+                            "name": "Vladmir's Offering",
+                            "category_claim": "IK-I0BG-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0BJ",
+                            "name": "Assault Cuirass",
+                            "category_claim": "IK-I0BJ-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I00Z",
+                            "name": "Shiva's Guard",
+                            "category_claim": "IK-I00Z-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0P1",
+                            "name": "Ring of Aquila",
+                            "category_claim": "IK-I0P1-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ],
+                    "DAMAGE_BLOCK": [
+                        {
+                            "item_id": "I051",
+                            "name": "Stout Shield",
+                            "category_claim": "IK-I051-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        },
+                        {
+                            "item_id": "I0BA",
+                            "name": "Vanguard",
+                            "category_claim": "IK-I0BA-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": []
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I047-CAT-01, IK-I04E-CAT-01, IK-I04Q-CAT-01, IK-I0J6-CAT-01, IK-I0AI-CAT-04, IK-I0OV-CAT-04, IK-I051-CAT-01, IK-I0BA-CAT-03, IK-I0JF-CAT-02",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Armor (F-09), evasion and damage block lower physical damage taken. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-EVASION-01",
+            "value": {
+                "threat": "EVASION",
+                "description": "Enemy hero has evasion",
+                "hero_hook": {
+                    "ability_value_contains": [
+                        "evasion",
+                        "evade"
+                    ]
+                },
+                "answer_categories": [
+                    "TRUE_STRIKE"
+                ],
+                "answer_items": [],
+                "heroes_matching_hook": []
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I0A5-CAT-03",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "True Strike attacks never miss. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-ESCAPE_MOBILITY-01",
+            "value": {
+                "threat": "ESCAPE_MOBILITY",
+                "description": "Enemy hero escapes easily",
+                "hero_hook": {
+                    "summary": {
+                        "escape_mobility": [
+                            "high",
+                            "global"
+                        ]
+                    }
+                },
+                "answer_categories": [
+                    "DISABLE",
+                    "SILENCE",
+                    "SLOW"
+                ],
+                "answer_items": {
+                    "DISABLE": [
+                        {
+                            "item_id": "I0AL",
+                            "name": "Guinsoo's Scythe of Vyse",
+                            "category_claim": "IK-I0AL-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ],
+                    "SLOW": [
+                        {
+                            "item_id": "I00Z",
+                            "name": "Shiva's Guard",
+                            "category_claim": "IK-I00Z-CAT (6.83se)",
+                            "category_status": "PROVISIONAL"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": [
+                    {
+                        "hero_id": "H00I",
+                        "basis": [
+                            "escape_mobility=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    }
+                ]
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I08Z-CAT-04, IK-I0A5-CAT-04, IK-I0AL-CAT-05, IK-I012-CAT-05, IK-I0M9-CAT-01, IK-I0GH-CAT-02, IK-I0AE-CAT-06",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Disables, silences and slows stop or catch an escaping hero. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-CHANNELING-01",
+            "value": {
+                "threat": "CHANNELING",
+                "description": "Enemy hero relies on channeled spells",
+                "hero_hook": {
+                    "ability_type_activation": [
+                        "channel"
+                    ]
+                },
+                "answer_categories": [
+                    "DISABLE",
+                    "SILENCE",
+                    "BASH"
+                ],
+                "answer_items": {
+                    "DISABLE": [
+                        {
+                            "item_id": "I0AL",
+                            "name": "Guinsoo's Scythe of Vyse",
+                            "category_claim": "IK-I0AL-CAT (6.83se)",
+                            "category_status": "STRONGLY_SUPPORTED"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": []
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I08Z-CAT-04, IK-I0A5-CAT-04, IK-I0AL-CAT-05, IK-I012-CAT-05, IK-I08K-CAT-03, IK-I0OX-CAT-03",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Stuns and silences interrupt channels. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-POSITIVE_BUFFS-01",
+            "value": {
+                "threat": "POSITIVE_BUFFS",
+                "description": "Enemy hero relies on positive buffs on itself",
+                "hero_hook": {
+                    "summary": {
+                        "buffs_debuffs": [
+                            "high"
+                        ]
+                    }
+                },
+                "answer_categories": [
+                    "DISPEL"
+                ],
+                "answer_items": {
+                    "DISPEL": [
+                        {
+                            "item_id": "I04P",
+                            "name": "Planeswalker's Cloak",
+                            "category_claim": "IK-I04P-CAT (6.83se)",
+                            "category_status": "PROVISIONAL"
+                        }
+                    ]
+                },
+                "heroes_matching_hook": []
+            },
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "pkg:03-ITEM-KNOWLEDGE/6.78c-ai-1.4e/player-knowledge/item-knowledge.json; category claims IK-I04P-CAT-02, IK-I0NG-CAT-03, IK-I08R-CAT-03",
+                    "source_type": "ITEM_CATEGORY",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.83se (re-checked)",
+                    "line_group": "DERIVED",
+                    "independence_note": "mechanism rule built on item category claims (stored data + tooltip)"
+                }
+            ],
+            "reasoning": "Purge-type items remove buffs. Whether a given buff can be purged is not established per spell. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        },
+        {
+            "claim_id": "SI-HEALING_SUSTAIN-01",
+            "value": {
+                "threat": "HEALING_SUSTAIN",
+                "description": "Enemy hero heals or lifesteals a lot",
+                "hero_hook": {
+                    "summary": {
+                        "healing_sustain": [
+                            "high",
+                            "very high"
+                        ]
+                    }
+                },
+                "answer_categories": [],
+                "answer_items": [],
+                "heroes_matching_hook": [
+                    {
+                        "hero_id": "Emoo",
+                        "basis": [
+                            "healing_sustain=high (PROVISIONAL)"
+                        ],
+                        "note_6_83se": "hero-level capability summary (6.78c research), not tied to one ability"
+                    }
+                ]
+            },
+            "value_state": "NOT_APPLICABLE",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "SITUATIONAL_RULE",
+            "evidence": [],
+            "reasoning": "No 6.78c item category that reduces healing was identified in the map data. Answer items: shop-buyable or buildable items with that category claim; each answer carries the category claim status.",
+            "limitations": "Map mechanism only (stage 1). Hero hook uses Phase 5 capability claims, whose statuses carry over. Needs a community line to reach STRONGLY_SUPPORTED. 6.83se: answer items re-checked against 6.83se item categories; hero hooks kept only for abilities unchanged since 6.78c.",
+            "conflicts": []
+        }
+    ]
+}

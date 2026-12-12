@@ -1,0 +1,171 @@
+{
+    "built": "2026-12-12",
+    "files": 33,
+    "entries": [
+        {
+            "file": "00-ASSETS/icons/icon-index-6.83se.json",
+            "sha256": "c97d117975f7efdd094a0d0b44c2e323a4390f9070ac0616eba1ce2cbb6c293d",
+            "bytes": 18340
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/damage-tables.json",
+            "sha256": "ab0dfb6c4a5f9ed1b45818a7c9c5aaeb4b211dc5a54ff9f9fb005fd1a9dbb73c",
+            "bytes": 12013
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/formulas.json",
+            "sha256": "e4363c650b3af73f240afcf8589762f52f194bdbbd9edffd814eb8a005ff2497",
+            "bytes": 8936
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/gameplay-constants-resolved.json",
+            "sha256": "97804c6cc78b4d9cd7a5b2e1641ffa338c4d6ed4676093830af353cd1145eeb9",
+            "bytes": 67855
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/gameplay-constants.json",
+            "sha256": "6802bfb904cd0174336929ec0011df6d33911318a1063fd44e14a414ae9efe80",
+            "bytes": 2553
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/hero-derived-stats.json",
+            "sha256": "60393d389e6da6462d4cedec1bde0fb0cdeb711e227233f0c7d6b3cb79b888f9",
+            "bytes": 23462
+        },
+        {
+            "file": "01-GAME-MECHANICS/6.83se/labelled-ability-values.json",
+            "sha256": "11fd7eec548965ea0eb92ff92d2be3ad39010c2475e62491adba841d00cbb828",
+            "bytes": 343036
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/ability-database.json",
+            "sha256": "45d616e9f909c74184665b72d9609850c2a6d0165ba7a88f59f413ae54e410a8",
+            "bytes": 128762
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/hero-explanations.json",
+            "sha256": "b5b99e92749bd602a9e877cd4e634f828db59ef7bea73ab23f7d18b31c9aa687",
+            "bytes": 49720
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/hero-profiles.json",
+            "sha256": "e724e13150ed0d168c9a3ca437663c79188dec11441f25575860efd258ae464c",
+            "bytes": 63241
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/hero-traits.json",
+            "sha256": "7b4c2d1a8fcb3c3b4fc648047081b2d66b40c676b24b07279b5d65b0eb1b5428",
+            "bytes": 9579
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/heroes.json",
+            "sha256": "d2fcdaffe2b3c6a26439c083362ad12bd8efcdd5669ead7695d4fe96daf8eded",
+            "bytes": 211700
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/player-knowledge/heroes/Emoo.json",
+            "sha256": "4e2e49ec008c30a551bc12502127a65ccc037c738c8cac88a394c2adb3af419d",
+            "bytes": 86453
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/player-knowledge/heroes/H000.json",
+            "sha256": "053388e72093eb86cd080f51b496918c562af239cb6bf4c2628215946c705b90",
+            "bytes": 75491
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/player-knowledge/heroes/H00I.json",
+            "sha256": "dff4de953fc2b3fadab2af5737abd326c0a86c58ad6f88c1acb6ab5bcb9d8145",
+            "bytes": 65826
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/player-knowledge/heroes/Ofar.json",
+            "sha256": "7b663be47ef1372c41f611c1866799266d84648f5d8d320f31e38636a53cff19",
+            "bytes": 43313
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/item-script-mechanics-inherited.json",
+            "sha256": "1f3e2f36bb5fe5f210bc069525f1e263b53dbe55682bbefc234946b43a1d0126",
+            "bytes": 36635
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/items-recipe-results.json",
+            "sha256": "4a90e3b437cc3aff8da8ff9c8767cb57c861fb883e30790b6d124e5683a3ba03",
+            "bytes": 16841
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/items.json",
+            "sha256": "1ea35513d1b4322e78a09005dcfcd1bc018a4e7863cdbf234200eb68b92321d3",
+            "bytes": 685235
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/player-knowledge/item-explanations.json",
+            "sha256": "de13b4e2a43b957957e419f624c3664a83f2073ab9be08a384be8abcbe18bc31",
+            "bytes": 320332
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/player-knowledge/item-guide-r2.json",
+            "sha256": "c104af033152659781a838f2e2bcea809dcff9033c95fc9453cc0c3f10fd6512",
+            "bytes": 320482
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/player-knowledge/item-usage-index.json",
+            "sha256": "ca5d32b43038de164ba4b4a990d2a03259582c772adb6cde0a56b701c31bff91",
+            "bytes": 17118
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/recipes-inherited.json",
+            "sha256": "6298d6ccb01842aa57d7e91ea800eb2396be9afd7a730f2a302631f5f04a1edb",
+            "bytes": 30226
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/recipes-resolved.json",
+            "sha256": "49bd027b51913927b3baab8dcc57e8ae06903b1b853dbf0ed3eac5e82a20f677",
+            "bytes": 40662
+        },
+        {
+            "file": "03-ITEM-KNOWLEDGE/6.83se/shops.json",
+            "sha256": "5c6e8398d6e8573cf1d30227a311edeb0d28a7338dce1f0ab56a90117966c06b",
+            "bytes": 10365
+        },
+        {
+            "file": "04-BUILD-KNOWLEDGE/6.83se/complete-builds.json",
+            "sha256": "004851e1695effc29414b6f3465c29861a3f61b76c4df3e349608af9465e3f5a",
+            "bytes": 33754
+        },
+        {
+            "file": "04-BUILD-KNOWLEDGE/6.83se/hero-builds/hero-builds-r2.json",
+            "sha256": "feccfc7ae598a4489c90b59c23503b8d7f735cf37b7bae750f4fb2c375c586aa",
+            "bytes": 135403
+        },
+        {
+            "file": "04-BUILD-KNOWLEDGE/6.83se/matchup-table.json",
+            "sha256": "bff017712a6b2c7cac2642c77b3fbe7cec5ae1f3c821beb42f47f0e9f2de21a4",
+            "bytes": 36115
+        },
+        {
+            "file": "04-BUILD-KNOWLEDGE/6.83se/situational-items.json",
+            "sha256": "30ecc6654ae8fa6b114f59c9a46ad34d53e8b6d27a9fb28643260cdc29a1c1c7",
+            "bytes": 30240
+        },
+        {
+            "file": "04-BUILD-KNOWLEDGE/in-game-recommendation/ingame-rules.json",
+            "sha256": "d86534f098daec66016416bdb0dec44245823fd4388c89ea70fc29f16968fdc2",
+            "bytes": 5532
+        },
+        {
+            "file": "05-VERIFICATION/6.83se/version-diff-6.78c-to-6.83se.json",
+            "sha256": "a40d6f08a003fbf83a912f163c3d4c39aed92d7cff4967691b69113c36b20190",
+            "bytes": 37791
+        },
+        {
+            "file": "05-VERIFICATION/phase-9/phase-9-sources.json",
+            "sha256": "932ae12608dad36bb093b62a2e78018920c5494f65295ce1481224997fef416a",
+            "bytes": 1717
+        },
+        {
+            "file": "05-VERIFICATION/source-registry.md",
+            "sha256": "d2ba0742e7656a8b177fb10e0748faf0e1e1edaf9ee0542ecd20d58c3569d67e",
+            "bytes": 2618
+        }
+    ]
+}

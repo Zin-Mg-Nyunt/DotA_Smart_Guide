@@ -1,0 +1,13 @@
+# Source Registry (sample)
+
+| ID | Source | Priority | Reference | Map version | Used for | Verification | Confidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| S-001 | DotA v6.83se.w3x | 1 | `maps/6.83se/DotA v6.83se.w3x`, SHA-256 `10307817…ca399c5` | 6.83se | All 6.83se Phase 0 facts | Direct file inspection | High (for the file's contents) | VERIFIED (contents); provenance PARTIALLY_VERIFIED (owner-provided: iCCup website, 2026-12-09) |
+| S-002 | DotA v6.78c AI 1.4e.w3x | 1 | `maps/6.78c-ai-1.4e/DotA v6.78c AI 1.4e.w3x`, SHA-256 `2557663f…bd76d499` | 6.78c-ai-1.4e | All 6.78c AI Phase 0 facts | Direct file inspection | High (for the file's contents) | VERIFIED (contents); provenance PARTIALLY_VERIFIED (owner-provided: EpicWar website, 2026-12-09) |
+| S-003 | Embedded `dota.dll` (block 1373 of S-001) | 2 | SHA-256 `7e904b3c238a76996e71a0301538aa6f2ed6dbcf5e4d77050a7148dd8dde363d` | 6.83se | Identifying where 6.83se game logic lives | Static header and string inspection; never executed | Medium | PARTIALLY_VERIFIED |
+| S-004 | iCCup news: "iCCup DotA Update – New Artifact" (25 Mar 2025) | 4 | https://iccup.com/content/news/iccup_dota_update_-_new_artifact.html | iCCup 6.83 line | Shows iCCup maintains a modified DotA map | Web read | Medium | PARTIALLY_VERIFIED |
+| S-005 | iCCup news: "Hidden Mechanics: DotA 6.83s" (21 Dec 2024) | 6 | https://iccup.com/en/all/content/news/Hidden_Mechanics:_DotA_6.83s.html | iCCup 6.83s (may differ from 6.83se) | Context only: iCCup names its build "6.83s" | Web read | Low | UNVERIFIED |
+| S-006 | AI credits inside S-002 (WTS 49999) | 1 | `war3map.wts` in S-002 | 6.78c-ai-1.4e | AI authorship (PBMN, Cloud_str, Ciel, AITeam) | Direct file inspection | High | VERIFIED |
+| S-007 | `Scripts\war3map.j` inside S-002 (extracted to `maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j`) | 2 | SHA-256 in `raw-data/manifest.json` | 6.78c-ai-1.4e | Tavern/shop creation, hero table, item table, purchase handler, recipe table, AI modes | Static reading; line numbers cited in outputs | High | VERIFIED (contents) |
+| S-008 | Object data and profile text inside S-001 (`maps/6.83se/raw-data/`) | 2 | `raw-data/manifest.json` | 6.83se | Roster, stats, abilities, items, shop inventories, tooltip recipes | Parsed by `tools/parse_tables.py` | High as stored values | VERIFIED (stored values); gameplay use NOT_AVAILABLE |
+| S-009 | Object data and profile text inside S-002 (`maps/6.78c-ai-1.4e/raw-data/`) | 2 | `raw-data/manifest.json` | 6.78c-ai-1.4e | Same as S-008 | Parsed by `tools/parse_tables.py` | High as stored values | VERIFIED (stored values) |

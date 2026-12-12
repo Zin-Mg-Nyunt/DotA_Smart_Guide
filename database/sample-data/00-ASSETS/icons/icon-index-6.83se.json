@@ -1,0 +1,459 @@
+{
+    "game_version_id": "6.83se",
+    "record_type": "icon_index",
+    "sources": {
+        "SITE": "gaming-tools.com DotA hero and item tables (64x64 JPG converted to PNG), downloaded 2026-12-12",
+        "MAP": "BLP icon inside the map file, used only when its Art path is not a shared placeholder",
+        "RECIPE_SCROLL": "recipe items; base-game scroll icon not available",
+        "NONE": "no trustworthy icon",
+        "WC3_ICON_LIBRARY": "Warcraft Wiki WC3 icon library (Classic icons, 64x64 PNG), downloaded 2026-12-12; chosen by the Art path the map gives for the object",
+        "NOT_PURCHASABLE": "item object present in the map but no shop or recipe provides it",
+        "CONFLICTED": "existence in this version not settled"
+    },
+    "rights": "Game art by Blizzard Entertainment and the DotA map authors; check rights before a public release.",
+    "heroes": {
+        "Emoo": {
+            "name": "Enchantress",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Enchantress",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Enchantress.jpg"
+        },
+        "H000": {
+            "name": "Centaur Warchief",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Centaur Warchief",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/CentaurWarchief.jpg"
+        },
+        "H00I": {
+            "name": "Geomancer",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Geomancer",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Geomancer.jpg"
+        },
+        "Ofar": {
+            "name": "Tidehunter",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Tidehunter",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/TideHunter.jpg"
+        }
+    },
+    "items": {
+        "I05J": {
+            "name": "Animal Courier",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Animal Courier",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Animalcourier.jpg"
+        },
+        "I05D": {
+            "name": "Clarity Potion",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Clarity Potion",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Claritypotion.jpg"
+        },
+        "I04K": {
+            "name": "Mask of Death",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Mask of Death",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Maskofdeath.jpg"
+        },
+        "I04V": {
+            "name": "Ring of Regeneration",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ring of Regeneration",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ringofregeneration.jpg"
+        },
+        "I04Z": {
+            "name": "Sobi Mask",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Sobi Mask",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Sobimask.jpg"
+        },
+        "I04P": {
+            "name": "Planeswalker's Cloak",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Planeswalker’s Cloak",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Planeswalkerscloak.jpg"
+        },
+        "I02P": {
+            "name": "Gloves of Haste",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Gloves of Haste",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Glovesofhaste.jpg"
+        },
+        "I02O": {
+            "name": "Boots of Speed",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Boots of Speed",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Bootsofspeed.jpg"
+        },
+        "I067": {
+            "name": "Ring of Basilius",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ring of Basilius",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ringofbasilius.jpg"
+        },
+        "I0P1": {
+            "name": "Ring of Aquila",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNRingJadeFalcon.blp",
+            "url": "https://warcraft.wiki.gg/images/BTNRingJadeFalcon.png"
+        },
+        "I062": {
+            "name": "Perseverance",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Perseverance",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Perseverance.jpg"
+        },
+        "I02T": {
+            "name": "Power Treads",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Power Treads",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Powertreads.jpg"
+        },
+        "I0AL": {
+            "name": "Guinsoo's Scythe of Vyse",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Hex/Guinsoo’s Scythe of Vyse",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Guinsoosscytheofvyse.jpg"
+        },
+        "I000": {
+            "name": "Aghanim's Scepter",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Aghanim’s Scepter",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Aghanimsscepter.jpg"
+        },
+        "I099": {
+            "name": "Battle Fury",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Battle Fury",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Battlefury.jpg"
+        },
+        "I0HR": {
+            "name": "Quelling Blade",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Quelling Blade",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Quellingblade.jpg"
+        },
+        "I046": {
+            "name": "Broadsword",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Broadsword",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Broadsword.jpg"
+        },
+        "I047": {
+            "name": "Chainmail",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Chainmail",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Chainmail.jpg"
+        },
+        "I048": {
+            "name": "Claymore",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Claymore",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Claymore.jpg"
+        },
+        "I051": {
+            "name": "Stout Shield",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Stout Shield",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Stoutshield.jpg"
+        },
+        "I04U": {
+            "name": "Ring of Protection",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ring of Protection",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ringofprotection.jpg"
+        },
+        "I04M": {
+            "name": "Mithril Hammer",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Mithril Hammer",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Mithrilhammer.jpg"
+        },
+        "I04Q": {
+            "name": "Plate Mail",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Plate Mail",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Platemail.jpg"
+        },
+        "I08O": {
+            "name": "Blade Mail",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Blade Mail",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Blademail.jpg"
+        },
+        "I0BM": {
+            "name": "Hood of Defiance",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Hood of Defiance",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Hoodofdefiance.jpg"
+        },
+        "I0BA": {
+            "name": "Vanguard",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Vanguard",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Vanguard.jpg"
+        },
+        "I044": {
+            "name": "Blade of Alacrity",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Blade of Alacrity",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Bladesofalacrity.jpg"
+        },
+        "I043": {
+            "name": "Belt of Giant Strength",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Belt of Giant Strength",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Beltofgiantstrength.jpg"
+        },
+        "I04Y": {
+            "name": "Slippers of Agility",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Slippers of Agility",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Slippersofagility.jpg"
+        },
+        "I04G": {
+            "name": "Ironwood Branch",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ironwood Branch",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ironwoodbranch.jpg"
+        },
+        "I04W": {
+            "name": "Robe of the Magi",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Robe of the Magi",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Robeofthemagi.jpg"
+        },
+        "I050": {
+            "name": "Staff of Wizardry",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Staff of Wizardry",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Staffofwizardry.jpg"
+        },
+        "I04O": {
+            "name": "Ogre Axe",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ogre Axe",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ogreaxe.jpg"
+        },
+        "I052": {
+            "name": "Ultimate Orb",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ultimate Orb",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ultimateorb.jpg"
+        },
+        "I02R": {
+            "name": "Boots of Elvenskin",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Boots of Elvenskin",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Bootsofelvenskin.jpg"
+        },
+        "I02Y": {
+            "name": "Circlet of Nobility",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Circlet of Nobility",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Circletofnobility.jpg"
+        },
+        "I04T": {
+            "name": "Ring of Health",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Ring of Health",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Ringofhealth.jpg"
+        },
+        "I04L": {
+            "name": "Messerschmidt's Reaver",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Messerschmidt’s Reaver",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Messerschmidtsreaver.jpg"
+        },
+        "I04N": {
+            "name": "Mystic Staff",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Mystic Staff",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Mysticstaff.jpg"
+        },
+        "I04R": {
+            "name": "Point Booster",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Point Booster",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Pointbooster.jpg"
+        },
+        "I04X": {
+            "name": "Sacred Relic",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Sacred Relic",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Sacredrelic.jpg"
+        },
+        "I053": {
+            "name": "Vitality Booster",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Vitality Booster",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Vitalitybooster.jpg"
+        },
+        "I04F": {
+            "name": "Hyperstone",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Hyperstone",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Hyperstone.jpg"
+        },
+        "I054": {
+            "name": "Void Stone",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Void Stone",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Voidstone.jpg"
+        },
+        "I0K6": {
+            "name": "Khadgar's Pipe of Insight",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Khadgard’s Pipe of Insight",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Khadgarspipeofinsight.jpg"
+        },
+        "I063": {
+            "name": "Headdress of Rejuvenation",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Headdress of Rejuvenation",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Headdressofrejuvenation.jpg"
+        },
+        "I093": {
+            "name": "Mekansm",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Mekansm",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Mekansm.jpg"
+        },
+        "I066": {
+            "name": "Nathrezim Buckler",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Natherezim Buckler",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Nathrezimbuckler.jpg"
+        },
+        "I0BG": {
+            "name": "Vladmir's Offering",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Vladmir’s Offering",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Vladimirsoffering.jpg"
+        },
+        "I06J": {
+            "name": "Wraith Band",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Wraith Band",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Wraithband.jpg"
+        },
+        "I06B": {
+            "name": "Boots of Travel",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Boots of Travel",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Bootsoftravel.jpg"
+        },
+        "I0LL": {
+            "name": "Soul Ring",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Soul Ring",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Soul_Ring.jpg"
+        },
+        "I0BJ": {
+            "name": "Assault Cuirass",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Assault Cuirass",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Assaultcuirass.jpg"
+        },
+        "I00Z": {
+            "name": "Shiva's Guard",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Shivas Guard",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Shivasguard.jpg"
+        },
+        "I0A9": {
+            "name": "Heart of Tarrasque",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Heart of Tarrasque",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Heartoftarrasque.jpg"
+        },
+        "I0QY": {
+            "name": "Crimson Guard",
+            "file": null,
+            "source": "MAP",
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNCrimsonGuard.blp"
+        },
+        "I0FZ": {
+            "name": "Black King Bar",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Black King Bar",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Blackkingbar.jpg"
+        },
+        "I05G": {
+            "name": "Observer Wards",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Observer Wards",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Observerwards.jpg"
+        },
+        "I0A8": {
+            "name": "Radiance",
+            "file": null,
+            "source": "SITE",
+            "site_name": "Radiance",
+            "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Radiance.jpg"
+        }
+    },
+    "note": "Sample data: icon files are not included."
+}

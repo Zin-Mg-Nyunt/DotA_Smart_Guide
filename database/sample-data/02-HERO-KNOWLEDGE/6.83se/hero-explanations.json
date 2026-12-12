@@ -1,0 +1,951 @@
+{
+    "game_version_id": "6.83se",
+    "record_type": "hero_explanations",
+    "languages": [
+        "my",
+        "en"
+    ],
+    "note": "Bilingual hero explanations generated from claims, traits, stat ranks, builds and the full matchup table.",
+    "heroes": [
+        {
+            "hero_id": "Emoo",
+            "name": "Enchantress",
+            "alternate_names": [
+                "Aiushtha",
+                "Bambi"
+            ],
+            "icon": "pkg:00-ASSETS/icons/heroes/Emoo.png",
+            "icon_status": "SITE",
+            "primary_attribute": {
+                "value": "INT",
+                "en": "Intelligence",
+                "my": "Intelligence"
+            },
+            "attack": {
+                "value": "RANGED",
+                "en": "ranged",
+                "my": "အဝေးပစ်"
+            },
+            "summary": {
+                "en": "Enchantress is a ranged Intelligence hero. Roles named by DotA 1 sources: Jungler, Ganker, Carry. Good at: has disables; can slow enemies (Enchant, Untouchable); high burst magic damage; summons units (Enchant). Watch out: no escape skill; low HP among heroes; low armor among heroes. Hard matchups: Slayer, Lord of Olympus, Nerubian Assassin. Good against: Holy Knight, Soul Keeper, Butcher. Typical core/late items: Aghanim's Scepter, Battle Fury, Mekansm, Guinsoo's Scythe of Vyse.",
+                "my": "Enchantress က ranged (အဝေးပစ်) Intelligence hero ဖြစ်တယ်။ DotA 1 source တွေအရ role: Jungler (တောထဲ farm)၊ Ganker (ချောင်းသတ်သူ)၊ Carry (late မှာ အဓိက damage ထုတ်သူ)။ အားသာချက်: disable (stun စသည်) ရှိတယ်၊ ရန်သူကို slow လုပ်နိုင်တယ် (Enchant, Untouchable)၊ magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်၊ unit တွေ summon လုပ်နိုင်တယ် (Enchant)။ သတိထားရမှာ: ထွက်ပြေးစရာ skill မရှိဘူး၊ hero တွေထဲမှာ HP နည်းတယ်၊ hero တွေထဲမှာ armor နည်းတယ်။ ခက်တဲ့ ပြိုင်ဘက်: Slayer, Lord of Olympus, Nerubian Assassin။ အနိုင်ရလွယ်တဲ့ ပြိုင်ဘက်: Holy Knight, Soul Keeper, Butcher။ ပုံမှန် core/late item: Aghanim's Scepter, Battle Fury, Mekansm, Guinsoo's Scythe of Vyse။"
+            },
+            "roles": [
+                {
+                    "en": "Jungler",
+                    "my": "Jungler (တောထဲ farm)",
+                    "claim_id": "HK-Emoo-ROLE1-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Ganker",
+                    "my": "Ganker (ချောင်းသတ်သူ)",
+                    "claim_id": "HK-Emoo-ROLE1-02",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Carry",
+                    "my": "Carry (late မှာ အဓိက damage ထုတ်သူ)",
+                    "claim_id": "HK-Emoo-ROLE1-03",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Nuker",
+                    "my": "Nuker (spell damage ပစ်သူ)",
+                    "claim_id": "HK-Emoo-ROLE2-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "strengths": [
+                {
+                    "trait": "STUN",
+                    "en": "has disables",
+                    "my": "disable (stun စသည်) ရှိတယ်",
+                    "basis": "COMMUNITY"
+                },
+                {
+                    "trait": "SLOW",
+                    "en": "can slow enemies (Enchant, Untouchable)",
+                    "my": "ရန်သူကို slow လုပ်နိုင်တယ် (Enchant, Untouchable)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "MAGIC_BURST",
+                    "en": "high burst magic damage",
+                    "my": "magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်",
+                    "basis": "COMMUNITY"
+                },
+                {
+                    "trait": "SUMMONS",
+                    "en": "summons units (Enchant)",
+                    "my": "unit တွေ summon လုပ်နိုင်တယ် (Enchant)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "HEALING",
+                    "en": "has healing or sustain (Nature's Attendants)",
+                    "my": "heal / sustain ရှိတယ် (Nature's Attendants)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "INTPLUS_HIGH",
+                    "en": "high Intelligence growth among heroes",
+                    "my": "hero တွေထဲမှာ Intelligence တိုးနှုန်း မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 81
+                }
+            ],
+            "weaknesses": [
+                {
+                    "trait": "NO_ESCAPE",
+                    "en": "no escape skill",
+                    "my": "ထွက်ပြေးစရာ skill မရှိဘူး",
+                    "basis": "TOOLTIP+MAP_CLAIM (absence)"
+                },
+                {
+                    "trait": "MAX_HP_LOW",
+                    "en": "low HP among heroes",
+                    "my": "hero တွေထဲမှာ HP နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                {
+                    "trait": "ARMOR_LOW",
+                    "en": "low armor among heroes",
+                    "my": "hero တွေထဲမှာ armor နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 11
+                },
+                {
+                    "trait": "HP_REGEN_LOW",
+                    "en": "low HP regeneration among heroes",
+                    "my": "hero တွေထဲမှာ HP regen နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                {
+                    "trait": "STRPLUS_LOW",
+                    "en": "low Strength growth among heroes",
+                    "my": "hero တွေထဲမှာ Strength တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 0
+                }
+            ],
+            "community_strengths": [
+                {
+                    "en": "Ranged burst",
+                    "my": "Ranged burst",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-STR.OFF-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Healing; attackers slowed",
+                    "my": "Healing; တိုက်သူတွေ slow ဖြစ်တယ်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-STR.DEF-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "community_weaknesses": [
+                {
+                    "en": "Fragile; weak to nukes",
+                    "my": "ပျော့တယ်; nuke တွေကို ခံနိုင်ရည်နည်း",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-WEAK-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "capabilities": [
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-CAP.MAG-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Magic damage",
+                    "label_my": "Magic damage"
+                },
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-CAP.SLOW-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Slows/silences",
+                    "label_my": "Slow / silence"
+                },
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-CAP.HEAL-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Healing/sustain",
+                    "label_my": "Heal / sustain"
+                }
+            ],
+            "playstyle": [
+                {
+                    "en": "strong after level 6",
+                    "my": "အားကောင်း (level 6 နောက်ပိုင်း)",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-GP.GANK-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Ganking",
+                    "label_my": "Gank"
+                },
+                {
+                    "en": "jungle start",
+                    "my": "jungle စတင်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Emoo-GP.JUNG-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Jungling",
+                    "label_my": "Jungle"
+                }
+            ],
+            "game_phases": [],
+            "matchup_highlights": {
+                "good_against": [],
+                "countered_by": []
+            },
+            "typical_core_late_items": [
+                "Aghanim's Scepter",
+                "Battle Fury",
+                "Mekansm",
+                "Guinsoo's Scythe of Vyse",
+                "Shiva's Guard",
+                "Black King Bar"
+            ],
+            "map_tips": [
+                {
+                    "en": "Enchant can be used on neutral creeps, meaning Enchantress can fight and use neutral creeps to engage enemy heroes effectively.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Emoo-TIP-01"
+                },
+                {
+                    "en": "Nature's Attendants heals in an area AOE, so make sure you're far from creeps if you only want to heal yourself.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Emoo-TIP-02"
+                },
+                {
+                    "en": "Impetus deals negligible damage at short range; switch to normal attacks if your target gets close to save mana.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Emoo-TIP-04"
+                },
+                {
+                    "en": "Impetus deals pure damage, making it a great tool against heroes with a lot of resistance because it is not reduced.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Emoo-TIP-05"
+                }
+            ],
+            "knowledge_kind": "GENERATED_EXPLANATION",
+            "knowledge_status": "PROVISIONAL",
+            "status_note": "Traits/stats come from map data; roles, community lines and matchups are PROVISIONAL community or derived claims. Not in-game verified.",
+            "translation": "Burmese from fixed templates and a phrase table translated by Claude; map tips stay English. Not reviewed by a native editor."
+        },
+        {
+            "hero_id": "H000",
+            "name": "Centaur Warchief",
+            "alternate_names": [
+                "Bradwarden"
+            ],
+            "icon": "pkg:00-ASSETS/icons/heroes/H000.png",
+            "icon_status": "SITE",
+            "primary_attribute": {
+                "value": "STR",
+                "en": "Strength",
+                "my": "Strength"
+            },
+            "attack": {
+                "value": "MELEE",
+                "en": "melee",
+                "my": "အနီးကပ်"
+            },
+            "summary": {
+                "en": "Centaur Warchief is a melee Strength hero. Roles named by DotA 1 sources: Initiator, Tank/Durable, Disabler. Good at: has disables (Hoof Stomp); can slow enemies (Stampede); high burst magic damage; area damage for team fights and wave clear (Double Edge). Watch out: no escape skill; melee: must walk up to attack and can be kited; low mana pool among heroes. Hard matchups: Netherdrake, Venomancer, Necrolyte. Good against: Butcher, Witch Doctor, Moon Rider. Typical core/late items: Hood of Defiance, Boots of Travel, Khadgar's Pipe of Insight, Radiance.",
+                "my": "Centaur Warchief က melee (အနီးကပ်) Strength hero ဖြစ်တယ်။ DotA 1 source တွေအရ role: Initiator (တိုက်ပွဲ စတင်သူ)၊ Tank/Durable (ခံနိုင်ရည်ရှိ)၊ Disabler (ထိန်းချုပ်သူ)။ အားသာချက်: disable (stun စသည်) ရှိတယ် (Hoof Stomp)၊ ရန်သူကို slow လုပ်နိုင်တယ် (Stampede)၊ magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်၊ team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Double Edge)။ သတိထားရမှာ: ထွက်ပြေးစရာ skill မရှိဘူး၊ melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်၊ hero တွေထဲမှာ mana နည်းတယ်။ ခက်တဲ့ ပြိုင်ဘက်: Netherdrake, Venomancer, Necrolyte။ အနိုင်ရလွယ်တဲ့ ပြိုင်ဘက်: Butcher, Witch Doctor, Moon Rider။ ပုံမှန် core/late item: Hood of Defiance, Boots of Travel, Khadgar's Pipe of Insight, Radiance။"
+            },
+            "roles": [
+                {
+                    "en": "Initiator",
+                    "my": "Initiator (တိုက်ပွဲ စတင်သူ)",
+                    "claim_id": "HK-H000-ROLE1-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Tank/Durable",
+                    "my": "Tank/Durable (ခံနိုင်ရည်ရှိ)",
+                    "claim_id": "HK-H000-ROLE1-02",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Disabler",
+                    "my": "Disabler (ထိန်းချုပ်သူ)",
+                    "claim_id": "HK-H000-ROLE2-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "strengths": [
+                {
+                    "trait": "STUN",
+                    "en": "has disables (Hoof Stomp)",
+                    "my": "disable (stun စသည်) ရှိတယ် (Hoof Stomp)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "SLOW",
+                    "en": "can slow enemies (Stampede)",
+                    "my": "ရန်သူကို slow လုပ်နိုင်တယ် (Stampede)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "MAGIC_BURST",
+                    "en": "high burst magic damage",
+                    "my": "magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်",
+                    "basis": "COMMUNITY"
+                },
+                {
+                    "trait": "AOE_DAMAGE",
+                    "en": "area damage for team fights and wave clear (Double Edge)",
+                    "my": "team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Double Edge)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "STRPLUS_HIGH",
+                    "en": "high Strength growth among heroes",
+                    "my": "hero တွေထဲမှာ Strength တိုးနှုန်း မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 100
+                },
+                {
+                    "trait": "DAMAGE_AVG_HIGH",
+                    "en": "high base attack damage among heroes",
+                    "my": "hero တွေထဲမှာ base attack damage မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 99
+                },
+                {
+                    "trait": "HP_REGEN_HIGH",
+                    "en": "high HP regeneration among heroes",
+                    "my": "hero တွေထဲမှာ HP regen မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 95
+                },
+                {
+                    "trait": "MAX_HP_HIGH",
+                    "en": "high HP among heroes",
+                    "my": "hero တွေထဲမှာ HP မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 99
+                }
+            ],
+            "weaknesses": [
+                {
+                    "trait": "NO_ESCAPE",
+                    "en": "no escape skill",
+                    "my": "ထွက်ပြေးစရာ skill မရှိဘူး",
+                    "basis": "TOOLTIP+MAP_CLAIM (absence)"
+                },
+                {
+                    "trait": "MELEE",
+                    "en": "melee: must walk up to attack and can be kited",
+                    "my": "melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်",
+                    "basis": "STAT"
+                },
+                {
+                    "trait": "MAX_MANA_LOW",
+                    "en": "low mana pool among heroes",
+                    "my": "hero တွေထဲမှာ mana နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 14
+                },
+                {
+                    "trait": "INTPLUS_LOW",
+                    "en": "low Intelligence growth among heroes",
+                    "my": "hero တွေထဲမှာ Intelligence တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 18
+                }
+            ],
+            "community_strengths": [
+                {
+                    "en": "Blink initiation and stun",
+                    "my": "Blink နဲ့ စတိုက်ပြီး stun",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-STR.OFF-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "High HP",
+                    "my": "မြင့် (HP)",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-STR.DEF-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "community_weaknesses": [
+                {
+                    "en": "Stomp stun grows slowly",
+                    "my": "Stomp stun က ဖြည်းဖြည်း တိုးတယ်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-WEAK-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "capabilities": [
+                {
+                    "en": "medium (Return)",
+                    "my": "အလယ်အလတ် (Return)",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-CAP.PHYS-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Physical damage",
+                    "label_my": "Physical damage"
+                },
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-CAP.MAG-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Magic damage",
+                    "label_my": "Magic damage"
+                },
+                {
+                    "en": "medium",
+                    "my": "အလယ်အလတ်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-CAP.CTRL-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Disables",
+                    "label_my": "Disable / control"
+                }
+            ],
+            "playstyle": [
+                {
+                    "en": "Map tip: Return should be leveled if Centaur plans to fight neutral creeps, otherwise Double Edge is more useful in the lane.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-GP.LANE-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Lane",
+                    "label_my": "Lane"
+                },
+                {
+                    "en": "early jungling mentioned",
+                    "my": "early jungle လုပ်တယ်လို့ ဖော်ပြ",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-GP.JUNG-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Jungling",
+                    "label_my": "Jungle"
+                },
+                {
+                    "en": "blink then stomp",
+                    "my": "blink ပြီး stomp",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H000-GP.INIT-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Initiation",
+                    "label_my": "တိုက်ပွဲစတင်ခြင်း"
+                }
+            ],
+            "game_phases": [],
+            "matchup_highlights": {
+                "good_against": [],
+                "countered_by": []
+            },
+            "typical_core_late_items": [
+                "Hood of Defiance",
+                "Boots of Travel",
+                "Khadgar's Pipe of Insight",
+                "Radiance",
+                "Heart of Tarrasque",
+                "Assault Cuirass"
+            ],
+            "map_tips": [
+                {
+                    "en": "Return should be leveled if Centaur plans to fight neutral creeps, otherwise Double Edge is more useful in the lane.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-TIP-01"
+                },
+                {
+                    "en": "Thanks to a high strength gain and the bonus strength from your ultimate, Centaur is a great at heading into battle first and receiving damage.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-TIP-02"
+                },
+                {
+                    "en": "A Hood of Defiance can prove to be just as useful as a Vanguard depending on whether the other team has a lot of magical spells.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-TIP-03"
+                },
+                {
+                    "en": "Avoid putting yourself at risk after using Double Edge. You can use it to commit suicide if you are about to die to deny opponents experience and gold.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-TIP-04"
+                },
+                {
+                    "en": "Kelen's Dagger is a great way of initiating on opponents and dealing with his slow casting animation of Stomp.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H000-TIP-05"
+                }
+            ],
+            "knowledge_kind": "GENERATED_EXPLANATION",
+            "knowledge_status": "PROVISIONAL",
+            "status_note": "Traits/stats come from map data; roles, community lines and matchups are PROVISIONAL community or derived claims. Not in-game verified.",
+            "translation": "Burmese from fixed templates and a phrase table translated by Claude; map tips stay English. Not reviewed by a native editor."
+        },
+        {
+            "hero_id": "H00I",
+            "name": "Geomancer",
+            "alternate_names": [
+                "MeePwn",
+                "Meepo"
+            ],
+            "icon": "pkg:00-ASSETS/icons/heroes/H00I.png",
+            "icon_status": "SITE",
+            "primary_attribute": {
+                "value": "AGI",
+                "en": "Agility",
+                "my": "Agility"
+            },
+            "attack": {
+                "value": "MELEE",
+                "en": "melee",
+                "my": "အနီးကပ်"
+            },
+            "summary": {
+                "en": "Geomancer is a melee Agility hero. Roles named by DotA 1 sources: Carry, Disabler. Good at: has disables (Earthbind); can slow enemies (Geostrike); high burst magic damage; area damage for team fights and wave clear (Poof). Watch out: melee: must walk up to attack and can be kited; has channelled spells that can be interrupted (Poof); low base attack damage among heroes. Hard matchups: Axe, Batrider, Tidehunter. Good against: Invoker, Witch Doctor, Nerubian Weaver. Typical core/late items: Battle Fury, Vanguard, Black King Bar, Power Treads.",
+                "my": "Geomancer က melee (အနီးကပ်) Agility hero ဖြစ်တယ်။ DotA 1 source တွေအရ role: Carry (late မှာ အဓိက damage ထုတ်သူ)၊ Disabler (ထိန်းချုပ်သူ)။ အားသာချက်: disable (stun စသည်) ရှိတယ် (Earthbind)၊ ရန်သူကို slow လုပ်နိုင်တယ် (Geostrike)၊ magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်၊ team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Poof)။ သတိထားရမှာ: melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်၊ ဖြတ်တောက်ခံရနိုင်တဲ့ channel spell ရှိတယ် (Poof)၊ hero တွေထဲမှာ base attack damage နည်းတယ်။ ခက်တဲ့ ပြိုင်ဘက်: Axe, Batrider, Tidehunter။ အနိုင်ရလွယ်တဲ့ ပြိုင်ဘက်: Invoker, Witch Doctor, Nerubian Weaver။ ပုံမှန် core/late item: Battle Fury, Vanguard, Black King Bar, Power Treads။"
+            },
+            "roles": [
+                {
+                    "en": "Carry",
+                    "my": "Carry (late မှာ အဓိက damage ထုတ်သူ)",
+                    "claim_id": "HK-H00I-ROLE1-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Disabler",
+                    "my": "Disabler (ထိန်းချုပ်သူ)",
+                    "claim_id": "HK-H00I-ROLE2-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "strengths": [
+                {
+                    "trait": "STUN",
+                    "en": "has disables (Earthbind)",
+                    "my": "disable (stun စသည်) ရှိတယ် (Earthbind)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "SLOW",
+                    "en": "can slow enemies (Geostrike)",
+                    "my": "ရန်သူကို slow လုပ်နိုင်တယ် (Geostrike)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "MAGIC_BURST",
+                    "en": "high burst magic damage",
+                    "my": "magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "AOE_DAMAGE",
+                    "en": "area damage for team fights and wave clear (Poof)",
+                    "my": "team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Poof)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "ESCAPE",
+                    "en": "has an escape (Poof)",
+                    "my": "ထွက်ပြေးနိုင်တဲ့ skill ရှိတယ် (Poof)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "BLINK",
+                    "en": "can blink (Poof)",
+                    "my": "blink လုပ်နိုင်တယ် (Poof)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "SUMMONS",
+                    "en": "summons units (Divided We Stand)",
+                    "my": "unit တွေ summon လုပ်နိုင်တယ် (Divided We Stand)",
+                    "basis": "TOOLTIP"
+                }
+            ],
+            "weaknesses": [
+                {
+                    "trait": "MELEE",
+                    "en": "melee: must walk up to attack and can be kited",
+                    "my": "melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်",
+                    "basis": "STAT"
+                },
+                {
+                    "trait": "CHANNELING",
+                    "en": "has channelled spells that can be interrupted (Poof)",
+                    "my": "ဖြတ်တောက်ခံရနိုင်တဲ့ channel spell ရှိတယ် (Poof)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "DAMAGE_AVG_LOW",
+                    "en": "low base attack damage among heroes",
+                    "my": "hero တွေထဲမှာ base attack damage နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 0
+                },
+                {
+                    "trait": "INTPLUS_LOW",
+                    "en": "low Intelligence growth among heroes",
+                    "my": "hero တွေထဲမှာ Intelligence တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 18
+                },
+                {
+                    "trait": "STRPLUS_LOW",
+                    "en": "low Strength growth among heroes",
+                    "my": "hero တွေထဲမှာ Strength တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 12
+                }
+            ],
+            "community_strengths": [
+                {
+                    "en": "Map-wide Poof",
+                    "my": "မြေပုံတစ်ခုလုံး Poof",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H00I-STR.MOB-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "community_weaknesses": [
+                {
+                    "en": "All clones die together; heavy mana use",
+                    "my": "clone တွေ အတူတူ သေတယ်; mana အများကြီးသုံးတယ်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H00I-WEAK-01",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "capabilities": [
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H00I-CAP.CTRL-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Disables",
+                    "label_my": "Disable / control"
+                },
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H00I-CAP.MOB-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Escape/mobility",
+                    "label_my": "ထွက်ပြေး / ရွေ့လျား"
+                },
+                {
+                    "en": "high",
+                    "my": "မြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-H00I-CAP.SUMM-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Summons",
+                    "label_my": "Summon"
+                }
+            ],
+            "playstyle": [],
+            "game_phases": [],
+            "matchup_highlights": {
+                "good_against": [],
+                "countered_by": [
+                    {
+                        "hero_id": "Ofar",
+                        "name": "Tidehunter",
+                        "score": -4.5,
+                        "basis": "RULES_ONLY",
+                        "why_en": [
+                            "+ Geomancer has disables (Earthbind) and Tidehunter has no escape skill to get out of them.",
+                            "- Tidehunter's stun/silence (Ravage) can interrupt Geomancer's channelled spell (Poof).",
+                            "- Tidehunter's area damage (Anchor Smash) clears Geomancer's illusions or summoned units (Divided We Stand).",
+                            "- Tidehunter can purge or dispel (Kraken Shell), removing Geomancer's buffs or summoned units."
+                        ],
+                        "why_my": [
+                            "+ Geomancer မှာ disable (Earthbind) ရှိပြီး Tidehunter မှာ ထွက်ပြေးစရာ escape skill မရှိဘူး။",
+                            "- Tidehunter ရဲ့ stun/silence (Ravage) နဲ့ Geomancer ရဲ့ channel လုပ်ရတဲ့ spell (Poof) ကို ဖြတ်တောက်နိုင်တယ်။",
+                            "- Tidehunter ရဲ့ area damage (Anchor Smash) က Geomancer ရဲ့ illusion/summon unit (Divided We Stand) တွေကို တစ်ပြိုင်နက် ရှင်းပစ်နိုင်တယ်။",
+                            "- Tidehunter က purge/dispel (Kraken Shell) လုပ်နိုင်လို့ Geomancer ရဲ့ buff တွေ (သို့) summon unit တွေကို ဖယ်ရှားနိုင်တယ်။"
+                        ]
+                    }
+                ]
+            },
+            "typical_core_late_items": [
+                "Battle Fury",
+                "Vanguard",
+                "Black King Bar",
+                "Power Treads",
+                "Khadgar's Pipe of Insight",
+                "Mekansm"
+            ],
+            "map_tips": [
+                {
+                    "en": "Vladmir's Offering and/or Mekansm provides valuable auras and useful heals that can help support your team and keep your Meepos alive.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H00I-TIP-01"
+                },
+                {
+                    "en": "Geomancer is an advanced hero: Be sure to monitor their individual health because if one dies, they all will.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H00I-TIP-03"
+                },
+                {
+                    "en": "Strength Power Treads are suggested since clones will receive all of the Strength from footwear along with a 2.5 bonus (12.5 total).",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H00I-TIP-04"
+                },
+                {
+                    "en": "Time Earthbind with each of your clones. With 4 Meepos and Level 4 Earthbind, you can almost permanently immobilize them.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-H00I-TIP-05"
+                }
+            ],
+            "knowledge_kind": "GENERATED_EXPLANATION",
+            "knowledge_status": "PROVISIONAL",
+            "status_note": "Traits/stats come from map data; roles, community lines and matchups are PROVISIONAL community or derived claims. Not in-game verified.",
+            "translation": "Burmese from fixed templates and a phrase table translated by Claude; map tips stay English. Not reviewed by a native editor."
+        },
+        {
+            "hero_id": "Ofar",
+            "name": "Tidehunter",
+            "alternate_names": [
+                "Leviathan"
+            ],
+            "icon": "pkg:00-ASSETS/icons/heroes/Ofar.png",
+            "icon_status": "SITE",
+            "primary_attribute": {
+                "value": "STR",
+                "en": "Strength",
+                "my": "Strength"
+            },
+            "attack": {
+                "value": "MELEE",
+                "en": "melee",
+                "my": "အနီးကပ်"
+            },
+            "summary": {
+                "en": "Tidehunter is a melee Strength hero. Roles named by DotA 1 sources: Initiator, Tank/Durable. Good at: has disables (Ravage); can slow enemies (Gush); high burst magic damage; area damage for team fights and wave clear (Anchor Smash). Watch out: no escape skill; melee: must walk up to attack and can be kited; low attack speed among heroes. Hard matchups: Faerie Dragon, Necrolyte, Ancient Apparition. Good against: Witch Doctor, Moon Rider, Doom Bringer. Typical core/late items: Aghanim's Scepter, Mekansm, Blade Mail, Hood of Defiance.",
+                "my": "Tidehunter က melee (အနီးကပ်) Strength hero ဖြစ်တယ်။ DotA 1 source တွေအရ role: Initiator (တိုက်ပွဲ စတင်သူ)၊ Tank/Durable (ခံနိုင်ရည်ရှိ)။ အားသာချက်: disable (stun စသည်) ရှိတယ် (Ravage)၊ ရန်သူကို slow လုပ်နိုင်တယ် (Gush)၊ magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်၊ team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Anchor Smash)။ သတိထားရမှာ: ထွက်ပြေးစရာ skill မရှိဘူး၊ melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်၊ hero တွေထဲမှာ attack speed နည်းတယ်။ ခက်တဲ့ ပြိုင်ဘက်: Faerie Dragon, Necrolyte, Ancient Apparition။ အနိုင်ရလွယ်တဲ့ ပြိုင်ဘက်: Witch Doctor, Moon Rider, Doom Bringer။ ပုံမှန် core/late item: Aghanim's Scepter, Mekansm, Blade Mail, Hood of Defiance။"
+            },
+            "roles": [
+                {
+                    "en": "Initiator",
+                    "my": "Initiator (တိုက်ပွဲ စတင်သူ)",
+                    "claim_id": "HK-Ofar-ROLE2-01",
+                    "status": "PROVISIONAL"
+                },
+                {
+                    "en": "Tank/Durable",
+                    "my": "Tank/Durable (ခံနိုင်ရည်ရှိ)",
+                    "claim_id": "HK-Ofar-ROLE2-02",
+                    "status": "PROVISIONAL"
+                }
+            ],
+            "strengths": [
+                {
+                    "trait": "STUN",
+                    "en": "has disables (Ravage)",
+                    "my": "disable (stun စသည်) ရှိတယ် (Ravage)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "SLOW",
+                    "en": "can slow enemies (Gush)",
+                    "my": "ရန်သူကို slow လုပ်နိုင်တယ် (Gush)",
+                    "basis": "MAP_CLAIM"
+                },
+                {
+                    "trait": "MAGIC_BURST",
+                    "en": "high burst magic damage",
+                    "my": "magic damage ရုတ်တရက် များများ ထုတ်နိုင်တယ်",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "AOE_DAMAGE",
+                    "en": "area damage for team fights and wave clear (Anchor Smash)",
+                    "my": "team fight နဲ့ creep wave ရှင်းဖို့ area damage ရှိတယ် (Anchor Smash)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "DISPEL",
+                    "en": "can purge/dispel (Kraken Shell)",
+                    "my": "purge/dispel လုပ်နိုင်တယ် (Kraken Shell)",
+                    "basis": "TOOLTIP"
+                },
+                {
+                    "trait": "STRPLUS_HIGH",
+                    "en": "high Strength growth among heroes",
+                    "my": "hero တွေထဲမှာ Strength တိုးနှုန်း မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 94
+                },
+                {
+                    "trait": "HP_REGEN_HIGH",
+                    "en": "high HP regeneration among heroes",
+                    "my": "hero တွေထဲမှာ HP regen မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 88
+                },
+                {
+                    "trait": "MAX_HP_HIGH",
+                    "en": "high HP among heroes",
+                    "my": "hero တွေထဲမှာ HP မြင့်တယ်",
+                    "basis": "STAT",
+                    "percentile": 93
+                }
+            ],
+            "weaknesses": [
+                {
+                    "trait": "NO_ESCAPE",
+                    "en": "no escape skill",
+                    "my": "ထွက်ပြေးစရာ skill မရှိဘူး",
+                    "basis": "TOOLTIP+MAP_CLAIM (absence)"
+                },
+                {
+                    "trait": "MELEE",
+                    "en": "melee: must walk up to attack and can be kited",
+                    "my": "melee ဖြစ်လို့ အနားကပ်မှ attack လုပ်နိုင်ပြီး kite ခံရနိုင်တယ်",
+                    "basis": "STAT"
+                },
+                {
+                    "trait": "ATTACKS_PER_SECOND_LOW",
+                    "en": "low attack speed among heroes",
+                    "my": "hero တွေထဲမှာ attack speed နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 23
+                },
+                {
+                    "trait": "MAX_MANA_LOW",
+                    "en": "low mana pool among heroes",
+                    "my": "hero တွေထဲမှာ mana နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 22
+                },
+                {
+                    "trait": "AGIPLUS_LOW",
+                    "en": "low Agility growth among heroes",
+                    "my": "hero တွေထဲမှာ Agility တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 22
+                },
+                {
+                    "trait": "INTPLUS_LOW",
+                    "en": "low Intelligence growth among heroes",
+                    "my": "hero တွေထဲမှာ Intelligence တိုးနှုန်း နည်းတယ်",
+                    "basis": "STAT",
+                    "percentile": 26
+                }
+            ],
+            "community_strengths": [],
+            "community_weaknesses": [],
+            "capabilities": [
+                {
+                    "en": "very high",
+                    "my": "အရမ်းမြင့်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Ofar-CAP.CTRL-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Disables",
+                    "label_my": "Disable / control"
+                },
+                {
+                    "en": "medium",
+                    "my": "အလယ်အလတ်",
+                    "translation": "TABLE",
+                    "claim_id": "HK-Ofar-CAP.HEAL-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Healing/sustain",
+                    "label_my": "Heal / sustain"
+                }
+            ],
+            "playstyle": [
+                {
+                    "en": "Map tip: Anchor Smash is an offensive damage spell that lets you hurt multiple units, good for killing neutral creeps and useful in team battles.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Ofar-GP.TF-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Team fights",
+                    "label_my": "Team fight"
+                },
+                {
+                    "en": "Map tip: Anchor Smash is an offensive damage spell that lets you hurt multiple units, good for killing neutral creeps and useful in team battles.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Ofar-GP.JUNG-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Jungling",
+                    "label_my": "Jungle"
+                },
+                {
+                    "en": "Map tip: Ravage has a large area of effect but Kelen's Dagger will allow you to initiate without being disabled and use it in an optimal spot.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Ofar-GP.INIT-01",
+                    "status": "PROVISIONAL",
+                    "label_en": "Initiation",
+                    "label_my": "တိုက်ပွဲစတင်ခြင်း"
+                }
+            ],
+            "game_phases": [],
+            "matchup_highlights": {
+                "good_against": [],
+                "countered_by": []
+            },
+            "typical_core_late_items": [
+                "Aghanim's Scepter",
+                "Mekansm",
+                "Blade Mail",
+                "Hood of Defiance",
+                "Boots of Travel",
+                "Vanguard"
+            ],
+            "map_tips": [
+                {
+                    "en": "Be sure to attack enemies slowed by Gush, the armor reduction means that your hits will deal more damage than normal.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Ofar-TIP-01"
+                },
+                {
+                    "en": "In fights, Tidehunter should be in the middle of the action drawing focus fire and dealing damage because of his skill set and high survivability.",
+                    "my": null,
+                    "translation": "NOT_TRANSLATED (in-map tip, English game text)",
+                    "claim_id": "HK-Ofar-TIP-04"
+                }
+            ],
+            "knowledge_kind": "GENERATED_EXPLANATION",
+            "knowledge_status": "PROVISIONAL",
+            "status_note": "Traits/stats come from map data; roles, community lines and matchups are PROVISIONAL community or derived claims. Not in-game verified.",
+            "translation": "Burmese from fixed templates and a phrase table translated by Claude; map tips stay English. Not reviewed by a native editor."
+        }
+    ]
+}

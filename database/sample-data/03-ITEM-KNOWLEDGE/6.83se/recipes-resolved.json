@@ -1,0 +1,1150 @@
+{
+    "game_version_id": "6.83se",
+    "note": "recipes.json with ambiguous result/component names resolved to a representative item id (item_id_resolution). Combination itself is done by dota.dll and is not verified.",
+    "recipes": [
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02J",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Ring of Basilius",
+                "item_id_candidates": [
+                    "I067",
+                    "I06A"
+                ],
+                "item_id": "I067",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I01M",
+                        "I067",
+                        "I068",
+                        "I069",
+                        "I06A",
+                        "I0C6"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Sobi Mask",
+                    "qty": 1,
+                    "listed_cost_total": 325,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04Z"
+                    ],
+                    "item_id": "I04Z"
+                },
+                {
+                    "name": "Ring of Protection",
+                    "qty": 1,
+                    "listed_cost_total": 200,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04U"
+                    ],
+                    "item_id": "I04U"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 525,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h07X",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Khadgar's Pipe of Insight",
+                "item_id_candidates": [
+                    "I0K6"
+                ],
+                "item_id": "I0K6"
+            },
+            "components": [
+                {
+                    "name": "Hood of Defiance",
+                    "qty": 1,
+                    "listed_cost_total": 2125,
+                    "shop_hint": "Protectorate",
+                    "item_id_candidates": [
+                        "I0BM"
+                    ],
+                    "item_id": "I0BM"
+                },
+                {
+                    "name": "Headdress of Rejuvenation",
+                    "qty": 1,
+                    "listed_cost_total": 600,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [
+                        "I063"
+                    ],
+                    "item_id": "I063"
+                }
+            ],
+            "recipe_scroll_cost": 800,
+            "tooltip_total_cost": 3525,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h030",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Mekansm",
+                "item_id_candidates": [
+                    "I093"
+                ],
+                "item_id": "I093"
+            },
+            "components": [
+                {
+                    "name": "Headdress of Rejuvenation",
+                    "qty": 1,
+                    "listed_cost_total": 600,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [
+                        "I063"
+                    ],
+                    "item_id": "I063"
+                },
+                {
+                    "name": "Nathrezim Buckler",
+                    "qty": 1,
+                    "listed_cost_total": 800,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [
+                        "I066"
+                    ],
+                    "item_id": "I066"
+                }
+            ],
+            "recipe_scroll_cost": 900,
+            "tooltip_total_cost": 2300,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03R",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Vladmir's Offering",
+                "item_id_candidates": [
+                    "I0BG"
+                ],
+                "item_id": "I0BG"
+            },
+            "components": [
+                {
+                    "name": "Ring of Basilius",
+                    "qty": 1,
+                    "listed_cost_total": 525,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [
+                        "I067",
+                        "I06A"
+                    ],
+                    "item_id": "I067",
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                },
+                {
+                    "name": "Mask of Death",
+                    "qty": 1,
+                    "listed_cost_total": 900,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04K"
+                    ],
+                    "item_id": "I04K"
+                },
+                {
+                    "name": "Ring of Regeneration",
+                    "qty": 1,
+                    "listed_cost_total": 350,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04V"
+                    ],
+                    "item_id": "I04V"
+                }
+            ],
+            "recipe_scroll_cost": 300,
+            "tooltip_total_cost": 2075,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02I",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Nathrezim Buckler",
+                "item_id_candidates": [
+                    "I066"
+                ],
+                "item_id": "I066"
+            },
+            "components": [
+                {
+                    "name": "Chainmail",
+                    "qty": 1,
+                    "listed_cost_total": 550,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I047"
+                    ],
+                    "item_id": "I047"
+                },
+                {
+                    "name": "Ironwood Branch",
+                    "qty": 1,
+                    "listed_cost_total": 50,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04G"
+                    ],
+                    "item_id": "I04G"
+                }
+            ],
+            "recipe_scroll_cost": 200,
+            "tooltip_total_cost": 800,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02H",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Headdress of Rejuvenation",
+                "item_id_candidates": [
+                    "I063"
+                ],
+                "item_id": "I063"
+            },
+            "components": [
+                {
+                    "name": "Ring of Regeneration",
+                    "qty": 1,
+                    "listed_cost_total": 350,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04V"
+                    ],
+                    "item_id": "I04V"
+                },
+                {
+                    "name": "Ironwood Branch",
+                    "qty": 1,
+                    "listed_cost_total": 50,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04G"
+                    ],
+                    "item_id": "I04G"
+                }
+            ],
+            "recipe_scroll_cost": 200,
+            "tooltip_total_cost": 600,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h0EC",
+            "shop_id": "n002",
+            "shop_name": "Supportive Vestments",
+            "result": {
+                "name": "Ring of Aquila",
+                "item_id_candidates": [
+                    "I0P1",
+                    "I0P4"
+                ],
+                "item_id": "I0P1",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I0P0",
+                        "I0P1",
+                        "I0P2",
+                        "I0P3",
+                        "I0P4",
+                        "I0P5"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Ring of Basilius",
+                    "qty": 1,
+                    "listed_cost_total": 525,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [
+                        "I067",
+                        "I06A"
+                    ],
+                    "item_id": "I067",
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                },
+                {
+                    "name": "Wraith Band",
+                    "qty": 1,
+                    "listed_cost_total": 485,
+                    "shop_hint": "Gateway Relics",
+                    "item_id_candidates": [
+                        "I06J"
+                    ],
+                    "item_id": "I06J"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 1010,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02G",
+            "shop_id": "n009",
+            "shop_name": "Gateway Relics",
+            "result": {
+                "name": "Perseverance",
+                "item_id_candidates": [
+                    "I062"
+                ],
+                "item_id": "I062"
+            },
+            "components": [
+                {
+                    "name": "Ring of Health",
+                    "qty": 1,
+                    "listed_cost_total": 875,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04T"
+                    ],
+                    "item_id": "I04T"
+                },
+                {
+                    "name": "Void Stone",
+                    "qty": 1,
+                    "listed_cost_total": 875,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I054"
+                    ],
+                    "item_id": "I054"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 1750,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02K",
+            "shop_id": "n009",
+            "shop_name": "Gateway Relics",
+            "result": {
+                "name": "Boots of Travel",
+                "item_id_candidates": [
+                    "I06B"
+                ],
+                "item_id": "I06B"
+            },
+            "components": [
+                {
+                    "name": "Boots of Speed",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I02O"
+                    ],
+                    "item_id": "I02O"
+                }
+            ],
+            "recipe_scroll_cost": 2000,
+            "tooltip_total_cost": 2450,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02O",
+            "shop_id": "n009",
+            "shop_name": "Gateway Relics",
+            "result": {
+                "name": "Wraith Band",
+                "item_id_candidates": [
+                    "I06J"
+                ],
+                "item_id": "I06J"
+            },
+            "components": [
+                {
+                    "name": "Circlet of Nobility",
+                    "qty": 1,
+                    "listed_cost_total": 165,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I02Y"
+                    ],
+                    "item_id": "I02Y"
+                },
+                {
+                    "name": "Slippers of Agility",
+                    "qty": 1,
+                    "listed_cost_total": 150,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04Y"
+                    ],
+                    "item_id": "I04Y"
+                }
+            ],
+            "recipe_scroll_cost": 170,
+            "tooltip_total_cost": 485,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h014",
+            "shop_id": "n009",
+            "shop_name": "Gateway Relics",
+            "result": {
+                "name": "Power Treads",
+                "item_id_candidates": [
+                    "I02T",
+                    "I05Y",
+                    "I05Z"
+                ],
+                "item_id": "I02T",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I01Q",
+                        "I01R",
+                        "I01S",
+                        "I02T",
+                        "I02U",
+                        "I03O",
+                        "I05Y",
+                        "I05Z",
+                        "I060"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Boots of Speed",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I02O"
+                    ],
+                    "item_id": "I02O"
+                },
+                {
+                    "name": "Gloves of Haste",
+                    "qty": 1,
+                    "listed_cost_total": 500,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I02P"
+                    ],
+                    "item_id": "I02P"
+                },
+                {
+                    "name": "Boots of Elvenskin",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I02R"
+                    ],
+                    "item_id": "I02R"
+                },
+                {
+                    "raw": "or",
+                    "item_id_candidates": [],
+                    "status": "UNVERIFIED",
+                    "item_id": null,
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                },
+                {
+                    "name": "Robe of the Magi",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04W"
+                    ],
+                    "item_id": "I04W"
+                },
+                {
+                    "raw": "or",
+                    "item_id_candidates": [],
+                    "status": "UNVERIFIED",
+                    "item_id": null,
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                },
+                {
+                    "name": "Belt of Giant Strength",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I043"
+                    ],
+                    "item_id": "I043"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 1400,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h0BQ",
+            "shop_id": "n009",
+            "shop_name": "Gateway Relics",
+            "result": {
+                "name": "Soul Ring",
+                "item_id_candidates": [
+                    "I0LL"
+                ],
+                "item_id": "I0LL"
+            },
+            "components": [
+                {
+                    "name": "Ring of Regeneration",
+                    "qty": 1,
+                    "listed_cost_total": 350,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04V"
+                    ],
+                    "item_id": "I04V"
+                },
+                {
+                    "name": "Sobi Mask",
+                    "qty": 1,
+                    "listed_cost_total": 325,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04Z"
+                    ],
+                    "item_id": "I04Z"
+                }
+            ],
+            "recipe_scroll_cost": 125,
+            "tooltip_total_cost": 800,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03M",
+            "shop_id": "n00V",
+            "shop_name": "Arcane Sanctum",
+            "result": {
+                "name": "Guinsoo's Scythe of Vyse",
+                "item_id_candidates": [
+                    "I0AL"
+                ],
+                "item_id": "I0AL"
+            },
+            "components": [
+                {
+                    "name": "Mystic Staff",
+                    "qty": 1,
+                    "listed_cost_total": 2700,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04N"
+                    ],
+                    "item_id": "I04N"
+                },
+                {
+                    "name": "Ultimate Orb",
+                    "qty": 1,
+                    "listed_cost_total": 2100,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I052"
+                    ],
+                    "item_id": "I052"
+                },
+                {
+                    "name": "Void Stone",
+                    "qty": 1,
+                    "listed_cost_total": 875,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I054"
+                    ],
+                    "item_id": "I054"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 5675,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03F",
+            "shop_id": "n00W",
+            "shop_name": "Ancient Weaponry",
+            "result": {
+                "name": "Radiance",
+                "item_id_candidates": [
+                    "I0A8",
+                    "I0KP"
+                ],
+                "item_id": "I0A8",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I0A7",
+                        "I0A8",
+                        "I0BS",
+                        "I0KP",
+                        "I0KQ",
+                        "I0KR"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Sacred Relic",
+                    "qty": 1,
+                    "listed_cost_total": 3800,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04X"
+                    ],
+                    "item_id": "I04X"
+                }
+            ],
+            "recipe_scroll_cost": 1350,
+            "tooltip_total_cost": 5150,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h033",
+            "shop_id": "n00W",
+            "shop_name": "Ancient Weaponry",
+            "result": {
+                "name": "Battle Fury",
+                "item_id_candidates": [
+                    "I099"
+                ],
+                "item_id": "I099"
+            },
+            "components": [
+                {
+                    "name": "Claymore",
+                    "qty": 1,
+                    "listed_cost_total": 1400,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I048"
+                    ],
+                    "item_id": "I048"
+                },
+                {
+                    "name": "Broadsword",
+                    "qty": 1,
+                    "listed_cost_total": 1200,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I046"
+                    ],
+                    "item_id": "I046"
+                },
+                {
+                    "name": "Perseverance",
+                    "qty": 1,
+                    "listed_cost_total": 1750,
+                    "shop_hint": "Gateway Relics",
+                    "item_id_candidates": [
+                        "I062"
+                    ],
+                    "item_id": "I062"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 4350,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03S",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Assault Cuirass",
+                "item_id_candidates": [
+                    "I0BJ"
+                ],
+                "item_id": "I0BJ"
+            },
+            "components": [
+                {
+                    "name": "Plate Mail",
+                    "qty": 1,
+                    "listed_cost_total": 1400,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04Q"
+                    ],
+                    "item_id": "I04Q"
+                },
+                {
+                    "name": "Hyperstone",
+                    "qty": 1,
+                    "listed_cost_total": 2000,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04F"
+                    ],
+                    "item_id": "I04F"
+                },
+                {
+                    "name": "Chainmail",
+                    "qty": 1,
+                    "listed_cost_total": 550,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I047"
+                    ],
+                    "item_id": "I047"
+                }
+            ],
+            "recipe_scroll_cost": 1300,
+            "tooltip_total_cost": 5250,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03W",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Shiva's Guard",
+                "item_id_candidates": [
+                    "I00Z"
+                ],
+                "item_id": "I00Z"
+            },
+            "components": [
+                {
+                    "name": "Plate Mail",
+                    "qty": 1,
+                    "listed_cost_total": 1400,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04Q"
+                    ],
+                    "item_id": "I04Q"
+                },
+                {
+                    "name": "Mystic Staff",
+                    "qty": 1,
+                    "listed_cost_total": 2700,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04N"
+                    ],
+                    "item_id": "I04N"
+                }
+            ],
+            "recipe_scroll_cost": 600,
+            "tooltip_total_cost": 4700,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h02T",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Blade Mail",
+                "item_id_candidates": [
+                    "I08O"
+                ],
+                "item_id": "I08O"
+            },
+            "components": [
+                {
+                    "name": "Broadsword",
+                    "qty": 1,
+                    "listed_cost_total": 1200,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I046"
+                    ],
+                    "item_id": "I046"
+                },
+                {
+                    "name": "Chainmail",
+                    "qty": 1,
+                    "listed_cost_total": 550,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I047"
+                    ],
+                    "item_id": "I047"
+                },
+                {
+                    "name": "Robe of the Magi",
+                    "qty": 1,
+                    "listed_cost_total": 450,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04W"
+                    ],
+                    "item_id": "I04W"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 2200,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03G",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Heart of Tarrasque",
+                "item_id_candidates": [
+                    "I0A9"
+                ],
+                "item_id": "I0A9"
+            },
+            "components": [
+                {
+                    "name": "Messerschmidt's Reaver",
+                    "qty": 1,
+                    "listed_cost_total": 3200,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04L"
+                    ],
+                    "item_id": "I04L"
+                },
+                {
+                    "name": "Vitality Booster",
+                    "qty": 1,
+                    "listed_cost_total": 1100,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I053"
+                    ],
+                    "item_id": "I053"
+                }
+            ],
+            "recipe_scroll_cost": 1200,
+            "tooltip_total_cost": 5500,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h035",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Black King Bar",
+                "item_id_candidates": [
+                    "I09D",
+                    "I0FS",
+                    "I0FY",
+                    "I0FZ",
+                    "I0G0",
+                    "I0G1",
+                    "I0P8"
+                ],
+                "item_id": "I0FZ",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I02D",
+                        "I09D",
+                        "I09E",
+                        "I0FS",
+                        "I0FY",
+                        "I0FZ",
+                        "I0G0",
+                        "I0G1",
+                        "I0G2",
+                        "I0G3",
+                        "I0G4",
+                        "I0G5",
+                        "I0G6",
+                        "I0G7",
+                        "I0G8",
+                        "I0G9",
+                        "I0GA",
+                        "I0GB",
+                        "I0P6",
+                        "I0P7",
+                        "I0P8"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Ogre Axe",
+                    "qty": 1,
+                    "listed_cost_total": 1000,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04O"
+                    ],
+                    "item_id": "I04O"
+                },
+                {
+                    "name": "Mithril Hammer",
+                    "qty": 1,
+                    "listed_cost_total": 1600,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04M"
+                    ],
+                    "item_id": "I04M"
+                }
+            ],
+            "recipe_scroll_cost": 1375,
+            "tooltip_total_cost": 3975,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03U",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Hood of Defiance",
+                "item_id_candidates": [
+                    "I0BM"
+                ],
+                "item_id": "I0BM"
+            },
+            "components": [
+                {
+                    "name": "Planeswalker's Cloak",
+                    "qty": 1,
+                    "listed_cost_total": 550,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04P"
+                    ],
+                    "item_id": "I04P"
+                },
+                {
+                    "name": "Ring of Health",
+                    "qty": 1,
+                    "listed_cost_total": 875,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04T"
+                    ],
+                    "item_id": "I04T"
+                },
+                {
+                    "name": "Ring of Regeneration",
+                    "qty": 2,
+                    "listed_cost_total": 700,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04V"
+                    ],
+                    "item_id": "I04V"
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 2125,
+            "status": "PARTIALLY_VERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h03N",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Vanguard",
+                "item_id_candidates": [
+                    "I0BA",
+                    "I0LC"
+                ],
+                "item_id": "I0BA",
+                "item_id_resolution": {
+                    "method": "NAME_GROUP_REPRESENTATIVE",
+                    "variants": [
+                        "I0BA",
+                        "I0BB",
+                        "I0BZ",
+                        "I0LC",
+                        "I0LD",
+                        "I0LE"
+                    ],
+                    "status": "PARTIALLY_VERIFIED"
+                }
+            },
+            "components": [
+                {
+                    "name": "Ring of Health",
+                    "qty": 1,
+                    "listed_cost_total": 875,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I04T"
+                    ],
+                    "item_id": "I04T"
+                },
+                {
+                    "name": "Vitality Booster",
+                    "qty": 1,
+                    "listed_cost_total": 1100,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I053"
+                    ],
+                    "item_id": "I053"
+                },
+                {
+                    "name": "Stout Shield",
+                    "qty": 1,
+                    "listed_cost_total": 250,
+                    "shop_hint": null,
+                    "item_id_candidates": [
+                        "I051",
+                        "I0KA"
+                    ],
+                    "item_id": "I051",
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                }
+            ],
+            "recipe_scroll_cost": null,
+            "tooltip_total_cost": 2225,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        },
+        {
+            "game_version_id": "6.83se",
+            "placeholder": "h0EU",
+            "shop_id": "n0HE",
+            "shop_name": "Protectorate",
+            "result": {
+                "name": "Crimson Guard",
+                "item_id_candidates": [
+                    "I0QY"
+                ],
+                "item_id": "I0QY"
+            },
+            "components": [
+                {
+                    "name": "Vanguard",
+                    "qty": 1,
+                    "listed_cost_total": 2225,
+                    "shop_hint": "Protectorate",
+                    "item_id_candidates": [
+                        "I0BA",
+                        "I0LC"
+                    ],
+                    "item_id": "I0BA",
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                },
+                {
+                    "name": "Buckler",
+                    "qty": 1,
+                    "listed_cost_total": 800,
+                    "shop_hint": "Supportive Vestments",
+                    "item_id_candidates": [],
+                    "item_id": null,
+                    "item_id_resolution": {
+                        "method": "NAME_GROUP_REPRESENTATIVE",
+                        "status": "PARTIALLY_VERIFIED"
+                    }
+                }
+            ],
+            "recipe_scroll_cost": 825,
+            "tooltip_total_cost": 3850,
+            "status": "UNVERIFIED",
+            "status_note": "TOOLTIP evidence only (owner decision B1). Combination logic is in the native DLL and is not verified.",
+            "source": "maps/6.83se/extracted-data/tables/profile.json"
+        }
+    ]
+}

@@ -1,0 +1,927 @@
+{
+    "game_version_id": "6.83se",
+    "knowledge_status": "PROVISIONAL",
+    "knowledge_kind": "DERIVED_MATCHUP",
+    "note": "Every ordered hero pair. score(A,B) > 0 = A favoured. Rule edges are derived from map/tooltip/stat/community traits (traits file); community edges come from named DotA 1 counter sources. OLD_ERA community lines alone are not proof: basis tells whether rules agree. Not in-game verified. Player skill, items and team matter more than any pair score.",
+    "score_scale": {
+        "STRONG_ADVANTAGE": ">= 4",
+        "ADVANTAGE": ">= 1.5",
+        "EVEN": "-1.5 .. 1.5",
+        "DISADVANTAGE": "<= -1.5",
+        "STRONG_DISADVANTAGE": "<= -4"
+    },
+    "label_my": {
+        "STRONG_ADVANTAGE": "အများကြီး အသာရ",
+        "ADVANTAGE": "အသာရ",
+        "EVEN": "သိပ်မကွာ",
+        "DISADVANTAGE": "အရှုံးပေးရ",
+        "STRONG_DISADVANTAGE": "အများကြီး အရှုံးပေးရ"
+    },
+    "rules": [
+        {
+            "rule_id": "R01_TRUE_SIGHT_VS_INVIS",
+            "weight": 2.5,
+            "a_traits": [
+                "TRUE_SIGHT"
+            ],
+            "b_traits": [
+                "INVISIBILITY"
+            ],
+            "template_en": "{A} can reveal invisible units ({a}), which removes {B}'s invisibility ({b}).",
+            "template_my": "{A} မှာ မမြင်ရတဲ့ unit တွေကို ဖော်ပြနိုင်တဲ့ skill ({a}) ရှိလို့ {B} ရဲ့ invisibility ({b}) အလုပ်မဖြစ်တော့ဘူး။"
+        },
+        {
+            "rule_id": "R02_DISABLE_VS_CHANNEL",
+            "weight": 2.0,
+            "a_traits": [
+                "STUN",
+                "SILENCE"
+            ],
+            "b_traits": [
+                "CHANNELING"
+            ],
+            "template_en": "{A}'s stun/silence ({a}) can interrupt {B}'s channelled spell ({b}).",
+            "template_my": "{A} ရဲ့ stun/silence ({a}) နဲ့ {B} ရဲ့ channel လုပ်ရတဲ့ spell ({b}) ကို ဖြတ်တောက်နိုင်တယ်။"
+        },
+        {
+            "rule_id": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+            "weight": 2.0,
+            "a_traits": [
+                "AOE_DAMAGE"
+            ],
+            "b_traits": [
+                "ILLUSIONS",
+                "SUMMONS"
+            ],
+            "template_en": "{A}'s area damage ({a}) clears {B}'s illusions or summoned units ({b}).",
+            "template_my": "{A} ရဲ့ area damage ({a}) က {B} ရဲ့ illusion/summon unit ({b}) တွေကို တစ်ပြိုင်နက် ရှင်းပစ်နိုင်တယ်။"
+        },
+        {
+            "rule_id": "R04_MANA_BURN_VS_MANA_RELIANT",
+            "weight": 2.0,
+            "a_traits": [
+                "MANA_BURN"
+            ],
+            "b_traits": [],
+            "template_en": "{A} drains or burns mana ({a}); {B} needs mana for its spells (Intelligence hero, or a small mana pool with a spell-based kit).",
+            "template_my": "{A} က mana ကို burn/drain လုပ်နိုင်တယ် ({a})။ {B} က spell ပစ်ဖို့ mana လိုတဲ့ hero (INT hero သို့မဟုတ် mana နည်းပြီး spell ကို အားကိုးတဲ့ hero) ဖြစ်တယ်။"
+        },
+        {
+            "rule_id": "R05_SPELL_IMMUNITY_VS_MAGIC_BURST",
+            "weight": 2.0,
+            "a_traits": [
+                "SPELL_IMMUNITY"
+            ],
+            "b_traits": [
+                "MAGIC_BURST",
+                "MAGIC_NUKE"
+            ],
+            "template_en": "{A} has spell immunity or magic resistance ({a}) against {B}'s magic damage ({b}).",
+            "template_my": "{A} မှာ spell immunity / magic resistance ({a}) ရှိလို့ {B} ရဲ့ magic damage ({b}) ထိရောက်မှု လျော့သွားတယ်။"
+        },
+        {
+            "rule_id": "R06_EVASION_VS_PHYSICAL",
+            "weight": 1.5,
+            "a_traits": [
+                "EVASION"
+            ],
+            "b_traits": [],
+            "template_en": "{A}'s evasion ({a}) makes {B}'s right-click damage miss.",
+            "template_my": "{A} ရဲ့ evasion ({a}) ကြောင့် {B} ရဲ့ ရိုးရိုး attack (right-click damage) တွေ လွဲကုန်တယ်။"
+        },
+        {
+            "rule_id": "R07_SILENCE_VS_CASTER",
+            "weight": 1.5,
+            "a_traits": [
+                "SILENCE"
+            ],
+            "b_traits": [
+                "MAGIC_BURST",
+                "MAGIC_NUKE"
+            ],
+            "template_en": "{A}'s silence ({a}) stops {B} from casting the spells it depends on ({b}).",
+            "template_my": "{A} ရဲ့ silence ({a}) နဲ့ {B} မှီခိုနေရတဲ့ spell ({b}) တွေ ပစ်လို့မရအောင် ပိတ်ထားနိုင်တယ်။"
+        },
+        {
+            "rule_id": "R08_DISABLE_VS_NO_ESCAPE",
+            "weight": 1.0,
+            "a_traits": [
+                "STUN"
+            ],
+            "b_traits": [],
+            "template_en": "{A} has disables ({a}) and {B} has no escape skill to get out of them.",
+            "template_my": "{A} မှာ disable ({a}) ရှိပြီး {B} မှာ ထွက်ပြေးစရာ escape skill မရှိဘူး။"
+        },
+        {
+            "rule_id": "R09_BURST_VS_LOW_HP",
+            "weight": 1.5,
+            "a_traits": [
+                "MAGIC_BURST",
+                "MAGIC_NUKE"
+            ],
+            "b_traits": [],
+            "template_en": "{A}'s burst magic damage ({a}) can kill {B}, whose HP is low among heroes.",
+            "template_my": "{A} ရဲ့ တစ်ချက်တည်း magic damage များများ ({a}) က HP နည်းတဲ့ {B} ကို မြန်မြန်သတ်နိုင်တယ်။"
+        },
+        {
+            "rule_id": "R10_PHYSICAL_VS_LOW_ARMOR",
+            "weight": 1.0,
+            "a_traits": [],
+            "b_traits": [],
+            "template_en": "{A} deals physical damage and {B}'s armor is low among heroes.",
+            "template_my": "{A} က physical damage နဲ့ တိုက်တဲ့ hero ဖြစ်ပြီး {B} ရဲ့ armor က hero တွေထဲမှာ နည်းတယ်။"
+        },
+        {
+            "rule_id": "R11_KITE_MELEE",
+            "weight": 1.0,
+            "a_traits": [
+                "SLOW"
+            ],
+            "b_traits": [],
+            "template_en": "{A} is ranged with slows ({a}); melee {B} has no gap-closer and gets kited.",
+            "template_my": "{A} က အဝေးကနေ ပစ်တဲ့ hero ဖြစ်ပြီး slow ({a}) ရှိတယ်။ melee ဖြစ်တဲ့ {B} မှာ အနားကပ်ဖို့ skill မရှိလို့ လိုက်မမီဘူး။"
+        },
+        {
+            "rule_id": "R12_DISPEL_VS_BUFFS_SUMMONS",
+            "weight": 1.5,
+            "a_traits": [
+                "DISPEL"
+            ],
+            "b_traits": [
+                "SUMMONS"
+            ],
+            "template_en": "{A} can purge or dispel ({a}), removing {B}'s buffs or summoned units.",
+            "template_my": "{A} က purge/dispel ({a}) လုပ်နိုင်လို့ {B} ရဲ့ buff တွေ (သို့) summon unit တွေကို ဖယ်ရှားနိုင်တယ်။"
+        },
+        {
+            "rule_id": "R13_RANGED_LANE",
+            "weight": 0.5,
+            "a_traits": [],
+            "b_traits": [],
+            "template_en": "Laning: ranged {A} can harass melee {B}.",
+            "template_my": "Lane မှာ ranged ဖြစ်တဲ့ {A} က melee ဖြစ်တဲ့ {B} ကို အဝေးကနေ ထိုးနှောင့်ယှက်နိုင်တယ်။"
+        },
+        {
+            "rule_id": "R14_INVIS_VS_NO_DETECTION",
+            "weight": 0.5,
+            "a_traits": [
+                "INVISIBILITY"
+            ],
+            "b_traits": [],
+            "template_en": "{A} can go invisible ({a}) and {B} has no own detection or area damage (needs Dust/Sentry Ward).",
+            "template_my": "{A} က invisible ဖြစ်နိုင်တယ် ({a})။ {B} မှာ ကိုယ်ပိုင် detection နဲ့ area damage မရှိလို့ Dust/Sentry Ward ဝယ်ရမယ်။"
+        },
+        {
+            "rule_id": "R15_ESCAPE_VS_NO_CATCH",
+            "weight": 0.5,
+            "a_traits": [
+                "ESCAPE",
+                "BLINK"
+            ],
+            "b_traits": [],
+            "template_en": "{A} has an escape ({a}) and {B} has no stun, slow or silence to catch it.",
+            "template_my": "{A} မှာ ထွက်ပြေးနိုင်တဲ့ skill ({a}) ရှိပြီး {B} မှာ ဖမ်းထားနိုင်မယ့် stun/slow/silence မရှိဘူး။"
+        },
+        {
+            "rule_id": "R16_MULTI_UNITS_VS_SINGLE_TARGET",
+            "weight": 0.5,
+            "a_traits": [
+                "ILLUSIONS",
+                "SUMMONS"
+            ],
+            "b_traits": [],
+            "template_en": "{A} fights with many units ({a}); {B} has no area damage to clear them.",
+            "template_my": "{A} က unit အများကြီးနဲ့ တိုက်တယ် ({a})။ {B} မှာ သူတို့ကို ရှင်းဖို့ area damage မရှိဘူး။"
+        }
+    ],
+    "community_sources": {
+        "S-184": "dotafire.com forum \"Guide to Hero Counters\" by NinjaMovesPro; written Feb 2011 for DotA (WC3), posted 2014-01-13; weight 3; OLD_ERA",
+        "S-185": "cobain0007.blogspot.com \"counter for hero - DOTA\", 2007-11-14, no version stated; weight 2; OLD_ERA",
+        "PHASE5": "Phase 5 matchup claims (04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/matchups.json); weight 3"
+    },
+    "hero_summary": {
+        "Emoo": {
+            "name": "Enchantress",
+            "countered_by": [],
+            "good_against": [],
+            "top_explain": [],
+            "label_counts": {
+                "EVEN": 43,
+                "DISADVANTAGE": 45,
+                "ADVANTAGE": 9,
+                "STRONG_DISADVANTAGE": 13,
+                "STRONG_ADVANTAGE": 1
+            }
+        },
+        "H000": {
+            "name": "Centaur Warchief",
+            "countered_by": [],
+            "good_against": [],
+            "top_explain": [],
+            "label_counts": {
+                "EVEN": 55,
+                "STRONG_ADVANTAGE": 4,
+                "DISADVANTAGE": 14,
+                "ADVANTAGE": 36,
+                "STRONG_DISADVANTAGE": 2
+            }
+        },
+        "H00I": {
+            "name": "Geomancer",
+            "countered_by": [
+                {
+                    "hero_id": "Ofar",
+                    "name": "Tidehunter",
+                    "score": -4.5,
+                    "basis": "RULES_ONLY"
+                }
+            ],
+            "good_against": [],
+            "top_explain": {
+                "Ofar": {
+                    "en": [
+                        "+ Geomancer has disables (Earthbind) and Tidehunter has no escape skill to get out of them.",
+                        "- Tidehunter's stun/silence (Ravage) can interrupt Geomancer's channelled spell (Poof).",
+                        "- Tidehunter's area damage (Anchor Smash) clears Geomancer's illusions or summoned units (Divided We Stand).",
+                        "- Tidehunter can purge or dispel (Kraken Shell), removing Geomancer's buffs or summoned units."
+                    ],
+                    "my": [
+                        "+ Geomancer မှာ disable (Earthbind) ရှိပြီး Tidehunter မှာ ထွက်ပြေးစရာ escape skill မရှိဘူး။",
+                        "- Tidehunter ရဲ့ stun/silence (Ravage) နဲ့ Geomancer ရဲ့ channel လုပ်ရတဲ့ spell (Poof) ကို ဖြတ်တောက်နိုင်တယ်။",
+                        "- Tidehunter ရဲ့ area damage (Anchor Smash) က Geomancer ရဲ့ illusion/summon unit (Divided We Stand) တွေကို တစ်ပြိုင်နက် ရှင်းပစ်နိုင်တယ်။",
+                        "- Tidehunter က purge/dispel (Kraken Shell) လုပ်နိုင်လို့ Geomancer ရဲ့ buff တွေ (သို့) summon unit တွေကို ဖယ်ရှားနိုင်တယ်။"
+                    ]
+                }
+            },
+            "label_counts": {
+                "ADVANTAGE": 25,
+                "DISADVANTAGE": 29,
+                "STRONG_ADVANTAGE": 3,
+                "EVEN": 46,
+                "STRONG_DISADVANTAGE": 8
+            }
+        },
+        "Ofar": {
+            "name": "Tidehunter",
+            "countered_by": [],
+            "good_against": [
+                {
+                    "hero_id": "H00I",
+                    "name": "Geomancer",
+                    "score": 4.5,
+                    "basis": "RULES_ONLY"
+                }
+            ],
+            "top_explain": [],
+            "label_counts": {
+                "ADVANTAGE": 43,
+                "STRONG_ADVANTAGE": 12,
+                "DISADVANTAGE": 15,
+                "EVEN": 40,
+                "STRONG_DISADVANTAGE": 1
+            }
+        }
+    },
+    "pairs": {
+        "Emoo": {
+            "H000": {
+                "score": -2.0,
+                "label": "DISADVANTAGE",
+                "rule_score": -2.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R11_KITE_MELEE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Enchant",
+                            "Untouchable"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Double Edge"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Double Edge",
+                            "Stampede"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "H00I": {
+                "score": -2.5,
+                "label": "DISADVANTAGE",
+                "rule_score": -2.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Poof"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Geostrike",
+                            "Poof"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R16_MULTI_UNITS_VS_SINGLE_TARGET",
+                        "weight": 0.5,
+                        "a_abilities": [
+                            "Divided We Stand"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "Ofar": {
+                "score": -3.5,
+                "label": "DISADVANTAGE",
+                "rule_score": -3.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R11_KITE_MELEE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Enchant",
+                            "Untouchable"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Anchor Smash"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Anchor Smash",
+                            "Gush",
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R12_DISPEL_VS_BUFFS_SUMMONS",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Kraken Shell"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            }
+        },
+        "H000": {
+            "Emoo": {
+                "score": 2.0,
+                "label": "ADVANTAGE",
+                "rule_score": 2.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Double Edge"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Double Edge",
+                            "Stampede"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R11_KITE_MELEE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Enchant",
+                            "Untouchable"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "H00I": {
+                "score": 3.0,
+                "label": "ADVANTAGE",
+                "rule_score": 3.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Double Edge"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "Ofar": {
+                "score": 0.0,
+                "label": "EVEN",
+                "rule_score": 0.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            }
+        },
+        "H00I": {
+            "Emoo": {
+                "score": 2.5,
+                "label": "ADVANTAGE",
+                "rule_score": 2.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Poof"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Geostrike",
+                            "Poof"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R16_MULTI_UNITS_VS_SINGLE_TARGET",
+                        "weight": 0.5,
+                        "a_abilities": [
+                            "Divided We Stand"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "H000": {
+                "score": -3.0,
+                "label": "DISADVANTAGE",
+                "rule_score": -3.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Double Edge"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "Ofar": {
+                "score": -4.5,
+                "label": "STRONG_DISADVANTAGE",
+                "rule_score": -4.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Anchor Smash"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    },
+                    {
+                        "rule": "R12_DISPEL_VS_BUFFS_SUMMONS",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Kraken Shell"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            }
+        },
+        "Ofar": {
+            "Emoo": {
+                "score": 3.5,
+                "label": "ADVANTAGE",
+                "rule_score": 3.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Anchor Smash"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    },
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R09_BURST_VS_LOW_HP",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Anchor Smash",
+                            "Gush",
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R12_DISPEL_VS_BUFFS_SUMMONS",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Kraken Shell"
+                        ],
+                        "b_abilities": [
+                            "Enchant"
+                        ]
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R11_KITE_MELEE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Enchant",
+                            "Untouchable"
+                        ],
+                        "b_abilities": []
+                    },
+                    {
+                        "rule": "R13_RANGED_LANE",
+                        "weight": 0.5,
+                        "a_abilities": [],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "H000": {
+                "score": 0.0,
+                "label": "EVEN",
+                "rule_score": 0.0,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Hoof Stomp"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            },
+            "H00I": {
+                "score": 4.5,
+                "label": "STRONG_ADVANTAGE",
+                "rule_score": 4.5,
+                "community_score": 0,
+                "basis": "RULES_ONLY",
+                "a_edges": [
+                    {
+                        "rule": "R02_DISABLE_VS_CHANNEL",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Ravage"
+                        ],
+                        "b_abilities": [
+                            "Poof"
+                        ]
+                    },
+                    {
+                        "rule": "R03_AOE_VS_ILLUSIONS_SUMMONS",
+                        "weight": 2.0,
+                        "a_abilities": [
+                            "Anchor Smash"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    },
+                    {
+                        "rule": "R12_DISPEL_VS_BUFFS_SUMMONS",
+                        "weight": 1.5,
+                        "a_abilities": [
+                            "Kraken Shell"
+                        ],
+                        "b_abilities": [
+                            "Divided We Stand"
+                        ]
+                    }
+                ],
+                "b_edges": [
+                    {
+                        "rule": "R08_DISABLE_VS_NO_ESCAPE",
+                        "weight": 1.0,
+                        "a_abilities": [
+                            "Earthbind"
+                        ],
+                        "b_abilities": []
+                    }
+                ],
+                "version_check": "NUMBERS_OR_TEXT",
+                "needs_recheck": false
+            }
+        }
+    }
+}

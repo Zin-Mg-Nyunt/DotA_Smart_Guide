@@ -1,0 +1,29 @@
+{
+    "phase": "9",
+    "sources": [
+        {
+            "source_id": "S-184",
+            "title": "Guide to Hero Counters (forum post by NinjaMovesPro)",
+            "url": "https://dotafire.com/dota-2/forum/general/guide-to-hero-counters-4698",
+            "era": "Written Feb 2011 for DotA (Warcraft III); posted 2014-01-13 in a Dota 2 site forum, but the text is about DotA 1 heroes (DotA 1 hero names)",
+            "read": "2026-12-11",
+            "use": "named counter pairs (counter hero -> hero), weight 3, OLD_ERA",
+            "transcription": "05-VERIFICATION/phase-9/community-counter-lists/counters-2011.txt (hero names mapped to map names; hero groups such as \"BKB heroes\" dropped)",
+            "status_effect": "PROVISIONAL; never confirms alone"
+        },
+        {
+            "source_id": "S-185",
+            "title": "counter for hero - DOTA (blog post)",
+            "url": "https://cobain0007.blogspot.com/2007/11/counter-for-hero-dota.html",
+            "era": "2007-11-14, DotA Allstars, version not stated (6.4x-6.5x era)",
+            "read": "2026-12-11",
+            "use": "named counter pairs, weight 2, OLD_ERA",
+            "transcription": "05-VERIFICATION/phase-9/community-counter-lists/counters-2007.txt",
+            "status_effect": "PROVISIONAL; never confirms alone"
+        }
+    ],
+    "excluded": [
+        "Dota 2 counter sites (dotacoach.gg, esports.gg, sportskeeda, kosgames, bilibili Dota 2 tutorial): Dota 2 sources are excluded by policy"
+    ],
+    "note": "Both pages were read through a fetch tool that summarised them; the lists were transcribed from those summaries. Group entries (e.g. \"Ghost Scepter heroes\") are not hero pairs and were left out."
+}

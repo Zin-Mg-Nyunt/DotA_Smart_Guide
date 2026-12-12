@@ -1,0 +1,2624 @@
+{
+    "game_version_id": "6.83se",
+    "note": "Hero build claims for 6.83se carried from the 6.78c research by the rules in this tool (community evidence only; 6.78c tips dropped). value.version_check marks claims whose hero kit or item changed in 6.83se stored data (needs_recheck).",
+    "not_carried": [
+        {
+            "hero_id": "E005",
+            "claim_id": "HB-E005-EARLY-08",
+            "item_family": "Helm of the Dominator",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "E005",
+            "claim_id": "HB-E005-UNSTATED-09",
+            "item_family": "Black King Bar",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "E00P",
+            "claim_id": "HB-E00P-UNSTATED-12",
+            "item_family": "Shiva's Guard",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "EC57",
+            "claim_id": "HB-EC57-UNSTATED-07",
+            "item_family": "Magic Stick",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "EC57",
+            "claim_id": "HB-EC57-UNSTATED-08",
+            "item_family": "Phase Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "EC57",
+            "claim_id": "HB-EC57-UNSTATED-09",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "EC77",
+            "claim_id": "HB-EC77-EARLY-26",
+            "item_family": "Vitality Booster",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "EC77",
+            "claim_id": "HB-EC77-UNSTATED-27",
+            "item_family": "Lothar's Edge",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Edem",
+            "claim_id": "HB-Edem-UNSTATED-09",
+            "item_family": "Monkey King Bar",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Edem",
+            "claim_id": "HB-Edem-UNSTATED-10",
+            "item_family": "Linken's Sphere",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Eevi",
+            "claim_id": "HB-Eevi-LATER-11",
+            "item_family": "Wraith Band",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Emns",
+            "claim_id": "HB-Emns-START-07",
+            "item_family": "Ring of Basilius",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Ewar",
+            "claim_id": "HB-Ewar-LATER-08",
+            "item_family": "Satanic",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H004",
+            "claim_id": "HB-H004-UNSTATED-07",
+            "item_family": "Point Booster",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H004",
+            "claim_id": "HB-H004-UNSTATED-08",
+            "item_family": "Phase Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H004",
+            "claim_id": "HB-H004-UNSTATED-09",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H004",
+            "claim_id": "HB-H004-UNSTATED-10",
+            "item_family": "Bracer",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H008",
+            "claim_id": "HB-H008-EARLY-09",
+            "item_family": "Magic Stick",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H008",
+            "claim_id": "HB-H008-EARLY-10",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H00H",
+            "claim_id": "HB-H00H-UNSTATED-12",
+            "item_family": "Bloodstone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H00Q",
+            "claim_id": "HB-H00Q-UNSTATED-11",
+            "item_family": "Armlet of Mordiggian",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H00R",
+            "claim_id": "HB-H00R-UNSTATED-13",
+            "item_family": "Vladmir's Offering",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H00R",
+            "claim_id": "HB-H00R-UNSTATED-14",
+            "item_family": "Void Stone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "H00S",
+            "claim_id": "HB-H00S-UNSTATED-15",
+            "item_family": "Bloodstone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "HC92",
+            "claim_id": "HB-HC92-LATER-08",
+            "item_family": "Wraith Band",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "HC92",
+            "claim_id": "HB-HC92-LATER-09",
+            "item_family": "Diffusal Blade Level 1",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "HC92",
+            "claim_id": "HB-HC92-LATER-10",
+            "item_family": "Yasha",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Harf",
+            "claim_id": "HB-Harf-LATE-06",
+            "item_family": "Arcane Ring",
+            "reason": "item family not in 6.83se items"
+        },
+        {
+            "hero_id": "Hjai",
+            "claim_id": "HB-Hjai-UNSTATED-07",
+            "item_family": "Phase Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Hjai",
+            "claim_id": "HB-Hjai-UNSTATED-08",
+            "item_family": "Bracer",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Hmkg",
+            "claim_id": "HB-Hmkg-LATE-03",
+            "item_family": "Arcane Ring",
+            "reason": "item family not in 6.83se items"
+        },
+        {
+            "hero_id": "Hmkg",
+            "claim_id": "HB-Hmkg-START-09",
+            "item_family": "Ring of Basilius",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Hmkg",
+            "claim_id": "HB-Hmkg-START-10",
+            "item_family": "Clarity Potion",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Hmkg",
+            "claim_id": "HB-Hmkg-START-11",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Hvwd",
+            "claim_id": "HB-Hvwd-UNSTATED-33",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "N00B",
+            "claim_id": "HB-N00B-EARLY-15",
+            "item_family": "Null Talisman",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "N00R",
+            "claim_id": "HB-N00R-LATE-05",
+            "item_family": "Arcane Ring",
+            "reason": "item family not in 6.83se items"
+        },
+        {
+            "hero_id": "N00R",
+            "claim_id": "HB-N00R-UNSTATED-11",
+            "item_family": "Shiva's Guard",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "N01V",
+            "claim_id": "HB-N01V-UNSTATED-31",
+            "item_family": "Boots of Speed",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "NC00",
+            "claim_id": "HB-NC00-UNSTATED-07",
+            "item_family": "Magic Stick",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "NC00",
+            "claim_id": "HB-NC00-UNSTATED-08",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "NC00",
+            "claim_id": "HB-NC00-UNSTATED-09",
+            "item_family": "Armlet of Mordiggian",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "NC00",
+            "claim_id": "HB-NC00-UNSTATED-10",
+            "item_family": "Black King Bar",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "NC00",
+            "claim_id": "HB-NC00-UNSTATED-11",
+            "item_family": "Stygian Desolator",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Naka",
+            "claim_id": "HB-Naka-UNSTATED-07",
+            "item_family": "Ring of Basilius",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Naka",
+            "claim_id": "HB-Naka-UNSTATED-08",
+            "item_family": "Void Stone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Naka",
+            "claim_id": "HB-Naka-UNSTATED-09",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Nbrn",
+            "claim_id": "HB-Nbrn-UNSTATED-11",
+            "item_family": "Power Treads",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Nbrn",
+            "claim_id": "HB-Nbrn-UNSTATED-12",
+            "item_family": "Wraith Band",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Nbrn",
+            "claim_id": "HB-Nbrn-UNSTATED-13",
+            "item_family": "Lothar's Edge",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Npbm",
+            "claim_id": "HB-Npbm-EARLY-12",
+            "item_family": "Ring of Basilius",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Npbm",
+            "claim_id": "HB-Npbm-EARLY-13",
+            "item_family": "Magic Stick",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Npbm",
+            "claim_id": "HB-Npbm-EARLY-14",
+            "item_family": "Void Stone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Npbm",
+            "claim_id": "HB-Npbm-EARLY-15",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Opgh",
+            "claim_id": "HB-Opgh-UNSTATED-07",
+            "item_family": "Stout Shield",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Opgh",
+            "claim_id": "HB-Opgh-UNSTATED-08",
+            "item_family": "Phase Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Orkn",
+            "claim_id": "HB-Orkn-UNSTATED-16",
+            "item_family": "Null Talisman",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Oshd",
+            "claim_id": "HB-Oshd-UNSTATED-11",
+            "item_family": "Null Talisman",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Oshd",
+            "claim_id": "HB-Oshd-UNSTATED-12",
+            "item_family": "Magic Stick",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U000",
+            "claim_id": "HB-U000-LATE-03",
+            "item_family": "Dagon Level 5",
+            "reason": "item family not in 6.83se items"
+        },
+        {
+            "hero_id": "U000",
+            "claim_id": "HB-U000-EARLY-10",
+            "item_family": "Null Talisman",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U000",
+            "claim_id": "HB-U000-EARLY-11",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U000",
+            "claim_id": "HB-U000-EARLY-12",
+            "item_family": "Bracer",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U00A",
+            "claim_id": "HB-U00A-UNSTATED-09",
+            "item_family": "Armlet of Mordiggian",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U00E",
+            "claim_id": "HB-U00E-UNSTATED-13",
+            "item_family": "Bloodstone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U00F",
+            "claim_id": "HB-U00F-EARLY-18",
+            "item_family": "Phase Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U00P",
+            "claim_id": "HB-U00P-UNSTATED-16",
+            "item_family": "Arcane Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "U00P",
+            "claim_id": "HB-U00P-EARLY-17",
+            "item_family": "Arcane Boots",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC11",
+            "claim_id": "HB-UC11-EARLY-07",
+            "item_family": "Perseverance",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC11",
+            "claim_id": "HB-UC11-EARLY-08",
+            "item_family": "Bottle",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC11",
+            "claim_id": "HB-UC11-UNSTATED-09",
+            "item_family": "Perseverance",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC42",
+            "claim_id": "HB-UC42-UNSTATED-16",
+            "item_family": "Perseverance",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC76",
+            "claim_id": "HB-UC76-UNSTATED-15",
+            "item_family": "Bloodstone",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "UC91",
+            "claim_id": "HB-UC91-LATER-13",
+            "item_family": "Armlet of Mordiggian",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Ubal",
+            "claim_id": "HB-Ubal-UNSTATED-15",
+            "item_family": "Wraith Band",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Ubal",
+            "claim_id": "HB-Ubal-UNSTATED-16",
+            "item_family": "Bracer",
+            "reason": "only 6.78c in-map tip evidence"
+        },
+        {
+            "hero_id": "Ucrl",
+            "claim_id": "HB-Ucrl-LATE-09",
+            "item_family": "Arcane Ring",
+            "reason": "item family not in 6.83se items"
+        },
+        {
+            "hero_id": "Udea",
+            "claim_id": "HB-Udea-UNSTATED-14",
+            "item_family": "Vladmir's Offering",
+            "reason": "only 6.78c in-map tip evidence"
+        }
+    ],
+    "heroes": {
+        "Emoo": {
+            "hero_id": "Emoo",
+            "hero_name": "Enchantress",
+            "build_claims": [
+                {
+                    "claim_id": "HB-Emoo-START-01",
+                    "value": {
+                        "item_id": "I067",
+                        "item_family": "Ring of Basilius",
+                        "phase": "START",
+                        "role": "start",
+                        "stance": "FOR",
+                        "condition": "tree-eating start suits a jungling style",
+                        "choice_group": null,
+                        "cn_name": "圣殿指环",
+                        "name_mapping_basis": "FUNCTION_MATCHED",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost",
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"前期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 圣殿指环 (start): start",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-START-01"
+                },
+                {
+                    "claim_id": "HB-Emoo-CORE-02",
+                    "value": {
+                        "item_id": "I02T",
+                        "item_family": "Power Treads",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "假腿",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "stats",
+                                "components"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 假腿 (core): protects a fragile hero",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname; br page names attack speed as its benefit, which Power Treads gives). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-CORE-02"
+                },
+                {
+                    "claim_id": "HB-Emoo-CORE-03",
+                    "value": {
+                        "item_id": "I06H",
+                        "item_family": "Bracer",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "护腕",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 护腕 (core): survivability",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-CORE-03"
+                },
+                {
+                    "claim_id": "HB-Emoo-CORE-04",
+                    "value": {
+                        "item_id": "I000",
+                        "item_family": "Aghanim's Scepter",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "A杖",
+                        "name_mapping_basis": "ABBREVIATION",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names A杖 (core): damage, stats and health",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-CORE-04"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-05",
+                    "value": {
+                        "item_id": "I0AL",
+                        "item_family": "Guinsoo's Scythe of Vyse",
+                        "phase": "LATE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "羊刀",
+                        "name_mapping_basis": "FUNCTION_MATCHED",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093",
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 羊刀 (core): essential late item",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        },
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 羊刀 (Guinsoo's Scythe of Vyse) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; the 2008 gamersky build also names it.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-05"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-06",
+                    "value": {
+                        "item_id": "I00Z",
+                        "item_family": "Shiva's Guard",
+                        "phase": "LATE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "西瓦",
+                        "name_mapping_basis": "TRANSLITERATION",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 西瓦 (core): essential late item",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-06"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-07",
+                    "value": {
+                        "item_id": "I0FZ",
+                        "item_family": "Black King Bar",
+                        "phase": "LATE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "BKB",
+                        "name_mapping_basis": "ABBREVIATION",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-093"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-093",
+                            "location": "http://dota.17173.com/hero/as.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names BKB (core): secures late damage output",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-07"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-08",
+                    "value": {
+                        "item_id": "I04H",
+                        "item_family": "Kelen's Dagger",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "跳刀",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost",
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 跳刀 (Kelen's Dagger) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-08"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-09",
+                    "value": {
+                        "item_id": "I06B",
+                        "item_family": "Boots of Travel",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "飞鞋",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 飞鞋 (Boots of Travel) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-09"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-10",
+                    "value": {
+                        "item_id": "I0BJ",
+                        "item_family": "Assault Cuirass",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "强袭",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 强袭 (Assault Cuirass) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-10"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-11",
+                    "value": {
+                        "item_id": "I0A9",
+                        "item_family": "Heart of Tarrasque",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "心",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 心 (Heart of Tarrasque) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-11"
+                },
+                {
+                    "claim_id": "HB-Emoo-LATE-12",
+                    "value": {
+                        "item_id": "I0AI",
+                        "item_family": "The Butterfly",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "蝴蝶",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 蝴蝶 (The Butterfly) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Emoo-LATE-12"
+                }
+            ],
+            "matchup_claims": [],
+            "countered_by_items": [],
+            "carried_from": "6.78c-ai-1.4e hero-builds-r3.json",
+            "community_source": {
+                "source_id": "S-093",
+                "url": "http://dota.17173.com/hero/as.html",
+                "notes_file": "w02-notes.json",
+                "page_notes": null
+            },
+            "secondary_sources": [
+                {
+                    "source_id": "S-170",
+                    "url": "https://www.gamersky.com/handbook/200801/92727.shtml",
+                    "title": "gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)",
+                    "version_applicability": "OLD_ERA_2008"
+                }
+            ],
+            "coverage": {
+                "state": "COMMUNITY_ONLY",
+                "community_items": 12,
+                "items_with_two_lines": 1
+            },
+            "unresolved_names": [],
+            "situational": []
+        },
+        "H000": {
+            "hero_id": "H000",
+            "hero_name": "Centaur Warchief",
+            "build_claims": [
+                {
+                    "claim_id": "HB-H000-EARLY-01",
+                    "value": {
+                        "item_id": "I05D",
+                        "item_family": "Clarity Potion",
+                        "phase": "EARLY",
+                        "role": "optional",
+                        "stance": "FOR",
+                        "condition": "early mana needs",
+                        "choice_group": null,
+                        "cn_name": "小净化",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"前期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 小净化 (optional): early mana",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (small purification potion; restores mana). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-EARLY-01"
+                },
+                {
+                    "claim_id": "HB-H000-EARLY-02",
+                    "value": {
+                        "item_id": "I051",
+                        "item_family": "Stout Shield",
+                        "phase": "EARLY",
+                        "role": "optional",
+                        "stance": "FOR",
+                        "condition": "can be replaced by consumables",
+                        "choice_group": null,
+                        "cn_name": "圆盾",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"前期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 圆盾 (optional): early defense",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (round shield; defensive start). Name could also mean: Poor Man's Shield. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-EARLY-02"
+                },
+                {
+                    "claim_id": "HB-H000-SITUATIONAL-03",
+                    "value": {
+                        "item_id": "I06H",
+                        "item_family": "Bracer",
+                        "phase": "SITUATIONAL",
+                        "role": "situational",
+                        "stance": "FOR",
+                        "condition": "by game state",
+                        "choice_group": null,
+                        "cn_name": "护腕",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 护腕 (situational): situational pick",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-SITUATIONAL-03"
+                },
+                {
+                    "claim_id": "HB-H000-SITUATIONAL-04",
+                    "value": {
+                        "item_id": "I0BA",
+                        "item_family": "Vanguard",
+                        "phase": "SITUATIONAL",
+                        "role": "situational",
+                        "stance": "FOR",
+                        "condition": "by game state",
+                        "choice_group": null,
+                        "cn_name": "先锋",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": [
+                                "tip 3 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 先锋 (situational): less needed since the passive scales with strength",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; an in-map tip names the same item.",
+                    "limitations": "17173 page version not checkable (6.7x era). Map tip states no phase; phase comes from the 17173 section. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-SITUATIONAL-04"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-05",
+                    "value": {
+                        "item_id": "I0BM",
+                        "item_family": "Hood of Defiance",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": "usually needed; later to 笛子",
+                        "choice_group": null,
+                        "cn_name": "挑战",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100",
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": [
+                                "tip 3 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 挑战 (core): durability",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        },
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 挑战 (Hood of Defiance) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; an in-map tip names the same item; the 2008 gamersky build also names it.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (short for the Chinese name of Hood of Defiance (挑战头巾); upgraded into Pipe on the page). Map tip states no phase; phase comes from the 17173 section. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-05"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-06",
+                    "value": {
+                        "item_id": "I0K6",
+                        "item_family": "Khadgar's Pipe of Insight",
+                        "phase": "CORE",
+                        "role": "optional",
+                        "stance": "FOR",
+                        "condition": "upgrade from 挑战 when affordable",
+                        "choice_group": null,
+                        "cn_name": "笛子",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "cost",
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 笛子 (optional): upgrade",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname (flute/pipe); enigma page lists it with Mekansm and Vladmir's as team items). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-06"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-07",
+                    "value": {
+                        "item_id": "I04H",
+                        "item_family": "Kelen's Dagger",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "跳刀",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100",
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost",
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": [
+                                "tip 5 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 跳刀 (core): early initiation",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        },
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 跳刀 (Kelen's Dagger) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; an in-map tip names the same item; the 2008 gamersky build also names it.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname (jumping knife = blink dagger); enigma/lion pages use it to engage and reach targets). Map tip states no phase; phase comes from the 17173 section. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-07"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-08",
+                    "value": {
+                        "item_id": "I08O",
+                        "item_family": "Blade Mail",
+                        "phase": "CORE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "刃甲",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 刃甲 (core): suits the hero in the newer version",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-08"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-09",
+                    "value": {
+                        "item_id": "I02T",
+                        "item_family": "Power Treads",
+                        "phase": "CORE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": "one of 假腿 or 相位",
+                        "choice_group": "BOOTS",
+                        "cn_name": "假腿",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "stats",
+                                "components"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 假腿 (boots_choice): tankier option",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname; br page names attack speed as its benefit, which Power Treads gives). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-09"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-10",
+                    "value": {
+                        "item_id": "I0GJ",
+                        "item_family": "Phase Boots",
+                        "phase": "CORE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": "one of 假腿 or 相位",
+                        "choice_group": "BOOTS",
+                        "cn_name": "相位",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "stats"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 相位 (boots_choice): attack option",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-10"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-11",
+                    "value": {
+                        "item_id": "I02O",
+                        "item_family": "Boots of Speed",
+                        "phase": "CORE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": "BOOTS",
+                        "cn_name": "草鞋",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 草鞋 (boots_choice): player preference",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname for basic boots; enigma page: boots for normal situations). Name could also mean: Tranquil Boots. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-11"
+                },
+                {
+                    "claim_id": "HB-H000-CORE-12",
+                    "value": {
+                        "item_id": "I06B",
+                        "item_family": "Boots of Travel",
+                        "phase": "CORE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": "BOOTS",
+                        "cn_name": "飞鞋",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-100",
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-100",
+                            "location": "http://dota.17173.com/hero/cw.html - section \"中期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 飞鞋 (boots_choice): player preference",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        },
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 飞鞋 (Boots of Travel) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; the 2008 gamersky build also names it.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname (flying boots); br/lion pages use it for late pushing and support travel). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-CORE-12"
+                },
+                {
+                    "claim_id": "HB-H000-LATE-13",
+                    "value": {
+                        "item_id": "I0A8",
+                        "item_family": "Radiance",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "辉耀",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 辉耀 (Radiance) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-LATE-13"
+                },
+                {
+                    "claim_id": "HB-H000-LATE-14",
+                    "value": {
+                        "item_id": "I0A9",
+                        "item_family": "Heart of Tarrasque",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "心",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 心 (Heart of Tarrasque) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-LATE-14"
+                },
+                {
+                    "claim_id": "HB-H000-LATE-15",
+                    "value": {
+                        "item_id": "I0BJ",
+                        "item_family": "Assault Cuirass",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "强袭",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 强袭 (Assault Cuirass) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H000-LATE-15"
+                }
+            ],
+            "matchup_claims": [],
+            "countered_by_items": [],
+            "carried_from": "6.78c-ai-1.4e hero-builds-r3.json",
+            "community_source": {
+                "source_id": "S-100",
+                "url": "http://dota.17173.com/hero/cw.html",
+                "notes_file": "w03-notes.json",
+                "page_notes": null
+            },
+            "secondary_sources": [
+                {
+                    "source_id": "S-170",
+                    "url": "https://www.gamersky.com/handbook/200801/92727.shtml",
+                    "title": "gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)",
+                    "version_applicability": "OLD_ERA_2008"
+                }
+            ],
+            "coverage": {
+                "state": "COMMUNITY_ONLY",
+                "community_items": 15,
+                "items_with_two_lines": 3
+            },
+            "unresolved_names": [],
+            "situational": []
+        },
+        "H00I": {
+            "hero_id": "H00I",
+            "hero_name": "Geomancer",
+            "build_claims": [
+                {
+                    "claim_id": "HB-H00I-LATE-01",
+                    "value": {
+                        "item_id": "I02T",
+                        "item_family": "Power Treads",
+                        "phase": "LATE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": "BOOTS",
+                        "cn_name": "假腿",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-081",
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "stats",
+                                "components"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": [
+                                "tip 4 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "STRONGLY_SUPPORTED",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-081",
+                            "location": "http://dota.17173.com/hero/meepo.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 假腿 (boots_choice): boots option",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        },
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 假腿 (Power Treads) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase; an in-map tip names the same item; the 2008 gamersky build also names it.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname; br page names attack speed as its benefit, which Power Treads gives). Map tip states no phase; phase comes from the 17173 section. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-01"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-02",
+                    "value": {
+                        "item_id": "I06B",
+                        "item_family": "Boots of Travel",
+                        "phase": "LATE",
+                        "role": "boots_choice",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": "BOOTS",
+                        "cn_name": "飞鞋",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-081"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-081",
+                            "location": "http://dota.17173.com/hero/meepo.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 飞鞋 (boots_choice): global teleport for the clones",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (nickname (flying boots); br/lion pages use it for late pushing and support travel). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-02"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-03",
+                    "value": {
+                        "item_id": "I0K6",
+                        "item_family": "Khadgar's Pipe of Insight",
+                        "phase": "LATE",
+                        "role": "core",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "长笛",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-081"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "cost",
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-081",
+                            "location": "http://dota.17173.com/hero/meepo.html - section \"后期出装\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "6.7x_ERA_UNCHECKED",
+                            "description": "page names 长笛 (core): group durability",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "17173 hero page; site editorial text"
+                        }
+                    ],
+                    "reasoning": "Community page recommends the item for this hero in this phase.",
+                    "limitations": "17173 page version not checkable (6.7x era). Chinese name mapped by NAME_KNOWLEDGE (long flute = pipe; upgraded from 挑战 (Pipe recipe uses Hood of Defiance)). Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-03"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-04",
+                    "value": {
+                        "item_id": "I093",
+                        "item_family": "Mekansm",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "梅肯",
+                        "name_mapping_basis": "TRANSLITERATION",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost",
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": [
+                                "tip 1 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 梅肯 (Mekansm) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero; an in-map tip names the same item. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-04"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-05",
+                    "value": {
+                        "item_id": "I0BG",
+                        "item_family": "Vladmir's Offering",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "维拉德麦的赠品",
+                        "name_mapping_basis": "TRANSLITERATION",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": [
+                                "tip 1 (INHERITED from 6.78c)"
+                            ]
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 维拉德麦的赠品 (Vladmir's Offering) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero; an in-map tip names the same item. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-05"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-06",
+                    "value": {
+                        "item_id": "I0A9",
+                        "item_family": "Heart of Tarrasque",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "心",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 心 (Heart of Tarrasque) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-06"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-07",
+                    "value": {
+                        "item_id": "I0BJ",
+                        "item_family": "Assault Cuirass",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "强袭",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 强袭 (Assault Cuirass) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-07"
+                },
+                {
+                    "claim_id": "HB-H00I-LATE-08",
+                    "value": {
+                        "item_id": "I0AI",
+                        "item_family": "The Butterfly",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "蝴蝶",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 蝴蝶 (The Butterfly) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-H00I-LATE-08"
+                }
+            ],
+            "matchup_claims": [],
+            "countered_by_items": [],
+            "carried_from": "6.78c-ai-1.4e hero-builds-r3.json",
+            "community_source": {
+                "source_id": "S-081",
+                "url": "http://dota.17173.com/hero/meepo.html",
+                "notes_file": "w01-notes.json",
+                "page_notes": null
+            },
+            "secondary_sources": [
+                {
+                    "source_id": "S-170",
+                    "url": "https://www.gamersky.com/handbook/200801/92727.shtml",
+                    "title": "gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)",
+                    "version_applicability": "OLD_ERA_2008"
+                }
+            ],
+            "coverage": {
+                "state": "COMMUNITY_ONLY",
+                "community_items": 8,
+                "items_with_two_lines": 1
+            },
+            "unresolved_names": [],
+            "situational": []
+        },
+        "Ofar": {
+            "hero_id": "Ofar",
+            "hero_name": "Tidehunter",
+            "build_claims": [
+                {
+                    "claim_id": "HB-Ofar-LATE-01",
+                    "value": {
+                        "item_id": "I04H",
+                        "item_family": "Kelen's Dagger",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "跳刀",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "cost",
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 跳刀 (Kelen's Dagger) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero; an in-map tip names the same item. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-01"
+                },
+                {
+                    "claim_id": "HB-Ofar-LATE-02",
+                    "value": {
+                        "item_id": "I0BM",
+                        "item_family": "Hood of Defiance",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "挑战",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "EFFECT_REPLACED",
+                            "item_changes": [
+                                "stats",
+                                "abilities"
+                            ],
+                            "needs_recheck": true,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 挑战 (Hood of Defiance) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-02"
+                },
+                {
+                    "claim_id": "HB-Ofar-LATE-03",
+                    "value": {
+                        "item_id": "I06B",
+                        "item_family": "Boots of Travel",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "飞鞋",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 飞鞋 (Boots of Travel) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-03"
+                },
+                {
+                    "claim_id": "HB-Ofar-LATE-04",
+                    "value": {
+                        "item_id": "I0BA",
+                        "item_family": "Vanguard",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "先锋",
+                        "name_mapping_basis": "LITERAL",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 先锋 (Vanguard) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-04"
+                },
+                {
+                    "claim_id": "HB-Ofar-LATE-05",
+                    "value": {
+                        "item_id": "I099",
+                        "item_family": "Battle Fury",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "狂战",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "CHANGED",
+                            "item_change": "NUMBERS_ONLY",
+                            "item_changes": [
+                                "abilities"
+                            ],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 狂战 (Battle Fury) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-05"
+                },
+                {
+                    "claim_id": "HB-Ofar-LATE-06",
+                    "value": {
+                        "item_id": "I0A9",
+                        "item_family": "Heart of Tarrasque",
+                        "phase": "LATE",
+                        "role": "final_build",
+                        "stance": "FOR",
+                        "condition": null,
+                        "choice_group": null,
+                        "cn_name": "心",
+                        "name_mapping_basis": "NAME_KNOWLEDGE",
+                        "merged_tip_claims": [],
+                        "independent_lines": [
+                            "S-170"
+                        ],
+                        "version_check": {
+                            "hero_kit": "CHANGED",
+                            "hero_kit_change": "NUMBERS_OR_TEXT",
+                            "item_status": "UNCHANGED",
+                            "item_change": "UNCHANGED",
+                            "item_changes": [],
+                            "needs_recheck": false,
+                            "inherited_tip_support": []
+                        }
+                    },
+                    "value_state": "PRESENT",
+                    "knowledge_status": "PROVISIONAL",
+                    "knowledge_kind": "PLAYER_ADVICE",
+                    "evidence": [
+                        {
+                            "source_id": "S-170",
+                            "location": "https://www.gamersky.com/handbook/200801/92727.shtml - section \"出装顺序\" (read 2026-12-11)",
+                            "source_type": "DOTA1_GUIDE",
+                            "evidence_label": "UNVERIFIED",
+                            "version_applicability": "OLD_ERA_2008",
+                            "description": "page names 心 (Heart of Tarrasque) as final_build",
+                            "line_group": "COMMUNITY",
+                            "independence_note": "older DotA 1 guide; independent of 17173 and of the map"
+                        }
+                    ],
+                    "reasoning": "An older DotA 1 guide (gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)) names the item for this hero. Reason on the page: six-item build",
+                    "limitations": "Source is from an older DotA version (OLD_ERA_2008); item exists in the 6.78c data, its effect may have changed. Phase LATE means \"in the final six-item build\". Chinese name mapped by NAME_KNOWLEDGE. Carried to 6.83se: the community source is not tied to this map build; 6.78c in-map tips do not apply (6.83se tips are in dota.dll).",
+                    "conflicts": [],
+                    "carried_from_claim": "HB-Ofar-LATE-06"
+                }
+            ],
+            "matchup_claims": [],
+            "countered_by_items": [],
+            "carried_from": "6.78c-ai-1.4e hero-builds-r3.json",
+            "community_source": null,
+            "secondary_sources": [
+                {
+                    "source_id": "S-170",
+                    "url": "https://www.gamersky.com/handbook/200801/92727.shtml",
+                    "title": "gamersky.com - DotA系列 全英雄出装顺序 (2008-01-16)",
+                    "version_applicability": "OLD_ERA_2008"
+                }
+            ],
+            "coverage": {
+                "state": "COMMUNITY_ONLY",
+                "community_items": 6,
+                "items_with_two_lines": 0
+            },
+            "unresolved_names": [],
+            "situational": []
+        }
+    },
+    "supersedes": "hero-builds/hero-builds.json"
+}

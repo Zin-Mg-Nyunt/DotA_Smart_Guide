@@ -1,0 +1,195 @@
+{
+    "meta": {
+        "purpose": "Formula shapes used by Phase 4. Constants are per version (see <v>/gameplay-constants-resolved.json).",
+        "rule": "A derived value is at most PARTIALLY_VERIFIED for 6.78c and UNVERIFIED for 6.83se (dota.dll may change runtime behaviour, Q7) until the listed in-game test passes.",
+        "sources": {
+            "S-013": "MiscMetaData.slk (gameplay-constant names and editor labels), w3x2lni enUS-1.27.1 copy",
+            "S-014": "MiscGame.txt (engine default gameplay constants, with Blizzard comments), w3x2lni enUS-1.27.1 copy",
+            "S-015": "Blizzard, classic.battle.net \"Armor and Weapon Types\" (armor formula, attack-vs-armor chart)",
+            "S-016": "Liquipedia Warcraft \"Attack Speed\" (attack cooldown = BCD / (1 + IAS))",
+            "S-017": "Hive Workshop forum threads (attack-speed limits +400% / -80%)"
+        }
+    },
+    "formulas": [
+        {
+            "id": "F-01",
+            "name": "Hero maximum HP",
+            "expression": "HP + STR * StrHitPointBonus",
+            "inputs": [
+                "UnitBalance.HP",
+                "STR (current)",
+                "Misc.StrHitPointBonus"
+            ],
+            "shape_source": "S-013 label \"Hit Point Bonus per Strength Point\"",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-201"
+        },
+        {
+            "id": "F-02",
+            "name": "Hero maximum mana",
+            "expression": "manaN + INT * IntManaBonus",
+            "inputs": [
+                "UnitBalance.manaN (blank for every hero; treated as 0 - assumption A-2)",
+                "INT (current)",
+                "Misc.IntManaBonus"
+            ],
+            "shape_source": "S-013 label \"Mana Point Bonus per Intelligence Point\"",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-201"
+        },
+        {
+            "id": "F-03",
+            "name": "HP regeneration per second",
+            "expression": "regenHP + STR * StrRegenBonus",
+            "inputs": [
+                "UnitBalance.regenHP",
+                "STR",
+                "Misc.StrRegenBonus"
+            ],
+            "shape_source": "S-013 label \"HP Regen. Bonus per Strength Point\"",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-202"
+        },
+        {
+            "id": "F-04",
+            "name": "Mana regeneration per second",
+            "expression": "regenMana + INT * IntRegenBonus",
+            "inputs": [
+                "UnitBalance.regenMana",
+                "INT",
+                "Misc.IntRegenBonus"
+            ],
+            "shape_source": "S-013 label \"Mana Regen. Bonus per Intelligence Point\"",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-202"
+        },
+        {
+            "id": "F-05",
+            "name": "Hero armor",
+            "expression": "def + AgiDefenseBase + AGI * AgiDefenseBonus",
+            "inputs": [
+                "UnitBalance.def (blank for some heroes - TC-106)",
+                "AGI",
+                "Misc.AgiDefenseBase",
+                "Misc.AgiDefenseBonus"
+            ],
+            "shape_source": "S-013 labels \"Defense Base Value (before Agility Bonus)\" and \"Defense Bonus per Agility Point\". How AgiDefenseBase combines with def is not stated by any source used.",
+            "shape_status": "UNVERIFIED",
+            "test": "TC-203"
+        },
+        {
+            "id": "F-06",
+            "name": "Hero attack damage",
+            "expression": "min = dmgplus1 + dice1 + P * StrAttackBonus ; max = dmgplus1 + dice1*sides1 + P * StrAttackBonus  (P = primary attribute)",
+            "inputs": [
+                "UnitWeapons.dmgplus1, dice1, sides1",
+                "primary attribute",
+                "Misc.StrAttackBonus (engine default; not set by either map)"
+            ],
+            "shape_source": "S-013 label \"Attack Bonus per Primary Att. Point\"; dice convention from Phase 2 inference",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-204"
+        },
+        {
+            "id": "F-07",
+            "name": "Attack cooldown",
+            "expression": "cool1 / (1 + IAS),  IAS = AGI * AgiAttackSpeedBonus + other bonuses",
+            "inputs": [
+                "UnitWeapons.cool1",
+                "AGI",
+                "Misc.AgiAttackSpeedBonus"
+            ],
+            "shape_source": "S-016 (constant taken from each map, not the 0.02 the page assumes)",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-205"
+        },
+        {
+            "id": "F-08",
+            "name": "Attack-speed limits",
+            "expression": "-80% <= IAS <= +400%",
+            "inputs": [],
+            "shape_source": "S-017 (forum statements only)",
+            "shape_status": "UNVERIFIED",
+            "test": "TC-205"
+        },
+        {
+            "id": "F-09",
+            "name": "Armor damage multiplier",
+            "expression": "armor >= 0: 1 - (a*DefenseArmor)/(1 + a*DefenseArmor) ; armor < 0: 2 - 0.94^(-a)",
+            "inputs": [
+                "armor a",
+                "Misc.DefenseArmor (engine default; not set by either map)"
+            ],
+            "shape_source": "S-015 (official). The page calls the negative-armor expression \"damage increase\", but numerically it is the damage multiplier (e.g. -5 armor -> 1.266). The negative branch does not use DefenseArmor; 0.94 is fixed (S-015, forum statements in S-017).",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-206"
+        },
+        {
+            "id": "F-10",
+            "name": "Attack type vs armor type multiplier",
+            "expression": "damage * DamageBonus<AttackType>[ArmorType]",
+            "inputs": [
+                "Misc.DamageBonus* (map values; Spells and Hero rows are engine defaults)"
+            ],
+            "shape_source": "S-014 comment \"Damage bonus lists: SMALL, MEDIUM, LARGE, FORT, NORMAL, HERO, DIVINE, NONE\"; column order confirmed because the engine-default Pierce row equals the official S-015 chart",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-206"
+        },
+        {
+            "id": "F-11",
+            "name": "Hero level requirement",
+            "expression": "cumulative XP needed for level L = NeedHeroXP[L-1]",
+            "inputs": [
+                "Misc.NeedHeroXP (24 values, levels 2..25)",
+                "Misc.MaxHeroLevel"
+            ],
+            "shape_source": "S-013 label; values stored in each map",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": null
+        },
+        {
+            "id": "F-12",
+            "name": "Hero revival time and cost (engine)",
+            "expression": "gold = cost*(ReviveBaseFactor + ReviveLevelFactor*(level-1)) capped at cost*ReviveMaxFactor ; time = originalTime*level*ReviveTimeFactor capped at originalTime*ReviveMaxTimeFactor",
+            "inputs": [
+                "Misc.Revive*"
+            ],
+            "shape_source": "S-014 (Blizzard comment inside MiscGame.txt)",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "note": "Applies only to engine revival (altar / tavern). Whether DotA revives heroes through the engine or by script is checked separately (6.78c script mechanics); 6.83se NOT_AVAILABLE.",
+            "test": null
+        },
+        {
+            "id": "F-13",
+            "name": "Attribute growth",
+            "expression": "attribute(L) = base + plus * (L - 1)",
+            "inputs": [
+                "UnitBalance.STR/AGI/INT",
+                "STRplus/AGIplus/INTplus"
+            ],
+            "shape_source": "S-013 labels for STRplus/AGIplus/INTplus (\"... per Level\"); rounding of the bonus uses the integer part - assumption A-1",
+            "shape_status": "PARTIALLY_VERIFIED",
+            "test": "TC-201"
+        }
+    ],
+    "assumptions": [
+        {
+            "id": "A-1",
+            "text": "Attribute-derived bonuses use the integer part of the current attribute (what the hero panel shows); fractional growth accumulates. Derived tables give both the floor-based value and the raw value.",
+            "status": "UNVERIFIED",
+            "test": "TC-201"
+        },
+        {
+            "id": "A-2",
+            "text": "A blank numeric SLK cell (manaN for all heroes; def for some heroes) is read by the engine as 0. Phase 1 deliberately did not assume this (TC-106); derived values that rely on it are flagged.",
+            "status": "UNVERIFIED",
+            "test": "TC-106"
+        },
+        {
+            "id": "A-3",
+            "text": "Engine defaults for keys a map does not set are those of the game patch the map is played on. Only a patch 1.27.1 copy of MiscGame.txt was available; DotA 6.78c and 6.83se are normally played on patches 1.24-1.26.",
+            "status": "UNVERIFIED",
+            "test": null
+        }
+    ]
+}

@@ -1,0 +1,1023 @@
+{
+    "record_type": "phase5_player_hero_knowledge",
+    "schema": "v2 (planning/schema-methodology-v2-amendments.md)",
+    "game_version_id": "6.83se",
+    "hero_id": "Ofar",
+    "hero_name": "Tidehunter",
+    "alternate_names": [
+        {
+            "claim_id": "HK-Ofar-NAME-01",
+            "value": [
+                "Leviathan"
+            ],
+            "value_state": "PRESENT",
+            "knowledge_status": "VERIFIED",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/proper_names",
+                    "source_type": "MAP_DATA",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Proper names stored in unit data.",
+                    "line_group": "IMPL",
+                    "independence_note": "map data"
+                }
+            ],
+            "reasoning": "",
+            "limitations": "",
+            "conflicts": []
+        }
+    ],
+    "primary_attribute": {
+        "claim_id": "HK-Ofar-ATTR-01",
+        "value": "pkg:02-HERO-KNOWLEDGE/6.83se/heroes.json#Ofar/stats",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/stats",
+                "source_type": "MAP_DATA",
+                "evidence_label": "MAP_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Primary attribute {'value': 'STR', 'evidence_class': 'EXTRACTED_FACT', 'status': 'VERIFIED (stored value)', 'source': 'heroes/6.78c-ai-1.4e/hero-roster.json -> raw_stats.UnitBalance.Primary (from Units\\\\UnitBalance.slk)'}.",
+                "line_group": "IMPL",
+                "independence_note": "map data"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "attack_type": {
+        "claim_id": "HK-Ofar-ATK-01",
+        "value": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Ofar/inputs/attack",
+        "value_state": "PRESENT",
+        "knowledge_status": "VERIFIED",
+        "knowledge_kind": "MAP_FACT",
+        "evidence": [
+            {
+                "source_id": "MAP",
+                "location": "phase-4/6.78c-ai-1.4e/hero-derived-stats.json#Ofar",
+                "source_type": "PHASE4_MECHANICS",
+                "evidence_label": "SCRIPT_VERIFIED",
+                "version_applicability": "EXACT_6.78c",
+                "description": "Attack range and type from unit data.",
+                "line_group": "IMPL",
+                "independence_note": "Phase 4 stats"
+            }
+        ],
+        "reasoning": "",
+        "limitations": "",
+        "conflicts": []
+    },
+    "base_stats_ref": "pkg:01-GAME-MECHANICS/6.83se/hero-derived-stats.json#Ofar",
+    "ai_role_class": {
+        "value": null,
+        "note": "6.83se has no computer players; 6.78c AI role not carried."
+    },
+    "primary_roles": [],
+    "primary_roles_status": "UNKNOWN",
+    "primary_roles_note": "No community page (17173 yh.html failed).",
+    "secondary_roles": [
+        {
+            "claim_id": "HK-Ofar-ROLE2-01",
+            "value": "Initiator",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Ofar-A046.*, HK-Ofar-A04E.*, HK-Ofar-A226.*, HK-Ofar-A29I.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from this record's ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived; not an independent line"
+                }
+            ],
+            "reasoning": "Ravage.",
+            "limitations": "",
+            "conflicts": [],
+            "role_evidence": "M"
+        },
+        {
+            "claim_id": "HK-Ofar-ROLE2-02",
+            "value": "Tank/Durable",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Ofar-A046.*, HK-Ofar-A04E.*, HK-Ofar-A226.*, HK-Ofar-A29I.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from this record's ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived; not an independent line"
+                }
+            ],
+            "reasoning": "Kraken Shell.",
+            "limitations": "",
+            "conflicts": [],
+            "role_evidence": "M"
+        }
+    ],
+    "rejected_roles": [],
+    "position_tendency": {
+        "claim_id": "HK-Ofar-POS-01",
+        "value": "UNKNOWN",
+        "value_state": "PRESENT",
+        "knowledge_status": "UNKNOWN",
+        "knowledge_kind": "INTERPRETATION",
+        "evidence": [],
+        "reasoning": "",
+        "limitations": "No DotA 1 source states a farm-priority tendency in context; not a fixed identity.",
+        "conflicts": []
+    },
+    "abilities": [
+        {
+            "ability_id": "A29I",
+            "ability_name": "Ravage",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A29I",
+            "version_state": "CHANGED",
+            "changed": [
+                "tooltip"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        },
+        {
+            "ability_id": "A226",
+            "ability_name": "Anchor Smash",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A226",
+            "version_state": "CHANGED",
+            "changed": [
+                "tooltip"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        },
+        {
+            "ability_id": "Aamk",
+            "ability_name": "Attribute Bonus",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#Aamk",
+            "version_state": "UNCHANGED",
+            "note": "Unchanged since 6.78c; the 6.78c player record had no entry for this ability."
+        },
+        {
+            "ability_id": "A046",
+            "ability_name": "Gush",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A046",
+            "cost_cooldown_duration_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A046",
+            "ability_type": {
+                "claim_id": "HK-Ofar-A046.TYPE-01",
+                "value": {
+                    "activation": "active",
+                    "target": "unit",
+                    "ultimate": false
+                },
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/abilities/A046/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Activation/target described.",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base ANab, targs ground,enemy,neutral,organic,air, levels 4, required level 1",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base ANab, targs ground,enemy,neutral,organic,air, levels 4, required level 1",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    }
+                ],
+                "reasoning": "DESC and IMPL agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "damage_type": {
+                "claim_id": "HK-Ofar-A046.DMG-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "",
+                "conflicts": []
+            },
+            "spell_immunity_interaction": {
+                "claim_id": "HK-Ofar-A046.SI-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "Not established for this ability.",
+                "conflicts": []
+            },
+            "damage_values_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A046",
+            "control": {
+                "claim_id": "HK-Ofar-A046.CTRL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "silence": {
+                "claim_id": "HK-Ofar-A046.SIL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "slow": {
+                "claim_id": "HK-Ofar-A046.SLOW-01",
+                "value": "slow",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "base ANab",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base ANab",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/abilities/A046/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: slow",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "IMPL and DESC agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "mobility_escape": {
+                "claim_id": "HK-Ofar-A046.MOB-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "healing_sustain": {
+                "claim_id": "HK-Ofar-A046.HEAL-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "No line shows this capability.",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "buff_debuff": {
+                "claim_id": "HK-Ofar-A046.BUFF-01",
+                "value": "armor reduction",
+                "value_state": "PRESENT",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A046].code = ANab",
+                        "source_type": "MAP_DATA",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "DEBUFF:armor reduction (base ANab)",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line (base+data or script)"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "base ANab",
+                        "source_type": "MAP_SCRIPT",
+                        "evidence_label": "SCRIPT_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Reviewed implementation: base ANab",
+                        "line_group": "IMPL",
+                        "independence_note": "implementation line"
+                    },
+                    {
+                        "source_id": "MAP",
+                        "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/abilities/A046/tooltip",
+                        "source_type": "MAP_TOOLTIP",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tooltip describes: armor reduction",
+                        "line_group": "DESC",
+                        "independence_note": "tooltip; tokens=0 (0 = hand-written numbers, partly independent of data)"
+                    }
+                ],
+                "reasoning": "IMPL and DESC agree.",
+                "limitations": "",
+                "conflicts": []
+            },
+            "summoning": {
+                "claim_id": "HK-Ofar-A046.SUMM-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['SUMM:summon'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "pushing_contribution": {
+                "claim_id": "HK-Ofar-A046.PUSH-01",
+                "value": null,
+                "value_state": "NOT_APPLICABLE",
+                "knowledge_status": "STRONGLY_SUPPORTED",
+                "knowledge_kind": "MAP_FACT",
+                "evidence": [
+                    {
+                        "source_id": "MAP",
+                        "location": "map_line_review of A046",
+                        "source_type": "OTHER",
+                        "evidence_label": "MAP_VERIFIED",
+                        "version_applicability": "EXACT_6.78c",
+                        "description": "Tool leads ['DMG', 'DMG:dot'] were reviewed and rejected (wrong attribution, wording or shared handler).",
+                        "line_group": "DERIVED",
+                        "independence_note": "compact four-line review (S-A5)"
+                    }
+                ],
+                "reasoning": "Four-line review recorded in map_line_review.",
+                "limitations": "Absence is a map-level finding; runtime not observed.",
+                "conflicts": []
+            },
+            "strategic_usage": {
+                "claim_id": "HK-Ofar-A046.USE-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers its use.",
+                "conflicts": []
+            },
+            "map_line_review": {
+                "T": {
+                    "location": "phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/abilities/A046/tooltip",
+                    "tokens": 0,
+                    "phrases_found": [
+                        "DEBUFF:armor reduction",
+                        "DMG",
+                        "SLOW:slow",
+                        "SUMM:summon"
+                    ]
+                },
+                "D": {
+                    "location": "maps/6.78c-ai-1.4e/extracted-data/tables/slk_AbilityData.json rows[A046]",
+                    "targs1": "ground,enemy,neutral,organic,air"
+                },
+                "B": {
+                    "base": "ANab",
+                    "carrier": false
+                },
+                "S": {
+                    "ranges": [
+                        [
+                            "JUF",
+                            60793,
+                            60795
+                        ]
+                    ],
+                    "primitives": 0,
+                    "sub_abilities": [],
+                    "damage_records": [],
+                    "scan": "phase-5/player-knowledge/work/packs/Ofar.pack.json"
+                },
+                "reviewed_for": [
+                    "control",
+                    "silence",
+                    "slow",
+                    "mobility_escape",
+                    "healing_sustain",
+                    "buff_debuff",
+                    "summoning",
+                    "pushing_contribution",
+                    "damage_type"
+                ],
+                "tool": "extract_capabilities 1.2",
+                "reviewed": "full (researcher)"
+            },
+            "version_state": "UNCHANGED"
+        },
+        {
+            "ability_id": "A04E",
+            "ability_name": "Kraken Shell",
+            "ability_ref": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json#A04E",
+            "version_state": "CHANGED",
+            "changed": [
+                "tooltip",
+                "stored_values"
+            ],
+            "note": "6.78c claims not carried: the ability changed in 6.83se. Kit facts: hero-profiles.json kit_profile; numbers: labelled-ability-values.json; if only the tooltip changed, the tooltip numbers are the 6.83se values (dota.dll)."
+        }
+    ],
+    "capability_summary": {
+        "physical_damage_reliance": {
+            "claim_id": "HK-Ofar-CAP.PHYS-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "magical_damage": {
+            "claim_id": "HK-Ofar-CAP.MAG-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "pure_other_damage": {
+            "claim_id": "HK-Ofar-CAP.PURE-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "disable_control": {
+            "claim_id": "HK-Ofar-CAP.CTRL-01",
+            "value": "very high",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Ofar-A046.*, HK-Ofar-A04E.*, HK-Ofar-A226.*, HK-Ofar-A29I.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-Ofar-A046.*",
+                "HK-Ofar-A04E.*",
+                "HK-Ofar-A226.*",
+                "HK-Ofar-A29I.*"
+            ]
+        },
+        "slow_silence": {
+            "claim_id": "HK-Ofar-CAP.SLOW-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "escape_mobility": {
+            "claim_id": "HK-Ofar-CAP.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "healing_sustain": {
+            "claim_id": "HK-Ofar-CAP.HEAL-01",
+            "value": "medium",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "claims HK-Ofar-A046.*, HK-Ofar-A04E.*, HK-Ofar-A226.*, HK-Ofar-A29I.*",
+                    "source_type": "OTHER",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "Derived from the ability claims.",
+                    "line_group": "DERIVED",
+                    "independence_note": "derived"
+                }
+            ],
+            "reasoning": "Summary of this record's ability claims.",
+            "limitations": "Relative level without a computed cross-hero scale.",
+            "conflicts": [],
+            "derived_from": [
+                "HK-Ofar-A046.*",
+                "HK-Ofar-A04E.*",
+                "HK-Ofar-A226.*",
+                "HK-Ofar-A29I.*"
+            ]
+        },
+        "buffs_debuffs": {
+            "claim_id": "HK-Ofar-CAP.BUFF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "summoning": {
+            "claim_id": "HK-Ofar-CAP.SUMM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        },
+        "pushing": {
+            "claim_id": "HK-Ofar-CAP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "Not summarised.",
+            "conflicts": []
+        }
+    },
+    "strengths_weaknesses": {
+        "offensive_strengths": [],
+        "defensive_strengths": [],
+        "mobility_escape": {
+            "claim_id": "HK-Ofar-STR.MOB-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "farming_capability": {
+            "claim_id": "HK-Ofar-STR.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "team_fight_contribution": {
+            "claim_id": "HK-Ofar-STR.TF-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "weaknesses": [],
+        "vulnerabilities": []
+    },
+    "game_phase": {
+        "early": {
+            "effectiveness": {
+                "claim_id": "HK-Ofar-PH.E-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Ofar-PH.E-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Ofar-PH.E-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "mid": {
+            "effectiveness": {
+                "claim_id": "HK-Ofar-PH.M-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Ofar-PH.M-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Ofar-PH.M-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        },
+        "late": {
+            "effectiveness": {
+                "claim_id": "HK-Ofar-PH.L-01",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "main_contribution": {
+                "claim_id": "HK-Ofar-PH.L-02",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            },
+            "power_spikes": {
+                "claim_id": "HK-Ofar-PH.L-03",
+                "value": "UNKNOWN",
+                "value_state": "PRESENT",
+                "knowledge_status": "UNKNOWN",
+                "knowledge_kind": "INTERPRETATION",
+                "evidence": [],
+                "reasoning": "",
+                "limitations": "No source covers this.",
+                "conflicts": []
+            }
+        }
+    },
+    "gameplay": {
+        "lane_suitability": {
+            "claim_id": "HK-Ofar-GP.LANE-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "farming": {
+            "claim_id": "HK-Ofar-GP.FARM-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "ganking": {
+            "claim_id": "HK-Ofar-GP.GANK-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "team_fight": {
+            "claim_id": "HK-Ofar-GP.TF-01",
+            "value": "Map tip: Anchor Smash is an offensive damage spell that lets you hurt multiple units, good for killing neutral creeps and useful in team battles.",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 14009 (phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/in_map_tips)",
+                    "source_type": "MAP_TIP",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "In-map hero tip (author not identified).",
+                    "line_group": "DESC",
+                    "independence_note": "in-map tip; DESC group (PF-07)"
+                }
+            ],
+            "reasoning": "Filled from an in-map tip that covers this topic (keyword match, reviewed r1).",
+            "limitations": "One DESC line; tip wording, not a community-verified judgement.",
+            "conflicts": [],
+            "filled_in": "review-r1"
+        },
+        "pushing": {
+            "claim_id": "HK-Ofar-GP.PUSH-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "jungling": {
+            "claim_id": "HK-Ofar-GP.JUNG-01",
+            "value": "Map tip: Anchor Smash is an offensive damage spell that lets you hurt multiple units, good for killing neutral creeps and useful in team battles.",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 14009 (phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/in_map_tips)",
+                    "source_type": "MAP_TIP",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "In-map hero tip (author not identified).",
+                    "line_group": "DESC",
+                    "independence_note": "in-map tip; DESC group (PF-07)"
+                }
+            ],
+            "reasoning": "Filled from an in-map tip that covers this topic (keyword match, reviewed r1).",
+            "limitations": "One DESC line; tip wording, not a community-verified judgement.",
+            "conflicts": [],
+            "filled_in": "review-r1"
+        },
+        "initiation": {
+            "claim_id": "HK-Ofar-GP.INIT-01",
+            "value": "Map tip: Ravage has a large area of effect but Kelen's Dagger will allow you to initiate without being disabled and use it in an optimal spot.",
+            "value_state": "PRESENT",
+            "knowledge_status": "PROVISIONAL",
+            "knowledge_kind": "MAP_FACT",
+            "evidence": [
+                {
+                    "source_id": "MAP",
+                    "location": "maps/6.78c-ai-1.4e/raw-data/Scripts/war3map.j line 14012 (phase-2-3/6.78c-ai-1.4e/heroes/hero-knowledge.json#Ofar/in_map_tips)",
+                    "source_type": "MAP_TIP",
+                    "evidence_label": "MAP_VERIFIED",
+                    "version_applicability": "EXACT_6.78c",
+                    "description": "In-map hero tip (author not identified).",
+                    "line_group": "DESC",
+                    "independence_note": "in-map tip; DESC group (PF-07)"
+                }
+            ],
+            "reasoning": "Filled from an in-map tip that covers this topic (keyword match, reviewed r1).",
+            "limitations": "One DESC line; tip wording, not a community-verified judgement.",
+            "conflicts": [],
+            "filled_in": "review-r1"
+        }
+    },
+    "matchup": {
+        "natural_advantages": [],
+        "natural_disadvantages": [],
+        "threat_categories": {
+            "claim_id": "HK-Ofar-MU.THR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        },
+        "countered_by": {
+            "claim_id": "HK-Ofar-MU.CTR-01",
+            "value": "UNKNOWN",
+            "value_state": "PRESENT",
+            "knowledge_status": "UNKNOWN",
+            "knowledge_kind": "INTERPRETATION",
+            "evidence": [],
+            "reasoning": "",
+            "limitations": "No source covers this.",
+            "conflicts": []
+        }
+    },
+    "metadata": {
+        "record_version": "v2-2",
+        "researched_on": "2026-12-10",
+        "reviewed_on": "2026-12-10 (automated checks + wave report)",
+        "sources_used": [],
+        "open_issues": [],
+        "earlier_phase5_leads": "Disabler (PROV), Initiator (STRO), Nuker (PROV), Pusher (PROV), Durable (STRO) - comparison only, not evidence",
+        "line_counting": "v2 M-A1 independence groups",
+        "extraction": {
+            "tool": "extract_capabilities 1.2",
+            "reviewed": "full (researcher decisions in decisions/)"
+        },
+        "review": "overall review r1: in-map tips added (map_tips) and used to fill UNKNOWN gameplay/phase fields by keyword"
+    },
+    "map_tips": [
+        {
+            "claim_id": "HK-Ofar-TIP-01",
+            "value": "Be sure to attack enemies slowed by Gush, the armor reduction means that your hits will deal more damage than normal.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Ofar, tip 1)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        },
+        {
+            "claim_id": "HK-Ofar-TIP-04",
+            "value": "In fights, Tidehunter should be in the middle of the action drawing focus fire and dealing damage because of his skill set and high survivability.",
+            "value_state": "PRESENT",
+            "knowledge_status": "INHERITED",
+            "knowledge_kind": "MAP_TEXT",
+            "evidence": [],
+            "inheritance": {
+                "status": "INHERITED",
+                "from_version": "6.78c-ai-1.4e",
+                "from": "pkg:04-BUILD-KNOWLEDGE/6.78c-ai-1.4e/in-map-hero-tips.json (hero Ofar, tip 4)",
+                "allowed_because": "tip names no ability that changed in 6.83se",
+                "decided": "owner decision 2026-12-11",
+                "cannot_confirm": "6.83se game logic is in dota.dll and was not read"
+            }
+        }
+    ],
+    "needs_recheck": {
+        "value": true,
+        "changed_abilities": [
+            {
+                "ability_id": "A04E",
+                "status": "CHANGED"
+            },
+            {
+                "ability_id": "A226",
+                "status": "CHANGED"
+            },
+            {
+                "ability_id": "A29I",
+                "status": "CHANGED"
+            }
+        ],
+        "stats_changed": [
+            "stats.spd"
+        ],
+        "applies_to": "hero-level community claims (roles, capability summary, strengths/weaknesses, game phase, gameplay, matchup)",
+        "note": "These claims come from DotA 1 community sources that are not tied to a map build; they were written before or around 6.78c."
+    },
+    "inheritance": {
+        "from_version": "6.78c-ai-1.4e",
+        "hero_diff_status": "CHANGED",
+        "kit": "CHANGED",
+        "decided": "owner request 2026-12-11 (diff-based inheritance)"
+    }
+}

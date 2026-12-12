@@ -1,0 +1,252 @@
+{
+    "game_version_id": "6.83se",
+    "force_start_centres": {
+        "The Sentinel": [
+            -6912.0,
+            -7744.0
+        ],
+        "The Scourge": [
+            6464.0,
+            6848.0
+        ]
+    },
+    "shops": [
+        {
+            "game_version_id": "6.83se",
+            "shop_id": "nC38",
+            "shop_name": "Sena The Accessorizer",
+            "inventory": [
+                {
+                    "slot": 3,
+                    "placeholder_unit_id": "h017",
+                    "placeholder_name": "Blade of Alacrity",
+                    "tip": "Purchase Blade of Alacrity - 1000",
+                    "item_id_candidates_by_name": [
+                        "I044"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 4,
+                    "placeholder_unit_id": "h016",
+                    "placeholder_name": "Belt of Giant Strength",
+                    "tip": "Purchase Belt of Giant Strength - 450",
+                    "item_id_candidates_by_name": [
+                        "I043"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 5,
+                    "placeholder_unit_id": "h020",
+                    "placeholder_name": "Slippers of Agility",
+                    "tip": "Purchase Slippers of Agility - 150",
+                    "item_id_candidates_by_name": [
+                        "I04Y"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 6,
+                    "placeholder_unit_id": "h01J",
+                    "placeholder_name": "Ironwood Branch",
+                    "tip": "Purchase Ironwood Branch - 50",
+                    "item_id_candidates_by_name": [
+                        "I04G"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 7,
+                    "placeholder_unit_id": "h01Y",
+                    "placeholder_name": "Robe of the Magi",
+                    "tip": "Purchase Robe of the Magi - 450",
+                    "item_id_candidates_by_name": [
+                        "I04W"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 8,
+                    "placeholder_unit_id": "h022",
+                    "placeholder_name": "Staff of Wizardry",
+                    "tip": "Purchase Staff of Wizardry - 1000",
+                    "item_id_candidates_by_name": [
+                        "I050"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 9,
+                    "placeholder_unit_id": "h01Q",
+                    "placeholder_name": "Ogre Axe",
+                    "tip": "Purchase Ogre Axe - 1000",
+                    "item_id_candidates_by_name": [
+                        "I04O"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 10,
+                    "placeholder_unit_id": "h024",
+                    "placeholder_name": "Ultimate Orb",
+                    "tip": "Purchase Ultimate Orb - 2100",
+                    "item_id_candidates_by_name": [
+                        "I052"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 11,
+                    "placeholder_unit_id": "h013",
+                    "placeholder_name": "Boots of Elvenskin",
+                    "tip": "Purchase Boots of Elvenskin - 450",
+                    "item_id_candidates_by_name": [
+                        "I02R"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 12,
+                    "placeholder_unit_id": "h015",
+                    "placeholder_name": "Circlet of Nobility",
+                    "tip": "Purchase Circlet of Nobility - 165",
+                    "item_id_candidates_by_name": [
+                        "I02Y"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                }
+            ],
+            "locations": null,
+            "location_status": "NOT_AVAILABLE (shop creation is in game logic DLL)",
+            "removed_creations": [],
+            "existence_status": "PARTIALLY_VERIFIED (object data only)",
+            "source": [
+                "maps/6.83se/extracted-data/tables/profile.json"
+            ]
+        },
+        {
+            "game_version_id": "6.83se",
+            "shop_id": "u010",
+            "shop_name": "Goblin Merchant",
+            "inventory": [
+                {
+                    "slot": 1,
+                    "placeholder_unit_id": "h08E",
+                    "placeholder_name": "Slippers of Agility",
+                    "tip": "Purchase Slippers of Agility - 150",
+                    "item_id_candidates_by_name": [
+                        "I04Y"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 2,
+                    "placeholder_unit_id": "h08P",
+                    "placeholder_name": "Boots of Elvenskin",
+                    "tip": "Purchase Boots of Elvenskin - 450",
+                    "item_id_candidates_by_name": [
+                        "I02R"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 3,
+                    "placeholder_unit_id": "h08Q",
+                    "placeholder_name": "Belt of Giant Strength",
+                    "tip": "Purchase Belt of Giant Strength - 450",
+                    "item_id_candidates_by_name": [
+                        "I043"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 4,
+                    "placeholder_unit_id": "h08R",
+                    "placeholder_name": "Robe of the Magi",
+                    "tip": "Purchase Robe of the Magi - 450",
+                    "item_id_candidates_by_name": [
+                        "I04W"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 5,
+                    "placeholder_unit_id": "h08F",
+                    "placeholder_name": "Quelling Blade",
+                    "tip": "Purchase Quelling Blade - 225",
+                    "item_id_candidates_by_name": [
+                        "I0HR"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 6,
+                    "placeholder_unit_id": "h08S",
+                    "placeholder_name": "Gloves of Haste",
+                    "tip": "Purchase Gloves of Haste - 500",
+                    "item_id_candidates_by_name": [
+                        "I02P"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 10,
+                    "placeholder_unit_id": "h08X",
+                    "placeholder_name": "Ultimate Orb",
+                    "tip": "Purchase Ultimate Orb - 2100",
+                    "item_id_candidates_by_name": [
+                        "I052"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 11,
+                    "placeholder_unit_id": "h0D0",
+                    "placeholder_name": "Chainmail",
+                    "tip": "Purchase Chainmail - 550",
+                    "item_id_candidates_by_name": [
+                        "I047"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                },
+                {
+                    "slot": 12,
+                    "placeholder_unit_id": "h0EV",
+                    "placeholder_name": "Broadsword",
+                    "tip": "Purchase Broadsword - 1200",
+                    "item_id_candidates_by_name": [
+                        "I046"
+                    ],
+                    "status": "PARTIALLY_VERIFIED",
+                    "evidence": "NAME method (see method-calibration in 6.78c)"
+                }
+            ],
+            "locations": null,
+            "location_status": "NOT_AVAILABLE (shop creation is in game logic DLL)",
+            "removed_creations": [],
+            "existence_status": "PARTIALLY_VERIFIED (object data only)",
+            "source": [
+                "maps/6.83se/extracted-data/tables/profile.json"
+            ]
+        }
+    ]
+}
