@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { Form, Head } from '@inertiajs/vue3';
+import { useI18n } from 'vue-i18n';
+import AuthSplit from '@/components/auth/AuthSplit.vue';
 import InputError from '@/components/InputError.vue';
 import PasswordInput from '@/components/PasswordInput.vue';
 import TextLink from '@/components/TextLink.vue';
@@ -14,76 +16,92 @@ defineProps<{
     passwordRules: string;
 }>();
 
-defineOptions({
-    layout: {
-        title: 'Create an account',
-        description: 'Enter your details below to create your account',
-    },
-});
+const { t } = useI18n();
 </script>
 
 <template>
-    <Head title="Register" />
+    <AuthSplit active="register">
+        <Head :title="t('auth.register.title')" />
 
-    <Form
-        v-bind="store.form()"
-        :reset-on-success="['password', 'password_confirmation']"
-        v-slot="{ errors, processing }"
-        class="flex flex-col gap-6"
-    >
-        <div class="grid gap-6">
+        <template #aside>
+            <p
+                class="mb-3 text-sm font-bold tracking-widest text-sentinel uppercase"
+            >
+                {{ t('auth.register.eyebrow') }}
+            </p>
+            <h1 class="mb-4 text-3xl font-bold">
+                {{ t('auth.register.headline') }}
+            </h1>
+            <p class="mb-6 text-muted-foreground">
+                {{ t('auth.register.intro') }}
+            </p>
+            <div class="inline-block rounded-md border bg-card p-4">
+                <p class="font-heading text-2xl font-bold text-primary">
+                    4 · 3 · 3 · 6
+                </p>
+                <p class="text-sm text-muted-foreground">
+                    {{ t('auth.register.phases') }}
+                </p>
+            </div>
+        </template>
+
+        <Form
+            v-bind="store.form()"
+            :reset-on-success="['password', 'password_confirmation']"
+            v-slot="{ errors, processing }"
+            class="flex flex-col gap-4"
+        >
             <div class="grid gap-2">
-                <Label for="name">Name</Label>
+                <Label for="name">{{ t('auth.name') }}</Label>
                 <Input
                     id="name"
                     type="text"
+                    name="name"
+                    class="h-11"
                     required
                     v-focus
-                    :tabindex="1"
                     autocomplete="name"
-                    name="name"
-                    placeholder="Full name"
                 />
                 <InputError :message="errors.name" />
             </div>
 
             <div class="grid gap-2">
-                <Label for="email">Email address</Label>
+                <Label for="email">{{ t('auth.email') }}</Label>
                 <Input
                     id="email"
                     type="email"
-                    required
-                    :tabindex="2"
-                    autocomplete="email"
                     name="email"
-                    placeholder="email@example.com"
+                    class="h-11"
+                    required
+                    autocomplete="email"
+                    placeholder="you@example.com"
                 />
                 <InputError :message="errors.email" />
             </div>
 
             <div class="grid gap-2">
-                <Label for="password">Password</Label>
+                <Label for="password">{{ t('auth.password') }}</Label>
                 <PasswordInput
                     id="password"
-                    required
-                    :tabindex="3"
-                    autocomplete="new-password"
                     name="password"
-                    placeholder="Password"
+                    class="h-11"
+                    required
+                    autocomplete="new-password"
                     :passwordrules="passwordRules"
                 />
                 <InputError :message="errors.password" />
             </div>
 
             <div class="grid gap-2">
-                <Label for="password_confirmation">Confirm password</Label>
+                <Label for="password_confirmation">
+                    {{ t('auth.confirmPassword') }}
+                </Label>
                 <PasswordInput
                     id="password_confirmation"
-                    required
-                    :tabindex="4"
-                    autocomplete="new-password"
                     name="password_confirmation"
-                    placeholder="Confirm password"
+                    class="h-11"
+                    required
+                    autocomplete="new-password"
                     :passwordrules="passwordRules"
                 />
                 <InputError :message="errors.password_confirmation" />
@@ -91,24 +109,18 @@ defineOptions({
 
             <Button
                 type="submit"
-                class="mt-2 w-full"
-                tabindex="5"
+                class="h-11 w-full font-bold"
                 :disabled="processing"
                 data-test="register-user-button"
             >
                 <Spinner v-if="processing" />
-                Create account
+                {{ t('auth.register.submit') }}
             </Button>
-        </div>
 
-        <div class="text-center text-sm text-muted-foreground">
-            Already have an account?
-            <TextLink
-                :href="login()"
-                class="underline underline-offset-4"
-                :tabindex="6"
-                >Log in</TextLink
-            >
-        </div>
-    </Form>
+            <p class="text-center text-sm text-muted-foreground">
+                {{ t('auth.register.haveAccount') }}
+                <TextLink :href="login()">{{ t('nav.login') }}</TextLink>
+            </p>
+        </Form>
+    </AuthSplit>
 </template>

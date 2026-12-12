@@ -1,5 +1,6 @@
 import type { Directive } from 'vue';
-import type { Auth } from '@/types/auth';
+import type { Auth, GameVersion } from '@/types/auth';
+import type { Locale } from '@/lib/i18n';
 
 // Extend ImportMeta interface for Vite...
 declare module 'vite/client' {
@@ -19,7 +20,9 @@ declare module '@inertiajs/core' {
         sharedPageProps: {
             name: string;
             auth: Auth;
-            sidebarOpen: boolean;
+            locale: Locale;
+            gameVersion: string;
+            gameVersions: GameVersion[];
             [key: string]: unknown;
         };
     }

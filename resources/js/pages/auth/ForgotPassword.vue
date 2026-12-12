@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { Form, Head } from '@inertiajs/vue3';
+import { useI18n } from 'vue-i18n';
+import AuthCard from '@/components/auth/AuthCard.vue';
 import InputError from '@/components/InputError.vue';
 import TextLink from '@/components/TextLink.vue';
 import { Button } from '@/components/ui/button';
@@ -9,58 +11,65 @@ import { Spinner } from '@/components/ui/spinner';
 import { login } from '@/routes';
 import { email } from '@/routes/password';
 
-defineOptions({
-    layout: {
-        title: 'Forgot password',
-        description: 'Enter your email to receive a password reset link',
-    },
-});
-
 defineProps<{
     status?: string;
 }>();
+
+const { t } = useI18n();
 </script>
 
 <template>
-    <Head title="Forgot password" />
+    <div class="flex justify-center lg:py-8">
+        <Head :title="t('auth.forgot.title')" />
 
-    <div
-        v-if="status"
-        class="mb-4 text-center text-sm font-medium text-green-600"
-    >
-        {{ status }}
-    </div>
+        <AuthCard>
+            <h1 class="mb-2 text-2xl font-bold">
+                {{ t('auth.forgot.title') }}
+            </h1>
+            <p class="mb-5 text-sm text-muted-foreground">
+                {{ t('auth.forgot.intro') }}
+            </p>
 
-    <div class="space-y-6">
-        <Form v-bind="email.form()" v-slot="{ errors, processing }">
-            <div class="grid gap-2">
-                <Label for="email">Email address</Label>
-                <Input
-                    id="email"
-                    type="email"
-                    name="email"
-                    autocomplete="off"
-                    v-focus
-                    placeholder="email@example.com"
-                />
-                <InputError :message="errors.email" />
-            </div>
+            <Form
+                v-bind="email.form()"
+                v-slot="{ errors, processing }"
+                class="flex flex-col gap-4"
+            >
+                <div class="grid gap-2">
+                    <Label for="email">{{ t('auth.email') }}</Label>
+                    <Input
+                        id="email"
+                        type="email"
+                        name="email"
+                        class="h-11"
+                        autocomplete="email"
+                        v-focus
+                        placeholder="you@example.com"
+                    />
+                    <InputError :message="errors.email" />
+                </div>
 
-            <div class="my-6 flex items-center justify-start">
                 <Button
-                    class="w-full"
+                    class="h-11 w-full font-bold"
                     :disabled="processing"
                     data-test="email-password-reset-link-button"
                 >
                     <Spinner v-if="processing" />
-                    Email password reset link
+                    {{ t('auth.forgot.submit') }}
                 </Button>
-            </div>
-        </Form>
+            </Form>
 
-        <div class="space-x-1 text-center text-sm text-muted-foreground">
-            <span>Or, return to</span>
-            <TextLink :href="login()">log in</TextLink>
-        </div>
+            <p
+                v-if="status"
+                class="mt-4 rounded-md border border-sentinel/50 bg-sentinel/10 p-3 text-sm"
+                role="status"
+            >
+                {{ status }}
+            </p>
+
+            <p class="mt-4 text-center text-sm">
+                <TextLink :href="login()">{{ t('auth.forgot.back') }}</TextLink>
+            </p>
+        </AuthCard>
     </div>
 </template>

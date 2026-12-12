@@ -12,8 +12,15 @@ export default defineConfig({
             input: ['resources/css/app.css', 'resources/js/app.ts'],
             refresh: true,
             fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
+                bunny('Inter', {
+                    weights: [400, 500, 600, 700],
+                }),
+                bunny('Cinzel', {
+                    weights: [600, 700],
+                }),
+                bunny('Noto Sans Myanmar', {
+                    weights: [400, 500, 600, 700],
+                    subsets: ['myanmar'],
                 }),
             ],
         }),
@@ -71,6 +78,8 @@ export default defineConfig({
             'composer.json',
             'resources/js/components/ui/*',
             'resources/views/mail/*',
+            'docs/**',
+            'database/sample-data/**',
         ],
         sortTailwindcss: {
             functions: ['clsx', 'cn', 'cva'],

@@ -1,0 +1,143 @@
+{
+    "nav": {
+        "heroes": "Heroes",
+        "items": "Items",
+        "match": "Match",
+        "compare": "Compare",
+        "heroesShort": "Heroes",
+        "itemsShort": "Items",
+        "matchShort": "Match",
+        "account": "Account",
+        "main": "Main menu",
+        "locked": "Sign up to use",
+        "language": "Language",
+        "version": "Map",
+        "settings": "Settings",
+        "logout": "Log out",
+        "login": "Log in",
+        "register": "Sign up"
+    },
+    "footer": {
+        "tagline": "Fan project"
+    },
+    "common": {
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "save": "Save",
+        "cancel": "Cancel",
+        "emptySlot": "Empty slot"
+    },
+    "home": {
+        "title": "Home",
+        "eyebrow": "DotA 1 · Warcraft III map",
+        "headline": "An item build that fits every match",
+        "headlineAccent": "for your hero",
+        "intro": "It looks at your allies and enemies and recommends items for START, EARLY, CORE and LATE, with a reason for each.",
+        "exampleLabel": "Example result",
+        "exampleNote": "Example: Dust is added because Riki is on the enemy side",
+        "question": "What do you want to do?",
+        "open": "Open",
+        "needsAccount": "Account needed",
+        "heroes": "Stats, skills, matchups and a 6-slot simulator",
+        "items": "Effects, recipe tree and where to buy",
+        "match": "Pick allies and enemies, get items by phase",
+        "compare": "Who has the upper hand, hero A or B",
+        "disclaimer": "The knowledge here comes from research data and is not confirmed in game. Each claim shows a status badge."
+    },
+    "sections": {
+        "heroes": "Heroes",
+        "items": "Items",
+        "match": "Match mode",
+        "compare": "Compare heroes"
+    },
+    "comingSoon": {
+        "body": "This page is still being built.",
+        "back": "Back to home"
+    },
+    "confidence": {
+        "HIGH": "HIGH",
+        "MEDIUM": "MEDIUM",
+        "LOW": "LOW",
+        "hint": "How much this recommendation can be relied on"
+    },
+    "auth": {
+        "email": "Email",
+        "password": "Password",
+        "newPassword": "New password",
+        "confirmPassword": "Confirm password",
+        "name": "Name",
+        "tabs": "Log in or sign up",
+        "login": {
+            "title": "Log in",
+            "welcome": "Welcome back",
+            "benefits": "With an account you get:",
+            "benefitMatch": "Match mode recommendations",
+            "benefitBuilds": "Full item builds by phase",
+            "benefitCompare": "Hero vs hero comparison",
+            "benefitPrefs": "Your language and map version are remembered",
+            "remember": "Remember me",
+            "forgot": "Forgot your password?",
+            "submit": "Log in",
+            "noAccount": "No account yet?",
+            "signUp": "Sign up free"
+        },
+        "register": {
+            "title": "Sign up",
+            "eyebrow": "Join the Sentinel",
+            "headline": "Create an account and get match advice",
+            "intro": "It is free. With email sign-up you verify your address before using Match mode.",
+            "phases": "START · EARLY · CORE · LATE items",
+            "submit": "Create account",
+            "haveAccount": "Already have an account?"
+        },
+        "forgot": {
+            "title": "Reset your password",
+            "intro": "Enter your account email and we will send a link to set a new password.",
+            "submit": "Send reset link",
+            "back": "Back to log in"
+        },
+        "reset": {
+            "title": "Set a new password",
+            "submit": "Change password"
+        },
+        "confirm": {
+            "title": "Confirm your password",
+            "intro": "This is a secure area. Enter your password to continue.",
+            "submit": "Confirm"
+        },
+        "verify": {
+            "title": "Verify your email",
+            "body": "has been sent a verification link. Match mode and Compare open after you click it.",
+            "browse": "Browsing heroes and items",
+            "available": "Available",
+            "protected": "Match mode · Compare",
+            "afterVerify": "After verifying",
+            "sent": "A new link has been sent.",
+            "resend": "Resend link",
+            "changeEmail": "Change email"
+        }
+    },
+    "settings": {
+        "title": "Settings",
+        "profile": "Profile",
+        "preferences": "Language · Version",
+        "password": "Password",
+        "preferencesTitle": "Language and map version",
+        "language": "Language",
+        "defaultVersion": "Map version",
+        "verified": "Email verified",
+        "unverified": "Your email is not verified.",
+        "resend": "Resend verification email",
+        "changePassword": "Change password",
+        "currentPassword": "Current password",
+        "delete": {
+            "title": "Delete account",
+            "warning": "This cannot be undone.",
+            "button": "Delete account",
+            "confirmTitle": "Delete your account?",
+            "confirmBody": "Your account and its data will be permanently deleted. Enter your password to confirm."
+        }
+    },
+    "Profile updated.": "Profile updated.",
+    "Password updated.": "Password updated."
+}

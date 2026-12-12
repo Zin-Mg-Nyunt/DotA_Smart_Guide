@@ -1,14 +1,32 @@
 <script setup lang="ts">
-import AppLayout from '@/layouts/app/AppSidebarLayout.vue';
-import type { BreadcrumbItem } from '@/types';
+import { useI18n } from 'vue-i18n';
+import AppHeader from '@/components/app/AppHeader.vue';
+import BottomNav from '@/components/app/BottomNav.vue';
+import { Toaster } from '@/components/ui/sonner';
+import { useLocaleSync } from '@/composables/useLocaleSync';
 
-const { breadcrumbs = [] } = defineProps<{
-    breadcrumbs?: BreadcrumbItem[];
-}>();
+useLocaleSync();
+
+const { t } = useI18n();
 </script>
 
 <template>
-    <AppLayout :breadcrumbs="breadcrumbs">
-        <slot />
-    </AppLayout>
+    <div class="flex min-h-svh flex-col pb-16 lg:pb-0">
+        <AppHeader />
+
+        <main class="mx-auto w-full max-w-7xl flex-1 px-4 py-6 lg:py-10">
+            <slot />
+        </main>
+
+        <footer class="border-t bg-chrome">
+            <p
+                class="mx-auto max-w-7xl px-4 py-4 text-sm text-muted-foreground"
+            >
+                DotA Smart Guide · {{ t('footer.tagline') }}
+            </p>
+        </footer>
+
+        <BottomNav />
+        <Toaster />
+    </div>
 </template>

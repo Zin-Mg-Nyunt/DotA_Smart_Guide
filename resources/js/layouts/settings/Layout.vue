@@ -1,71 +1,66 @@
 <script setup lang="ts">
-import { Link } from '@inertiajs/vue3';
-import Heading from '@/components/Heading.vue';
-import { Button } from '@/components/ui/button';
-import { Separator } from '@/components/ui/separator';
+import { Link, router } from '@inertiajs/vue3';
+import { useI18n } from 'vue-i18n';
 import { useCurrentUrl } from '@/composables/useCurrentUrl';
-import { toUrl } from '@/lib/utils';
-import { edit as editAppearance } from '@/routes/appearance';
+import { logout } from '@/routes';
 import { edit as editProfile } from '@/routes/profile';
 import { edit as editSecurity } from '@/routes/security';
-import type { NavItem } from '@/types';
 
-const sidebarNavItems: NavItem[] = [
-    {
-        title: 'Profile',
-        href: editProfile(),
-    },
-    {
-        title: 'Security',
-        href: editSecurity(),
-    },
-    {
-        title: 'Appearance',
-        href: editAppearance(),
-    },
-];
+const { t } = useI18n();
+const { isCurrentUrl } = useCurrentUrl();
 
-const { isCurrentOrParentUrl } = useCurrentUrl();
+const handleLogout = () => {
+    router.flushAll();
+};
 </script>
 
 <template>
-    <div class="px-4 py-6">
-        <Heading
-            title="Settings"
-            description="Manage your profile and account settings"
-        />
-
-        <div class="flex flex-col lg:flex-row lg:space-x-12">
-            <aside class="w-full max-w-xl lg:w-48">
-                <nav
-                    class="flex flex-col space-y-1 space-x-0"
-                    aria-label="Settings"
+    <div class="mx-auto grid max-w-5xl gap-6 lg:grid-cols-[13rem_1fr]">
+        <aside>
+            <h1 class="mb-3 text-2xl font-bold">{{ t('settings.title') }}</h1>
+            <nav
+                class="flex gap-1 overflow-x-auto lg:flex-col"
+                :aria-label="t('settings.title')"
+            >
+                <Link
+                    :href="editProfile()"
+                    class="rounded-md px-3 py-2 whitespace-nowrap hover:bg-secondary"
+                    :class="{
+                        'bg-secondary text-primary':
+                            isCurrentUrl(editProfile()),
+                    }"
                 >
-                    <Button
-                        v-for="item in sidebarNavItems"
-                        :key="toUrl(item.href)"
-                        variant="ghost"
-                        :class="[
-                            'w-full justify-start',
-                            { 'bg-muted': isCurrentOrParentUrl(item.href) },
-                        ]"
-                        as-child
-                    >
-                        <Link :href="item.href">
-                            <component :is="item.icon" class="h-4 w-4" />
-                            {{ item.title }}
-                        </Link>
-                    </Button>
-                </nav>
-            </aside>
+                    {{ t('settings.profile') }}
+                </Link>
+                <Link
+                    :href="`${editProfile.url()}#preferences`"
+                    class="rounded-md px-3 py-2 whitespace-nowrap hover:bg-secondary"
+                >
+                    {{ t('settings.preferences') }}
+                </Link>
+                <Link
+                    :href="editSecurity()"
+                    class="rounded-md px-3 py-2 whitespace-nowrap hover:bg-secondary"
+                    :class="{
+                        'bg-secondary text-primary':
+                            isCurrentUrl(editSecurity()),
+                    }"
+                >
+                    {{ t('settings.password') }}
+                </Link>
+                <Link
+                    :href="logout()"
+                    as="button"
+                    class="rounded-md px-3 py-2 text-left whitespace-nowrap text-scourge-text hover:bg-secondary"
+                    @click="handleLogout"
+                >
+                    {{ t('nav.logout') }}
+                </Link>
+            </nav>
+        </aside>
 
-            <Separator class="my-6 lg:hidden" />
-
-            <div class="flex-1 md:max-w-2xl">
-                <section class="max-w-xl space-y-12">
-                    <slot />
-                </section>
-            </div>
+        <div class="space-y-5">
+            <slot />
         </div>
     </div>
 </template>

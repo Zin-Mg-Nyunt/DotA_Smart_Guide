@@ -3,6 +3,7 @@
 namespace App\Http\Middleware;
 
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Gate;
 use Inertia\Middleware;
 
 class HandleInertiaRequests extends Middleware
@@ -35,13 +36,38 @@ class HandleInertiaRequests extends Middleware
      */
     public function share(Request $request): array
     {
+        $user = $request->user();
+
         return [
             ...parent::share($request),
             'name' => config('app.name'),
             'auth' => [
-                'user' => $request->user(),
+                'user' => $user,
+                // UI hints only: the server enforces every ability itself.
+                'can' => [
+                    'viewBuildRecommendations' => Gate::allows('view-build-recommendations'),
+                    'useMatchMode' => Gate::allows('use-match-mode'),
+                    'compareHeroes' => Gate::allows('compare-heroes'),
+                    'accessAdmin' => Gate::allows('access-admin'),
+                ],
             ],
-            'sidebarOpen' => ! $request->hasCookie('sidebar_state') || $request->cookie('sidebar_state') === 'true',
+            'locale' => app()->getLocale(),
+            'gameVersion' => $request->attributes->get(ResolveGameVersion::ATTRIBUTE),
+            'gameVersions' => $this->gameVersions(),
         ];
+    }
+
+    /**
+     * @return list<array{code: string, label: string}>
+     */
+    private function gameVersions(): array
+    {
+        /** @var array<string, array{label: string}> $versions */
+        $versions = config('dota.versions');
+
+        return array_map(
+            fn (string $code): array => ['code' => $code, 'label' => $versions[$code]['label']],
+            array_keys($versions),
+        );
     }
 }

@@ -1,0 +1,143 @@
+{
+    "nav": {
+        "heroes": "ဟီးရိုးများ",
+        "items": "ပစ္စည်းများ",
+        "match": "ပွဲထဲ အကြံပြု",
+        "compare": "နှိုင်းယှဉ်",
+        "heroesShort": "ဟီးရိုး",
+        "itemsShort": "ပစ္စည်း",
+        "matchShort": "ပွဲထဲ",
+        "account": "အကောင့်",
+        "main": "အဓိက menu",
+        "locked": "အသုံးပြုရန် အကောင့်ဖွင့်ပါ",
+        "language": "ဘာသာစကား",
+        "version": "Map",
+        "settings": "ဆက်တင်",
+        "logout": "ထွက်ရန်",
+        "login": "ဝင်ရောက်ရန်",
+        "register": "အကောင့်ဖွင့်ရန်"
+    },
+    "footer": {
+        "tagline": "Fan project"
+    },
+    "common": {
+        "showPassword": "စကားဝှက် ပြရန်",
+        "hidePassword": "စကားဝှက် ဖျောက်ရန်",
+        "save": "သိမ်းမယ်",
+        "cancel": "မလုပ်တော့ပါ",
+        "emptySlot": "အလွတ်"
+    },
+    "home": {
+        "title": "ပင်မစာမျက်နှာ",
+        "eyebrow": "DotA 1 · Warcraft III map",
+        "headline": "သင့်ဟီးရိုးအတွက် ပွဲတိုင်းနဲ့ကိုက်တဲ့",
+        "headlineAccent": "Item Build",
+        "intro": "ရန်သူနဲ့ မဟာမိတ်တွေကို ကြည့်ပြီး START · EARLY · CORE · LATE အဆင့်အလိုက် ဝယ်သင့်တဲ့ ပစ္စည်းတွေကို အကြောင်းပြချက်နဲ့ အကြံပြုပေးပါတယ်။",
+        "exampleLabel": "ဥပမာ ရလဒ်",
+        "exampleNote": "ဥပမာ – ရန်သူဘက်မှာ Riki ပါလို့ Dust ထည့်ပေးထားတယ်",
+        "question": "ဘာလုပ်ချင်လဲ",
+        "open": "ဝင်ကြည့်ရန်",
+        "needsAccount": "အကောင့်ဝင်ရန်လို",
+        "heroes": "Stats, skills, matchup နဲ့ 6-slot simulator",
+        "items": "Effect, recipe tree, ဘယ်ဆိုင်မှာဝယ်ရလဲ",
+        "match": "မဟာမိတ် + ရန်သူ ရွေးပြီး phase အလိုက် item ယူရန်",
+        "compare": "Hero A နဲ့ B ဘယ်သူ အသာစီးရလဲ",
+        "disclaimer": "ဒီ app ထဲက ဗဟုသုတတွေကို research data ကနေ ထုတ်ထားတာဖြစ်ပြီး game ထဲမှာ အတည်ပြုထားတာ မဟုတ်ပါ။ claim တစ်ခုစီမှာ status badge ပြထားပါတယ်။"
+    },
+    "sections": {
+        "heroes": "ဟီးရိုးများ",
+        "items": "ပစ္စည်းများ",
+        "match": "ပွဲထဲ အကြံပြုချက်",
+        "compare": "ဟီးရိုး နှိုင်းယှဉ်"
+    },
+    "comingSoon": {
+        "body": "ဒီစာမျက်နှာကို တည်ဆောက်နေဆဲပါ။",
+        "back": "ပင်မစာမျက်နှာသို့"
+    },
+    "confidence": {
+        "HIGH": "HIGH",
+        "MEDIUM": "MEDIUM",
+        "LOW": "LOW",
+        "hint": "ဒီအကြံပြုချက်ကို ဘယ်လောက် ယုံကြည်ရလဲ"
+    },
+    "auth": {
+        "email": "Email",
+        "password": "စကားဝှက်",
+        "newPassword": "စကားဝှက် အသစ်",
+        "confirmPassword": "စကားဝှက် ထပ်ရိုက်ပါ",
+        "name": "နာမည်",
+        "tabs": "ဝင်ရောက်ရန် သို့မဟုတ် အကောင့်ဖွင့်ရန်",
+        "login": {
+            "title": "ဝင်ရောက်ရန်",
+            "welcome": "ပြန်လာတာ ကြိုဆိုပါတယ်",
+            "benefits": "အကောင့်ဝင်ပြီးရင် ရရှိမယ့်အရာတွေ –",
+            "benefitMatch": "ပွဲထဲ အကြံပြုချက် (Match mode)",
+            "benefitBuilds": "Phase အလိုက် Item build အပြည့်",
+            "benefitCompare": "Hero vs Hero နှိုင်းယှဉ်",
+            "benefitPrefs": "ဘာသာစကား နဲ့ map version ကို မှတ်ထားပေး",
+            "remember": "မှတ်ထားမယ်",
+            "forgot": "စကားဝှက် မေ့နေလား?",
+            "submit": "ဝင်ရောက်မယ်",
+            "noAccount": "အကောင့်မရှိသေးဘူးလား?",
+            "signUp": "အခမဲ့ ဖွင့်ရန်"
+        },
+        "register": {
+            "title": "အကောင့်ဖွင့်ရန်",
+            "eyebrow": "Join the Sentinel",
+            "headline": "အကောင့်ဖွင့်ပြီး ပွဲထဲ အကြံပြုချက် ရယူပါ",
+            "intro": "အခမဲ့ပါ။ Email နဲ့ဖွင့်ရင် Match mode မသုံးခင် email အတည်ပြုရပါမယ်။",
+            "phases": "START · EARLY · CORE · LATE item",
+            "submit": "အကောင့်ဖွင့်မယ်",
+            "haveAccount": "အကောင့်ရှိပြီးသားလား?"
+        },
+        "forgot": {
+            "title": "စကားဝှက် ပြန်သတ်မှတ်ရန်",
+            "intro": "အကောင့်ဖွင့်ထားတဲ့ email ကို ရိုက်ထည့်ပါ။ စကားဝှက်အသစ် ပြောင်းဖို့ link ပို့ပေးပါမယ်။",
+            "submit": "Reset link ပို့ရန်",
+            "back": "ဝင်ရောက်ရန် စာမျက်နှာသို့"
+        },
+        "reset": {
+            "title": "စကားဝှက် အသစ်သတ်မှတ်ရန်",
+            "submit": "စကားဝှက် ပြောင်းမယ်"
+        },
+        "confirm": {
+            "title": "စကားဝှက် အတည်ပြုပါ",
+            "intro": "ဒီနေရာက လုံခြုံရေးလိုအပ်လို့ ဆက်မသွားခင် စကားဝှက် ရိုက်ပေးပါ။",
+            "submit": "အတည်ပြုမယ်"
+        },
+        "verify": {
+            "title": "Email ကို အတည်ပြုပါ",
+            "body": "ကို အတည်ပြု link ပို့ထားပါတယ်။ Link ကို နှိပ်ပြီးမှ Match mode နဲ့ Compare ကို သုံးလို့ရပါမယ်။",
+            "browse": "ဟီးရိုး / ပစ္စည်း ကြည့်ခြင်း",
+            "available": "ရပြီ",
+            "protected": "Match mode · Compare",
+            "afterVerify": "အတည်ပြုပြီးမှ",
+            "sent": "Link အသစ် ပို့ပြီးပါပြီ။",
+            "resend": "Link ပြန်ပို့ရန်",
+            "changeEmail": "Email ပြောင်းရန်"
+        }
+    },
+    "settings": {
+        "title": "ဆက်တင်",
+        "profile": "ပရိုဖိုင်",
+        "preferences": "ဘာသာ · Version",
+        "password": "စကားဝှက်",
+        "preferencesTitle": "ဘာသာစကား နဲ့ Map version",
+        "language": "ဘာသာစကား",
+        "defaultVersion": "Map version",
+        "verified": "Email အတည်ပြုပြီး",
+        "unverified": "Email အတည်မပြုရသေးပါ။",
+        "resend": "အတည်ပြု email ပြန်ပို့ရန်",
+        "changePassword": "စကားဝှက် ပြောင်းရန်",
+        "currentPassword": "လက်ရှိ စကားဝှက်",
+        "delete": {
+            "title": "အကောင့်ဖျက်ရန်",
+            "warning": "ဖျက်ပြီးရင် ပြန်ယူလို့ မရပါ။",
+            "button": "အကောင့်ဖျက်မယ်",
+            "confirmTitle": "အကောင့်ကို ဖျက်မှာ သေချာလား?",
+            "confirmBody": "အကောင့်နဲ့ ဆိုင်တဲ့ data အားလုံး အပြီးပျက်ပါမယ်။ အတည်ပြုဖို့ စကားဝှက် ရိုက်ပါ။"
+        }
+    },
+    "Profile updated.": "ပရိုဖိုင် ပြင်ပြီးပါပြီ။",
+    "Password updated.": "စကားဝှက် ပြောင်းပြီးပါပြီ။"
+}
