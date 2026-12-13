@@ -25,7 +25,8 @@
         "hidePassword": "Hide password",
         "save": "Save",
         "cancel": "Cancel",
-        "emptySlot": "Empty slot"
+        "emptySlot": "Empty slot",
+        "backHome": "Back to home"
     },
     "home": {
         "title": "Home",
@@ -50,10 +51,6 @@
         "items": "Items",
         "match": "Match mode",
         "compare": "Compare heroes"
-    },
-    "comingSoon": {
-        "body": "This page is still being built.",
-        "back": "Back to home"
     },
     "confidence": {
         "HIGH": "HIGH",
@@ -289,7 +286,8 @@
             "DERIVED_RULE": "Rule",
             "ROLE_TIMING": "Role timing",
             "AI_BUILD": "AI build",
-            "TEMPLATE": "Template"
+            "TEMPLATE": "Template",
+            "IN_GAME_RULE": "Match rule"
         }
     },
     "notFound": {
@@ -319,5 +317,52 @@
             "bash": "Bash effects do not stack: {items}",
             "attackSpeedCap": "Attack speed is at its limit."
         }
+    },
+    "match": {
+        "intro": "Pick your hero, your allies and the enemies. The build follows the threats you face.",
+        "me": "My hero",
+        "pickMe": "Pick your hero",
+        "allies": "Allies (up to 4)",
+        "enemies": "Enemies (1-5)",
+        "add": "Add",
+        "remove": "Remove {name}",
+        "recommend": "Recommend",
+        "need": "Pick your hero and at least one enemy.",
+        "invalid": "This lineup is not valid on this map version. Pick the heroes again.",
+        "stale": "The lineup changed. Press Recommend again.",
+        "threats": "Threats",
+        "noThreats": "No special threat: your normal build fits.",
+        "teamNotes": "Team notes",
+        "dropped": "Removed from the build",
+        "droppedLine": "{item} ({phase}) made room for {by}",
+        "changed": "For this match",
+        "movedFrom": "moved up from {phase}",
+        "extra": "extra item",
+        "refilled": "refilled",
+        "recipe": "Recipe",
+        "noRecipe": "This item is bought as it is.",
+        "fallback": "The recommendation is not available right now. This is the normal build of your hero."
+    },
+    "compare": {
+        "intro": "Who has the upper hand, and why.",
+        "heroA": "Hero A",
+        "heroB": "Hero B",
+        "swap": "Swap heroes",
+        "invalid": "Pick two different heroes of this map version.",
+        "favours": "In favour of {name}",
+        "noReasons": "Nothing found.",
+        "recheck": "A community source predates a change to one hero; check it again."
+    },
+    "threat": {
+        "INVISIBILITY": "Invisibility",
+        "ILLUSIONS_SUMMONS": "Illusions and summons",
+        "DISABLES": "Disables",
+        "MAGIC_DAMAGE": "Magic damage",
+        "PHYSICAL_DAMAGE": "Physical damage",
+        "EVASION": "Evasion",
+        "ESCAPE_MOBILITY": "Escape and mobility",
+        "CHANNELING": "Channelled spells",
+        "POSITIVE_BUFFS": "Buffs",
+        "HEALING_SUSTAIN": "Healing and sustain"
     }
 }

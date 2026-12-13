@@ -18,7 +18,7 @@ const { t } = useI18n();
         </p>
         <div class="mt-4 flex justify-center gap-2">
             <Button as-child>
-                <Link :href="home()">{{ t('comingSoon.back') }}</Link>
+                <Link :href="home()">{{ t('common.backHome') }}</Link>
             </Button>
             <Button variant="outline" as-child>
                 <Link :href="heroes()">{{ t('sections.heroes') }}</Link>

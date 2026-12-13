@@ -25,7 +25,8 @@
         "hidePassword": "စကားဝှက် ဖျောက်ရန်",
         "save": "သိမ်းမယ်",
         "cancel": "မလုပ်တော့ပါ",
-        "emptySlot": "အလွတ်"
+        "emptySlot": "အလွတ်",
+        "backHome": "ပင်မစာမျက်နှာသို့"
     },
     "home": {
         "title": "ပင်မစာမျက်နှာ",
@@ -50,10 +51,6 @@
         "items": "ပစ္စည်းများ",
         "match": "ပွဲထဲ အကြံပြုချက်",
         "compare": "ဟီးရိုး နှိုင်းယှဉ်"
-    },
-    "comingSoon": {
-        "body": "ဒီစာမျက်နှာကို တည်ဆောက်နေဆဲပါ။",
-        "back": "ပင်မစာမျက်နှာသို့"
     },
     "confidence": {
         "HIGH": "HIGH",
@@ -289,7 +286,8 @@
             "DERIVED_RULE": "Rule",
             "ROLE_TIMING": "Role timing",
             "AI_BUILD": "AI build",
-            "TEMPLATE": "Template"
+            "TEMPLATE": "Template",
+            "IN_GAME_RULE": "ပွဲအခြေအနေ rule"
         }
     },
     "notFound": {
@@ -319,5 +317,52 @@
             "bash": "Bash effect တွေ မပေါင်းပါ: {items}",
             "attackSpeedCap": "Attack speed အမြင့်ဆုံး ရောက်နေပါပြီ။"
         }
+    },
+    "match": {
+        "intro": "ကိုယ့် hero၊ အဖော်တွေနဲ့ ရန်သူတွေကို ရွေးပါ။ ရင်ဆိုင်ရမယ့် အန္တရာယ်အလိုက် build ပြောင်းပေးပါတယ်။",
+        "me": "ကိုယ့် hero",
+        "pickMe": "ကိုယ့် hero ရွေးပါ",
+        "allies": "အဖော်များ (၄ ဦးအထိ)",
+        "enemies": "ရန်သူများ (၁-၅)",
+        "add": "ထည့်မယ်",
+        "remove": "{name} ကို ဖယ်ပါ",
+        "recommend": "အကြံပြုပါ",
+        "need": "ကိုယ့် hero နဲ့ ရန်သူ အနည်းဆုံး ၁ ဦး ရွေးပါ။",
+        "invalid": "ဒီ map version မှာ ဒီ lineup မမှန်ပါ။ hero တွေကို ပြန်ရွေးပါ။",
+        "stale": "Lineup ပြောင်းသွားပြီ။ \"အကြံပြုပါ\" ကို ပြန်နှိပ်ပါ။",
+        "threats": "အန္တရာယ်များ",
+        "noThreats": "ထူးခြားတဲ့ အန္တရာယ် မရှိပါ။ ပုံမှန် build နဲ့ အဆင်ပြေပါတယ်။",
+        "teamNotes": "Team အတွက် မှတ်ချက်",
+        "dropped": "Build ထဲက ဖယ်ထားတာများ",
+        "droppedLine": "{by} အတွက် {item} ({phase}) ကို ဖယ်ထားတယ်",
+        "changed": "ဒီပွဲအတွက်",
+        "movedFrom": "{phase} ကနေ အရင်ရွှေ့ထားတယ်",
+        "extra": "အပို item",
+        "refilled": "ပြန်ဖြည့်ထားတယ်",
+        "recipe": "Recipe",
+        "noRecipe": "ဒီ item ကို တိုက်ရိုက် ဝယ်ရပါတယ်။",
+        "fallback": "အခု အကြံပြုချက် မရနိုင်သေးပါ။ ဒါက ကိုယ့် hero ရဲ့ ပုံမှန် build ပါ။"
+    },
+    "compare": {
+        "intro": "ဘယ်သူ အသာရလဲ၊ ဘာကြောင့်လဲ။",
+        "heroA": "Hero A",
+        "heroB": "Hero B",
+        "swap": "Hero နှစ်ခု လဲပါ",
+        "invalid": "ဒီ map version ထဲက မတူတဲ့ hero နှစ်ဦး ရွေးပါ။",
+        "favours": "{name} ဘက် အသာချက်",
+        "noReasons": "ဘာမှ မတွေ့ပါ။",
+        "recheck": "Community source က hero တစ်ဦး မပြောင်းခင် ခေတ်ကဖြစ်လို့ ပြန်စစ်သင့်ပါတယ်။"
+    },
+    "threat": {
+        "INVISIBILITY": "မမြင်ရခြင်း (Invisibility)",
+        "ILLUSIONS_SUMMONS": "Illusion နဲ့ summon",
+        "DISABLES": "Disable",
+        "MAGIC_DAMAGE": "Magic damage",
+        "PHYSICAL_DAMAGE": "Physical damage",
+        "EVASION": "Evasion",
+        "ESCAPE_MOBILITY": "ထွက်ပြေးနိုင်စွမ်း",
+        "CHANNELING": "Channel spell",
+        "POSITIVE_BUFFS": "Buff",
+        "HEALING_SUSTAIN": "Healing / sustain"
     }
 }

@@ -59,6 +59,25 @@ final class RecipeTreeBuilder
     }
 
     /**
+     * Trees for several items of one version, loading the version once.
+     *
+     * @param  iterable<Item>  $items
+     * @return array<string, Node> item code => tree
+     */
+    public function buildMany(int $gameVersionId, iterable $items): array
+    {
+        $this->load($gameVersionId);
+        $trees = [];
+
+        foreach ($items as $item) {
+            $this->items[$item->id] ??= $item;
+            $trees[$item->item_code] = $this->node($item->id, [], 0);
+        }
+
+        return $trees;
+    }
+
+    /**
      * Listed items whose recipes use this item, cheapest first.
      *
      * @return list<ItemRef>
