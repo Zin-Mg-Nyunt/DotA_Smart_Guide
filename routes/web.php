@@ -7,12 +7,13 @@ use App\Http\Controllers\Auth\GoogleAuthController;
 use App\Http\Controllers\CompareController;
 use App\Http\Controllers\FeedbackController;
 use App\Http\Controllers\HeroController;
+use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ItemController;
 use App\Http\Controllers\MatchController;
 use App\Http\Controllers\PreferenceController;
 use Illuminate\Support\Facades\Route;
 
-Route::inertia('/', 'Home')->name('home');
+Route::get('/', HomeController::class)->name('home');
 Route::inertia('privacy', 'Privacy')->name('privacy');
 
 Route::post('preferences', [PreferenceController::class, 'store'])->name('preferences.store');

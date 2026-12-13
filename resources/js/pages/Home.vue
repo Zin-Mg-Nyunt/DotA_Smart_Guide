@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { Head, Link } from '@inertiajs/vue3';
+import { ArrowLeftRight, Briefcase, Shield, Swords } from '@lucide/vue';
 import { useI18n } from 'vue-i18n';
 import SearchBox from '@/components/app/SearchBox.vue';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
@@ -9,19 +10,25 @@ import { useNavigation } from '@/composables/useNavigation';
 const { t } = useI18n();
 const { entries } = useNavigation();
 
-const cardLetters = { heroes: 'H', items: 'I', match: 'M', compare: 'VS' };
+const cardIcons = {
+    heroes: Shield,
+    items: Briefcase,
+    match: Swords,
+    compare: ArrowLeftRight,
+};
 
-// Fixed illustration of a Match mode result; not live data.
-const sentinel = ['DR', 'CM', 'SV', 'LN', 'PM'];
-const scourge = ['PD', 'LI', 'RK', 'SF', 'LC'];
-const phases = [
-    { name: 'START', items: ['TG', 'SL', 'BR', 'BR'] },
-    { name: 'EARLY', items: ['BT', 'WD', 'DU'] },
-    { name: 'CORE', items: ['PT', 'BKB', 'MK'] },
-    { name: 'LATE', items: ['BF', 'SA', 'BZ', 'MN', 'HT', 'BS'] },
-];
+type Entry = { name: string; short: string; icon: string | null };
 
-const key = (name: string) => name as keyof typeof cardLetters;
+defineProps<{
+    /** Fixed illustration of a Match mode result; not live data. */
+    example: {
+        sentinel: Entry[];
+        scourge: Entry[];
+        phases: { name: string; items: Entry[] }[];
+    };
+}>();
+
+const key = (name: string) => name as keyof typeof cardIcons;
 </script>
 
 <template>
@@ -52,17 +59,21 @@ const key = (name: string) => name as keyof typeof cardLetters;
                 <div class="mb-3 flex flex-wrap justify-between gap-3">
                     <div class="flex gap-1">
                         <HeroPortrait
-                            v-for="hero in sentinel"
-                            :key="hero"
-                            :name="hero"
+                            v-for="hero in example.sentinel"
+                            :key="hero.short"
+                            :name="hero.name"
+                            :abbreviation="hero.short"
+                            :icon="hero.icon"
                             class="size-9 text-xs"
                         />
                     </div>
                     <div class="flex gap-1">
                         <HeroPortrait
-                            v-for="hero in scourge"
-                            :key="hero"
-                            :name="hero"
+                            v-for="hero in example.scourge"
+                            :key="hero.short"
+                            :name="hero.name"
+                            :abbreviation="hero.short"
+                            :icon="hero.icon"
                             tone="scourge"
                             class="size-9 text-xs"
                         />
@@ -70,7 +81,7 @@ const key = (name: string) => name as keyof typeof cardLetters;
                 </div>
                 <dl class="space-y-2 border-t pt-3">
                     <div
-                        v-for="phase in phases"
+                        v-for="phase in example.phases"
                         :key="phase.name"
                         class="flex items-center gap-3"
                     >
@@ -83,8 +94,9 @@ const key = (name: string) => name as keyof typeof cardLetters;
                             <ItemSlot
                                 v-for="(item, index) in phase.items"
                                 :key="index"
-                                :name="item"
-                                :abbreviation="item"
+                                :name="item.name"
+                                :abbreviation="item.short"
+                                :icon="item.icon"
                                 class="size-8 text-[0.65rem]"
                             />
                         </dd>
@@ -109,9 +121,13 @@ const key = (name: string) => name as keyof typeof cardLetters;
                 >
                     <span class="flex items-start justify-between gap-2">
                         <span
-                            class="flex size-9 items-center justify-center rounded-md border border-primary/60 font-heading font-bold text-primary"
+                            class="flex size-9 items-center justify-center rounded-md border border-primary/60 text-primary"
                         >
-                            {{ cardLetters[key(entry.key)] }}
+                            <component
+                                :is="cardIcons[key(entry.key)]"
+                                class="size-5"
+                                aria-hidden="true"
+                            />
                         </span>
                         <span
                             v-if="entry.locked"
