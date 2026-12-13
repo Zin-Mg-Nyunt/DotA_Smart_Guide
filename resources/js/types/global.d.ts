@@ -23,6 +23,7 @@ declare module '@inertiajs/core' {
             locale: Locale;
             gameVersion: string;
             gameVersions: GameVersion[];
+            attributeIcons: Record<'STR' | 'AGI' | 'INT', string>;
             [key: string]: unknown;
         };
     }

@@ -3,12 +3,13 @@
     "record_type": "icon_index",
     "sources": {
         "SITE": "gaming-tools.com DotA hero and item tables (64x64 JPG converted to PNG), downloaded 2026-12-12",
-        "MAP": "BLP icon inside the map file, used only when its Art path is not a shared placeholder",
+        "MAP": "BLP icon inside the map file (heroes/items: only when the Art path is not a shared placeholder; abilities: always the ability's own Art path)",
         "RECIPE_SCROLL": "recipe items; base-game scroll icon not available",
         "NONE": "no trustworthy icon",
         "WC3_ICON_LIBRARY": "Warcraft Wiki WC3 icon library (Classic icons, 64x64 PNG), downloaded 2026-12-12; chosen by the Art path the map gives for the object",
         "NOT_PURCHASABLE": "item object present in the map but no shop or recipe provides it",
-        "CONFLICTED": "existence in this version not settled"
+        "CONFLICTED": "existence in this version not settled",
+        "ITEM_ICON_STANDIN": "attribute symbol taken from the basic item of that attribute; the Warcraft III attribute UI icons are game files, not in the map, and were not downloaded"
     },
     "rights": "Game art by Blizzard Entertainment and the DotA map authors; check rights before a public release.",
     "heroes": {
@@ -455,5 +456,193 @@
             "url": "https://gaming-tools.com/warcraft-3/wp-content/uploads/sites/2/2020/04/Radiance.jpg"
         }
     },
+    "abilities": {
+        "A00S": {
+            "name": "Hoof Stomp",
+            "heroes": [
+                "H000"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNWarStomp.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNWarStomp.png"
+        },
+        "A00V": {
+            "name": "Return",
+            "heroes": [
+                "H000"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\PASBTNThorns.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/PASBTNThorns.png"
+        },
+        "A01B": {
+            "name": "Nature's Attendants",
+            "heroes": [
+                "Emoo"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNNaturesAttendants.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A046": {
+            "name": "Gush",
+            "heroes": [
+                "Ofar"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNSummonWaterElemental.blp",
+            "file": null,
+            "source": "NONE",
+            "note": "Base-game icon, not in the map. Warcraft Wiki has it as BTNSummonWaterElemental.png but the download was refused (HTTP 403, rate limit); add later.",
+            "planned_url": "https://warcraft.wiki.gg/images/BTNSummonWaterElemental.png"
+        },
+        "A04E": {
+            "name": "Kraken Shell",
+            "heroes": [
+                "Ofar"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\BTNNagaArmorUp3.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A0DW": {
+            "name": "Untouchable",
+            "heroes": [
+                "Emoo"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\PASBTNMagicImmunity.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/PASBTNMagicImmunity.png"
+        },
+        "A0DX": {
+            "name": "Enchant",
+            "heroes": [
+                "Emoo"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNSlowOn.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNSlowOn.png"
+        },
+        "A0DY": {
+            "name": "Impetus",
+            "heroes": [
+                "Emoo"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNDryadDispelMagicOn.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNDryadDispelMagicOn.png"
+        },
+        "A0MW": {
+            "name": "Divided We Stand",
+            "heroes": [
+                "H00I"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\BTNDividedWeStand.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A0N7": {
+            "name": "Geostrike",
+            "heroes": [
+                "H00I"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\BTNGeostrike.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A0N8": {
+            "name": "Poof",
+            "heroes": [
+                "H00I"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNDispelMagic.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNDispelMagic.png"
+        },
+        "A0NB": {
+            "name": "Earthbind",
+            "heroes": [
+                "H00I"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNEarthbind.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A226": {
+            "name": "Anchor Smash",
+            "heroes": [
+                "Ofar"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNAnchorSmash.blp",
+            "file": null,
+            "source": "MAP"
+        },
+        "A29I": {
+            "name": "Ravage",
+            "heroes": [
+                "Ofar"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNSeaGiantWarStomp.blp",
+            "file": null,
+            "source": "NONE",
+            "note": "Base-game icon, not in the map. Warcraft Wiki has it as BTNSeaGiantWarStomp.png but the download was refused (HTTP 403, rate limit); add later.",
+            "planned_url": "https://warcraft.wiki.gg/images/BTNSeaGiantWarStomp.png"
+        },
+        "A2O6": {
+            "name": "Stampede",
+            "heroes": [
+                "H000"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNStampede.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNStampede.png"
+        },
+        "A2ON": {
+            "name": "Double Edge",
+            "heroes": [
+                "H000"
+            ],
+            "art_path": "ReplaceableTextures\\CommandButtons\\BTNArcaniteMelee.blp",
+            "file": null,
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNArcaniteMelee.png"
+        },
+        "Aamk": {
+            "name": "Attribute Bonus",
+            "heroes": [
+                "H00I",
+                "Emoo",
+                "H000",
+                "Ofar"
+            ],
+            "art_path": "ReplaceableTextures\\PassiveButtons\\PASBTNStatUp.blp",
+            "file": null,
+            "source": "MAP"
+        }
+    },
+    "attributes": {
+        "STR": {
+            "file": null,
+            "source": "ITEM_ICON_STANDIN",
+            "from_item": "I04C Gauntlets of Strength"
+        },
+        "AGI": {
+            "file": null,
+            "source": "ITEM_ICON_STANDIN",
+            "from_item": "I04Y Slippers of Agility"
+        },
+        "INT": {
+            "file": null,
+            "source": "ITEM_ICON_STANDIN",
+            "from_item": "I04J Mantle of Intelligence"
+        }
+    },
+    "shared_ability_icons_note": "The map itself gives these different skills the same Art file (Warcraft III base icons reused by the map authors). Not an extraction error.",
     "note": "Sample data: icon files are not included."
 }

@@ -1,11 +1,11 @@
 {
-    "built": "2026-12-12",
+    "built": "2026-12-13",
     "files": 33,
     "entries": [
         {
             "file": "00-ASSETS/icons/icon-index-6.83se.json",
-            "sha256": "c97d117975f7efdd094a0d0b44c2e323a4390f9070ac0616eba1ce2cbb6c293d",
-            "bytes": 18340
+            "sha256": "6032e711a3a0b4392e22be40e95b8dad30ab76813d674d7c47bb75ee6139ee9c",
+            "bytes": 25007
         },
         {
             "file": "01-GAME-MECHANICS/6.83se/damage-tables.json",

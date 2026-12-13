@@ -23,6 +23,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
  * @property list<array<string, mixed>>|null $per_level
  * @property array<string, mixed>|null $labelled_values
  * @property string|null $status
+ * @property string|null $icon_path
+ * @property string|null $icon_source
  * @property array<string, mixed>|null $status_detail
  */
 #[WithoutTimestamps]
@@ -39,6 +41,11 @@ class Ability extends Model
             'labelled_values' => 'array',
             'status_detail' => 'array',
         ];
+    }
+
+    public function iconUrl(): ?string
+    {
+        return $this->icon_path !== null ? '/'.$this->icon_path : null;
     }
 
     /** @return BelongsToMany<Hero, $this> */

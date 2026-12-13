@@ -2,6 +2,7 @@
 
 use App\Domain\Catalog\DatasetRevision;
 use App\Import\ManifestWriter;
+use App\Models\Ability;
 use App\Models\DatasetImport;
 use App\Models\Feedback;
 use App\Models\GameVersion;
@@ -135,6 +136,21 @@ test('user feedback survives an import', function () {
         ->game_version_id->not->toBeNull();
 });
 
+test('feedback stays when its author deletes the account', function () {
+    $user = User::factory()->create();
+    $feedback = Feedback::forceCreate([
+        'user_id' => $user->id,
+        'target_type' => 'hero',
+        'target_code' => 'H000',
+        'type' => 'wrong_data',
+        'comment' => 'Strength looks wrong.',
+    ]);
+
+    $user->delete();
+
+    expect($feedback->fresh())->not->toBeNull()->user_id->toBeNull();
+});
+
 test('shop slots, recipe alternatives and unresolved components are resolved', function () {
     importPackage(database_path('sample-data'));
 
@@ -193,4 +209,26 @@ test('a version that is not in the package is rejected', function () {
     $this->artisan('dota:import', ['--path' => database_path('sample-data'), '--game-version' => ['6.78c-ai-1.4e']])
         ->expectsOutputToContain('Version 6.78c-ai-1.4e is not in the package.')
         ->assertFailed();
+});
+
+test('ability and attribute icons are copied, and a missing one is left empty', function () {
+    $package = sampleCopy($this->work);
+    $indexFile = $package.'/00-ASSETS/icons/icon-index-6.83se.json';
+    $index = json_decode(File::get($indexFile), true);
+    $code = array_key_first($index['abilities']);
+    $index['abilities'][$code]['file'] = 'abilities/Skill.png';
+    $index['attributes']['STR']['file'] = 'attributes/str.png';
+    File::put($indexFile, json_encode($index));
+
+    foreach (['abilities/Skill.png', 'attributes/str.png'] as $file) {
+        File::ensureDirectoryExists(dirname($package.'/00-ASSETS/icons/'.$file));
+        File::put($package.'/00-ASSETS/icons/'.$file, 'png');
+    }
+    app(ManifestWriter::class)->write($package, null);
+
+    expect(importPackage($package))->toBe(0)
+        ->and(File::exists($this->work.'/icons/abilities/Skill.png'))->toBeTrue()
+        ->and(File::exists($this->work.'/icons/attributes/str.png'))->toBeTrue()
+        ->and(Ability::query()->where('ability_code', $code)->value('icon_path'))->toBe('icons/abilities/Skill.png')
+        ->and(Ability::query()->where('ability_code', '!=', $code)->whereNotNull('icon_path')->count())->toBe(0);
 });

@@ -38,6 +38,9 @@ final class SampleBuilder
     /** @var array<string, true> */
     private array $written = [];
 
+    /** @var array<string, int> ability codes of the sample heroes */
+    private array $abilities = [];
+
     /** @var array<string, true> item codes of the sample */
     private array $items = [];
 
@@ -172,6 +175,8 @@ final class SampleBuilder
             }
         }
 
+        $this->abilities = $abilities;
+
         $data = $this->read('ability_database');
         $data['abilities'] = array_intersect_key($data['abilities'], $abilities);
         $this->put('ability_database', $data);
@@ -214,7 +219,12 @@ final class SampleBuilder
         $data = $this->read('icon_index');
         $data['heroes'] = $this->onlyHeroKeys($data['heroes']);
         $data['items'] = array_intersect_key($data['items'], $this->items);
-        foreach (['heroes', 'items'] as $section) {
+        $data['abilities'] = array_map(
+            fn (array $entry): array => [...$entry, 'heroes' => array_values(array_intersect($entry['heroes'] ?? [], self::HEROES))],
+            array_intersect_key($data['abilities'], $this->abilities),
+        );
+        unset($data['shared_ability_icons']);
+        foreach (['heroes', 'items', 'abilities', 'attributes'] as $section) {
             $data[$section] = array_map(fn (array $entry): array => [...$entry, 'file' => null], $data[$section]);
         }
         $data['note'] = 'Sample data: icon files are not included.';

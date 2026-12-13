@@ -6,6 +6,7 @@ export type HeroFilters = {
     /** English role name, as in the data. */
     role: string | null;
     attackType: 'MELEE' | 'RANGED' | null;
+    faction: string | null;
 };
 
 export type ItemFilters = {
@@ -42,6 +43,7 @@ export function filterHeroes(
             matchesName(filters.query, hero.name, hero.aliases) &&
             (!filters.attribute || hero.attribute === filters.attribute) &&
             (!filters.attackType || hero.attackType === filters.attackType) &&
+            (!filters.faction || hero.faction === filters.faction) &&
             (!filters.role ||
                 hero.roles.some((role) => role.en === filters.role)),
     );
@@ -50,7 +52,7 @@ export function filterHeroes(
 export function filterItems(items: ItemRow[], filters: ItemFilters): ItemRow[] {
     return items.filter(
         (item) =>
-            matchesName(filters.query, item.name) &&
+            matchesName(filters.query, item.name, item.aliases) &&
             (filters.categories.length === 0 ||
                 filters.categories.some((category) =>
                     item.categories.includes(category),

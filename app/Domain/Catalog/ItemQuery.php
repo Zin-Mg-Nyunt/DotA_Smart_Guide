@@ -38,6 +38,7 @@ final readonly class ItemQuery
             "catalog:items:{$version->id}:{$this->revision->current()}",
             function () use ($version): array {
                 $upgrades = Recipe::query()->forVersion($version)->pluck('result_item_id')->flip();
+                $scrolls = $this->scrollNames($version);
 
                 return array_values(Item::query()
                     ->forVersion($version)
@@ -51,6 +52,7 @@ final readonly class ItemQuery
                     ->map(fn (Item $item): array => [
                         'code' => $item->item_code,
                         'name' => $item->name,
+                        'aliases' => $this->aliases($item->name, $scrolls),
                         'cost' => $item->cost,
                         'isUpgrade' => $upgrades->has($item->id),
                         'categories' => $this->categories($item),
@@ -62,6 +64,36 @@ final readonly class ItemQuery
                     ->all());
             },
         );
+    }
+
+    /**
+     * Scroll names without " Recipe". Scrolls are not listed, so searching
+     * one has to find the item it builds.
+     *
+     * @return array<string, true>
+     */
+    private function scrollNames(GameVersion $version): array
+    {
+        $names = [];
+
+        foreach (Item::query()->forVersion($version)->listed()->where('kind', Item::KIND_RECIPE)->pluck('name') as $name) {
+            $names[(string) preg_replace('/ Recipe$/', '', (string) $name)] = true;
+        }
+
+        return $names;
+    }
+
+    /**
+     * Upgradable items are named "<scroll> Level 1" (Dagon, Necronomicon).
+     *
+     * @param  array<string, true>  $scrolls
+     * @return list<string>
+     */
+    private function aliases(string $name, array $scrolls): array
+    {
+        $base = (string) preg_replace('/ Level 1$/', '', $name);
+
+        return isset($scrolls[$base]) ? ["{$base} Recipe", "Recipe: {$base}"] : [];
     }
 
     /** @return list<array{code: string, name: string}> */

@@ -16,6 +16,8 @@ export type HeroRow = {
 export type ItemRow = {
     code: string;
     name: string;
+    /** Recipe scroll names that lead to this item in search. */
+    aliases: string[];
     cost: number | null;
     isUpgrade: boolean;
     categories: string[];
@@ -122,7 +124,9 @@ export type Skill = {
     maxLevel: number | null;
     hotkey: string | null;
     status: string | null;
-    description: string | null;
+    icon: string | null;
+    learn: string | null;
+    levels: string[];
     values: { label: string; values: (number | string | null)[] }[];
 };
 

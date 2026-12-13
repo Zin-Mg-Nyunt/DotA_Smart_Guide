@@ -11,6 +11,15 @@ return [
     'data_path' => str_starts_with($dataPath, DIRECTORY_SEPARATOR) ? $dataPath : base_path($dataPath),
 
     /*
+    | Attribute icons, copied by dota:import, relative to the public folder.
+    */
+    'attribute_icons' => [
+        'STR' => 'icons/attributes/str.png',
+        'AGI' => 'icons/attributes/agi.png',
+        'INT' => 'icons/attributes/int.png',
+    ],
+
+    /*
     | Public folder that dota:import copies hero and item icons into. The
     | icons are game art and are git-ignored.
     */

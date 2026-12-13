@@ -2,6 +2,7 @@
 import { Head, Link } from '@inertiajs/vue3';
 import { computed, reactive } from 'vue';
 import { useI18n } from 'vue-i18n';
+import AttributeIcon from '@/components/game/AttributeIcon.vue';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import NoResults from '@/components/game/NoResults.vue';
 import { Input } from '@/components/ui/input';
@@ -21,6 +22,7 @@ const filters = reactive<HeroFilters>({
     attribute: null,
     role: null,
     attackType: null,
+    faction: null,
 });
 
 const attributes: Attribute[] = ['STR', 'AGI', 'INT'];
@@ -35,6 +37,8 @@ const roles = computed(() => {
         (a.en ?? '').localeCompare(b.en ?? ''),
     );
 });
+
+const factions = ['Sentinel', 'Scourge'] as const;
 
 const shown = computed(() => filterHeroes(props.heroes, filters));
 
@@ -76,9 +80,19 @@ const chip = (active: boolean) =>
                             filters.attribute === attribute ? null : attribute
                     "
                 >
-                    {{ attribute }}
+                    <AttributeIcon :attribute="attribute" class="size-5" />
                 </button>
             </div>
+            <select
+                v-model="filters.faction"
+                class="rounded-md border bg-background px-2 text-sm"
+                :aria-label="t('catalog.faction')"
+            >
+                <option :value="null">{{ t('catalog.allFactions') }}</option>
+                <option v-for="name in factions" :key="name" :value="name">
+                    {{ name }}
+                </option>
+            </select>
             <select
                 v-model="filters.role"
                 class="rounded-md border bg-background px-2 text-sm"
@@ -134,8 +148,11 @@ const chip = (active: boolean) =>
                         >
                             {{ hero.aliases[0] }}
                         </span>
-                        <span class="block text-xs">
-                            {{ hero.attribute }} ·
+                        <span class="flex items-center gap-1 text-xs">
+                            <AttributeIcon
+                                :attribute="hero.attribute"
+                                class="size-4"
+                            />
                             {{ t(`catalog.${hero.attackType}`) }}
                         </span>
                     </span>

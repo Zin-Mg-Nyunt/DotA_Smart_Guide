@@ -106,7 +106,13 @@ const { t } = useI18n();
                 </p>
             </template>
 
-            <p v-if="recipe.scroll || recipe.scroll_cost" class="text-sm">
+            <p
+                v-if="!recipe.scroll && !recipe.scroll_cost"
+                class="text-sm text-muted-foreground"
+            >
+                {{ t('recipe.noScroll') }}
+            </p>
+            <p v-else class="text-sm">
                 {{ t('recipe.scroll') }}
                 <span class="text-primary">
                     {{ recipe.scroll_cost ?? recipe.scroll?.item.cost }}

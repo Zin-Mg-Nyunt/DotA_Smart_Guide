@@ -3,6 +3,7 @@ import { Deferred, Head, Link, usePage } from '@inertiajs/vue3';
 import { Lock } from '@lucide/vue';
 import { computed, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
+import AttributeIcon from '@/components/game/AttributeIcon.vue';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import TrText from '@/components/game/TrText.vue';
 import HeroBuilds from '@/components/hero/HeroBuilds.vue';
@@ -137,8 +138,13 @@ const quickValue = (key: (typeof quick)[number]) => {
                         {{ hero.aliases.join(' · ') }}
                     </p>
                     <p class="mt-1 flex flex-wrap gap-2 text-xs">
-                        <span class="rounded-full border px-2">
-                            {{ hero.attribute }}
+                        <span
+                            class="flex items-center rounded-full border px-2"
+                        >
+                            <AttributeIcon
+                                :attribute="hero.attribute"
+                                class="size-4"
+                            />
                         </span>
                         <span class="rounded-full border px-2">
                             {{ t(`catalog.${hero.attackType}`) }}

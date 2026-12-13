@@ -27,6 +27,8 @@ final readonly class AbilityImporter implements VersionImporter
             $static = is_array($ability['static'] ?? null) ? $ability['static'] : null;
             $status = is_array($ability['status'] ?? null) ? $ability['status'] : [];
 
+            $icon = $context->icons->abilityIcon($code);
+
             $rows[] = [
                 'game_version_id' => $context->gameVersionId,
                 'ability_code' => $code,
@@ -43,6 +45,8 @@ final readonly class AbilityImporter implements VersionImporter
                     'sources' => $ability['sources'] ?? null,
                     'w3a_unmapped' => $ability['w3a_unmapped'] ?? [],
                 ],
+                'icon_path' => $icon['path'],
+                'icon_source' => $icon['source'],
             ];
         }
         unset($abilities);

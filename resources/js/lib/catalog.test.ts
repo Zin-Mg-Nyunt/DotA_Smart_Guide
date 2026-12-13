@@ -17,6 +17,7 @@ const hero = (over: Partial<HeroRow>): HeroRow => ({
 const item = (over: Partial<ItemRow>): ItemRow => ({
     code: 'I',
     name: 'Black King Bar',
+    aliases: [],
     cost: 3975,
     isUpgrade: true,
     categories: ['defense'],
@@ -32,6 +33,7 @@ const noHeroFilters = {
     attribute: null,
     role: null,
     attackType: null,
+    faction: null,
 };
 
 const noItemFilters = {
@@ -96,5 +98,35 @@ describe('filterItems', () => {
         expect(
             filterItems(items, { ...noItemFilters, shop: 'S2' }),
         ).toHaveLength(1);
+    });
+});
+
+describe('search and side filters', () => {
+    it('finds an item by its recipe scroll name', () => {
+        const items = [
+            item({
+                aliases: ['Black King Bar Recipe', 'Recipe: Black King Bar'],
+            }),
+        ];
+
+        expect(
+            filterItems(items, {
+                ...noItemFilters,
+                query: 'recipe: black king bar',
+            }),
+        ).toHaveLength(1);
+    });
+
+    it('keeps one side of the heroes', () => {
+        const heroes = [
+            hero({ code: 'A', faction: 'Sentinel' }),
+            hero({ code: 'B', faction: 'Scourge' }),
+        ];
+
+        expect(
+            filterHeroes(heroes, { ...noHeroFilters, faction: 'Scourge' }).map(
+                (row) => row.code,
+            ),
+        ).toEqual(['B']);
     });
 });

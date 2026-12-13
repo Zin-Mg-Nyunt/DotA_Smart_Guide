@@ -49,6 +49,43 @@ test('a guest hero page never carries build data', function () {
         ->loadDeferredProps(fn (Assert $reload) => $reload->has('tips')->has('communityLines')->missing('builds')));
 });
 
+test('skill cards show player-facing values only', function () {
+    $hero = Hero::query()->where('hero_code', 'H000')->firstOrFail();
+    $ability = $hero->abilities->firstOrFail();
+    $field = fn (string $meaning, mixed $value): array => ['meaning' => $meaning, 'value' => $value];
+    $ability->forceFill([
+        'text' => ['Researchubertip' => ['Learn text'], 'Ubertip' => ['One', 'Two']],
+        'labelled_values' => ['levels' => [['fields' => [
+            'Area' => $field('Area of Effect', 300),
+            'DataD' => $field('Art Duration', 1),
+            'DataF' => $field('Base Order ID', 'roar'),
+            'BuffID' => $field('Buffs', 'B000'),
+            'DataC' => $field('Options', 1),
+        ]]]],
+    ])->save();
+    $ability->heroes()->updateExistingPivot($hero->id, ['max_level' => 2]);
+
+    $this->get(route('heroes.show', 'H000'))->assertInertia(fn (Assert $page) => $page
+        ->where('skills.0.learn', 'Learn text')
+        ->where('skills.0.levels', ['One', 'Two'])
+        ->where('skills.0.icon', null)
+        ->where('skills.0.values', [['label' => 'Area of Effect', 'values' => [300]]]));
+});
+
+test('a recipe scroll name finds the item it builds', function () {
+    $target = Item::query()->forVersion(versionId('6.83se'))->listed()->where('kind', 'item')->firstOrFail();
+    $scroll = $target->replicate();
+    $scroll->forceFill(['item_code' => 'ZSCR', 'name' => "{$target->name} Recipe", 'kind' => 'recipe'])->save();
+
+    $this->get(route('items.index'))->assertInertia(fn (Assert $page) => $page
+        ->where('items', function ($items) use ($target) {
+            $rows = collect($items)->keyBy('code');
+
+            return ! $rows->has('ZSCR')
+                && $rows[$target->item_code]['aliases'] === ["{$target->name} Recipe", "Recipe: {$target->name}"];
+        }));
+});
+
 test('builds redirect guests to login and unverified users to verification', function () {
     $this->get(route('heroes.builds', 'H000'))->assertRedirect(route('login'));
 

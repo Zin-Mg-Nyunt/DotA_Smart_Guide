@@ -55,6 +55,10 @@ class HandleInertiaRequests extends Middleware
             'locale' => app()->getLocale(),
             'gameVersion' => $request->attributes->get(ResolveGameVersion::ATTRIBUTE),
             'gameVersions' => app(VersionCatalog::class)->all(),
+            'attributeIcons' => array_map(
+                fn (string $path): string => '/'.$path,
+                config('dota.attribute_icons'),
+            ),
         ];
     }
 }

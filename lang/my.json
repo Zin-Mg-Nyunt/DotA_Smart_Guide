@@ -175,7 +175,9 @@
             "basic": "အခြေခံ ပစ္စည်း",
             "upgrade": "Upgrade (Recipe)"
         },
-        "filters": "စစ်ထုတ်ရန်"
+        "filters": "စစ်ထုတ်ရန်",
+        "faction": "ဘက်",
+        "allFactions": "Sentinel နဲ့ Scourge"
     },
     "hero": {
         "summary": "အကျဉ်းချုပ်",
@@ -204,7 +206,10 @@
             "initiation": "တိုက်ပွဲစခြင်း",
             "jungling": "Jungle",
             "pushing": "Push"
-        }
+        },
+        "maxLevel": "အများဆုံး {level}",
+        "skillNoBurmese": "ဒီ skill အတွက် မြန်မာဖော်ပြချက် မရှိသေးပါ။",
+        "levelText": "Level အလိုက်"
     },
     "stats": {
         "level": "Level",
@@ -272,7 +277,8 @@
         "variant": "Recipe {number}",
         "total": "စုစုပေါင်း {cost}",
         "scroll": "Recipe scroll",
-        "repeated": "ဒီ item ကို ပြန်သုံးပါတယ်"
+        "repeated": "ဒီ item ကို ပြန်သုံးပါတယ်",
+        "noScroll": "Recipe scroll မလိုပါ"
     },
     "build": {
         "phase": {

@@ -17,7 +17,8 @@ final class HeroPresenter
     /** Level fields that are object-editor internals, not game values. */
     private const array HIDDEN_FIELDS = ['targs', 'BuffID', 'EfctID', 'UnitID'];
 
-    private const string HIDDEN_MEANINGS = '/target type|options|art |order|buff|effect|targets|unit id/i';
+    /** Anchored, so that e.g. "Area of Effect" is not caught by "Effects". */
+    private const string HIDDEN_MEANINGS = '/^(Targets Allowed|Target Type|Options|Art Duration|Buffs|Effects|Hide Button|Morphing Flags|Stacking Type|Spell List|Follow Through Time|Transition Time|Summoned Unit|Summoned Unit Type|Unit ID)$|Order ID$|Form Unit$|^Include |^WESTRING_/i';
 
     /** @return array<string, mixed> */
     public function header(Hero $hero): array
@@ -62,12 +63,14 @@ final class HeroPresenter
             ->map(fn (Ability $ability): array => [
                 'code' => $ability->ability_code,
                 'name' => GameText::clean($ability->name) ?? $ability->ability_code,
+                'icon' => $ability->iconUrl(),
                 'slot' => (int) $ability->getRelationValue('pivot')->getAttribute('slot_position'),
                 'requiredLevel' => $ability->getRelationValue('pivot')->getAttribute('required_level'),
                 'maxLevel' => $ability->getRelationValue('pivot')->getAttribute('max_level'),
                 'hotkey' => GameText::first($ability->text['Hotkey'] ?? $ability->text['Researchhotkey'] ?? null),
                 'status' => $ability->status,
-                'description' => GameText::first($ability->text['Ubertip'] ?? $ability->text['Researchubertip'] ?? null),
+                'learn' => GameText::first($ability->text['Researchubertip'] ?? null),
+                'levels' => $this->levelTexts($ability),
                 'values' => $this->levelValues($ability),
             ])
             ->all());
@@ -222,6 +225,24 @@ final class HeroPresenter
             'my' => $claim['my'] ?? null,
             'status' => $claim['status'] ?? null,
         ], $claims));
+    }
+
+    /**
+     * The tooltip of each level. Text beyond the hero's max level belongs to
+     * other users of the same ability object, so it is left out; identical
+     * levels are shown once.
+     *
+     * @return list<string>
+     */
+    private function levelTexts(Ability $ability): array
+    {
+        $tips = $ability->text['Ubertip'] ?? [];
+        $max = $ability->getRelationValue('pivot')->getAttribute('max_level');
+        $tips = array_slice(is_array($tips) ? array_values($tips) : [$tips], 0, $max ?: null);
+
+        $texts = array_values(array_filter(array_map(GameText::clean(...), $tips)));
+
+        return count(array_unique($texts)) === 1 ? [$texts[0]] : $texts;
     }
 
     /**

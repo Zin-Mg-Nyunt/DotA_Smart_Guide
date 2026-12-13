@@ -25,11 +25,15 @@ final class IconCatalog
     /**
      * @param  array<string, array<string, mixed>>  $heroes
      * @param  array<string, array<string, mixed>>  $items
+     * @param  array<string, array<string, mixed>>  $abilities
+     * @param  array<string, array<string, mixed>>  $attributes
      */
     private function __construct(
         private readonly DataPackage $package,
         private readonly array $heroes,
         private readonly array $items,
+        private readonly array $abilities,
+        private readonly array $attributes,
     ) {}
 
     public static function load(DataPackage $package, VersionLayout $layout): self
@@ -41,7 +45,13 @@ final class IconCatalog
             throw ImportException::inFile($file, 'expected "heroes" and "items" objects');
         }
 
-        return new self($package, $index['heroes'], $index['items']);
+        return new self(
+            $package,
+            $index['heroes'],
+            $index['items'],
+            is_array($index['abilities'] ?? null) ? $index['abilities'] : [],
+            is_array($index['attributes'] ?? null) ? $index['attributes'] : [],
+        );
     }
 
     public function hasItem(string $code): bool
@@ -86,6 +96,25 @@ final class IconCatalog
     public function itemIcon(string $code): array
     {
         return $this->icon($this->items[$code] ?? null);
+    }
+
+    /**
+     * @return array{path: string|null, source: string|null}
+     */
+    public function abilityIcon(string $code): array
+    {
+        return $this->icon($this->abilities[$code] ?? null);
+    }
+
+    /**
+     * Marks the STR / AGI / INT icons to be copied; no row stores them, the
+     * app reads their paths from config (dota.attribute_icons).
+     */
+    public function useAttributeIcons(): void
+    {
+        foreach ($this->attributes as $entry) {
+            $this->icon($entry);
+        }
     }
 
     /** @return list<string> */

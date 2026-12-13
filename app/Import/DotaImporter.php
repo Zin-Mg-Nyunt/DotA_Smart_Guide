@@ -195,6 +195,8 @@ final readonly class DotaImporter
             }
         });
 
+        $icons->useAttributeIcons();
+
         if ($icons->missingFiles() > 0) {
             $report->warn($layout->version, "{$icons->missingFiles()} icon files listed in the icon index are not in the package; those rows have no icon");
         }

@@ -175,7 +175,9 @@
             "basic": "Basic items",
             "upgrade": "Upgrades (recipe)"
         },
-        "filters": "Filters"
+        "filters": "Filters",
+        "faction": "Side",
+        "allFactions": "Sentinel & Scourge"
     },
     "hero": {
         "summary": "Summary",
@@ -204,7 +206,10 @@
             "initiation": "Initiation",
             "jungling": "Jungling",
             "pushing": "Pushing"
-        }
+        },
+        "maxLevel": "max {level}",
+        "skillNoBurmese": "There is no Burmese description of this skill yet.",
+        "levelText": "By level"
     },
     "stats": {
         "level": "Level",
@@ -272,7 +277,8 @@
         "variant": "Recipe {number}",
         "total": "{cost} total",
         "scroll": "Recipe scroll",
-        "repeated": "Uses this item again"
+        "repeated": "Uses this item again",
+        "noScroll": "No recipe scroll needed"
     },
     "build": {
         "phase": {

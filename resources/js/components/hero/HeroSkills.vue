@@ -1,12 +1,12 @@
 <script setup lang="ts">
+import { Sparkles } from '@lucide/vue';
 import { useI18n } from 'vue-i18n';
 import StatusBadge from '@/components/game/StatusBadge.vue';
-import TrText from '@/components/game/TrText.vue';
 import type { Skill } from '@/types/catalog';
 
 defineProps<{ skills: Skill[] }>();
 
-const { t } = useI18n();
+const { t, locale } = useI18n();
 </script>
 
 <template>
@@ -14,10 +14,26 @@ const { t } = useI18n();
         <article
             v-for="skill in skills"
             :key="skill.code"
-            class="rounded-lg border bg-card p-4"
+            class="min-w-0 rounded-lg border bg-card p-4"
         >
-            <header class="mb-2 flex items-start justify-between gap-2">
-                <div>
+            <header class="mb-2 flex items-start gap-3">
+                <span
+                    class="flex size-12 shrink-0 items-center justify-center overflow-hidden rounded-md border bg-secondary"
+                >
+                    <img
+                        v-if="skill.icon"
+                        :src="skill.icon"
+                        :alt="skill.name"
+                        loading="lazy"
+                        class="size-full object-cover"
+                    />
+                    <Sparkles
+                        v-else
+                        class="size-5 text-muted-foreground"
+                        aria-hidden="true"
+                    />
+                </span>
+                <div class="min-w-0 flex-1">
                     <h3 class="font-bold">{{ skill.name }}</h3>
                     <p class="text-xs text-muted-foreground">
                         <span v-if="skill.hotkey">
@@ -30,15 +46,50 @@ const { t } = useI18n();
                                 })
                             }}
                         </span>
+                        <span v-if="skill.maxLevel">
+                            ·
+                            {{ t('hero.maxLevel', { level: skill.maxLevel }) }}
+                        </span>
                     </p>
                 </div>
                 <StatusBadge v-if="skill.status" :status="skill.status" />
             </header>
-            <TrText
-                v-if="skill.description"
-                :field="{ en: skill.description }"
-                class="block text-sm whitespace-pre-line"
-            />
+
+            <p
+                v-if="locale === 'my'"
+                class="mb-2 text-xs text-muted-foreground"
+            >
+                {{ t('hero.skillNoBurmese') }}
+            </p>
+            <div lang="en" class="space-y-2 text-sm whitespace-pre-line">
+                <p v-if="skill.learn || skill.levels.length">
+                    {{ skill.learn ?? skill.levels[0] }}
+                </p>
+                <!-- The level texts mostly repeat the description. -->
+                <details
+                    v-if="
+                        skill.levels.length > 1 ||
+                        (skill.learn && skill.levels[0] !== skill.learn)
+                    "
+                    class="text-muted-foreground"
+                >
+                    <summary class="cursor-pointer text-xs">
+                        {{ t('hero.levelText') }}
+                    </summary>
+                    <ul class="mt-1 space-y-1">
+                        <li v-for="(text, i) in skill.levels" :key="i">
+                            <span
+                                v-if="skill.levels.length > 1"
+                                class="font-bold"
+                            >
+                                {{ t('stats.level') }} {{ i + 1 }}:
+                            </span>
+                            {{ text }}
+                        </li>
+                    </ul>
+                </details>
+            </div>
+
             <div v-if="skill.values.length" class="mt-2 overflow-x-auto">
                 <table class="w-full text-xs">
                     <thead>

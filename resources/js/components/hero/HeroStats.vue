@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
+import AttributeIcon from '@/components/game/AttributeIcon.vue';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import { heroStats } from '@/lib/simulator';
 import type { SimConstants, SimHero } from '@/lib/simulator';
@@ -45,7 +46,9 @@ const attributes = computed(() =>
                 class="rounded-md border p-2"
                 :class="{ 'border-primary': attribute.name === hero.primary }"
             >
-                <dt class="text-xs font-bold">{{ attribute.name }}</dt>
+                <dt class="flex justify-center text-xs font-bold">
+                    <AttributeIcon :attribute="attribute.name" class="size-6" />
+                </dt>
                 <dd class="text-lg font-bold">{{ attribute.value }}</dd>
                 <dd class="text-xs text-muted-foreground">
                     +{{ attribute.gain }}

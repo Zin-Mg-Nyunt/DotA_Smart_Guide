@@ -13,7 +13,7 @@ use Illuminate\Support\Carbon;
  * not a foreign key, so it survives dota:import.
  *
  * @property int $id
- * @property int $user_id
+ * @property int|null $user_id Null once the account is deleted
  * @property int|null $game_version_id
  * @property string $target_type
  * @property string $target_code

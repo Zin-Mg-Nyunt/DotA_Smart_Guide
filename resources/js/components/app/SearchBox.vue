@@ -77,7 +77,7 @@ const results = computed(() => {
                 href: heroShow.url(hero.code),
             })),
         ...items.value
-            .filter((item) => matchesName(query.value, item.name))
+            .filter((item) => matchesName(query.value, item.name, item.aliases))
             .slice(0, LIMIT)
             .map((item) => ({
                 key: `i-${item.code}`,
