@@ -75,20 +75,21 @@ const showRecipe = (code: string) => {
                     :key="threat.threat"
                     class="rounded-md border p-2"
                 >
-                    <p class="flex flex-wrap items-center gap-2 font-bold">
-                        {{ t(`threat.${threat.threat}`) }}
-                        <StatusBadge
-                            v-if="threat.status"
-                            :status="threat.status"
-                        />
+                    <div class="flex items-start justify-between gap-2">
+                        <p class="flex flex-wrap items-center gap-2 font-bold">
+                            {{ t(`threat.${threat.threat}`) }}
+                            <StatusBadge
+                                v-if="threat.status"
+                                :status="threat.status"
+                            />
+                        </p>
                         <FeedbackFlag
-                            class="ml-auto"
                             type="match_threat"
                             :code="threat.threat"
                             :name="t(`threat.${threat.threat}`)"
                             :context="context"
                         />
-                    </p>
+                    </div>
                     <ul class="mt-1 flex flex-wrap gap-2">
                         <li
                             v-for="enemy in threat.enemies"

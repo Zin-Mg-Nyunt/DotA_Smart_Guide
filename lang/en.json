@@ -19,7 +19,8 @@
         "admin": "Admin"
     },
     "footer": {
-        "tagline": "Fan project"
+        "tagline": "Fan project",
+        "install": "Install app"
     },
     "common": {
         "showPassword": "Show password",

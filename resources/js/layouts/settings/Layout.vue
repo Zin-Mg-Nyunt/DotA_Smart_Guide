@@ -15,11 +15,13 @@ const handleLogout = () => {
 </script>
 
 <template>
-    <div class="mx-auto grid max-w-5xl gap-6 lg:grid-cols-[13rem_1fr]">
+    <div
+        class="mx-auto grid max-w-5xl grid-cols-1 gap-6 lg:grid-cols-[13rem_1fr]"
+    >
         <aside>
             <h1 class="mb-3 text-2xl font-bold">{{ t('settings.title') }}</h1>
             <nav
-                class="flex gap-1 overflow-x-auto lg:flex-col"
+                class="flex flex-wrap gap-1 lg:flex-col lg:flex-nowrap"
                 :aria-label="t('settings.title')"
             >
                 <Link

@@ -3,6 +3,7 @@ import AppLayout from '@/layouts/AppLayout.vue';
 import SettingsLayout from '@/layouts/settings/Layout.vue';
 import { initializeFlashToast } from '@/lib/flashToast';
 import { i18n } from '@/lib/i18n';
+import { registerServiceWorker } from '@/lib/pwa';
 
 const appName = import.meta.env.VITE_APP_NAME || 'DotA Smart Guide';
 
@@ -27,3 +28,5 @@ void createInertiaApp({
 
 // This will listen for flash toast data from the server...
 initializeFlashToast();
+
+registerServiceWorker();

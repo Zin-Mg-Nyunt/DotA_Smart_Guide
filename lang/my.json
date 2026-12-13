@@ -19,7 +19,8 @@
         "admin": "Admin"
     },
     "footer": {
-        "tagline": "Fan project"
+        "tagline": "Fan project",
+        "install": "App ကို install လုပ်မယ်"
     },
     "common": {
         "showPassword": "စကားဝှက် ပြရန်",

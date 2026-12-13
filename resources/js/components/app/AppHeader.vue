@@ -18,7 +18,7 @@ const { entries, isActive } = useNavigation();
 <template>
     <header class="sticky top-0 z-30 border-b bg-chrome">
         <div
-            class="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 lg:h-[4.5rem] lg:gap-8"
+            class="mx-auto flex h-16 max-w-7xl items-center gap-2 px-4 sm:gap-4 lg:h-[4.5rem] lg:gap-8"
         >
             <AppBrand />
 

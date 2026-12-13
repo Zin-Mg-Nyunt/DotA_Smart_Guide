@@ -1,0 +1,22 @@
+{
+    "id": "/",
+    "name": "DotA Smart Guide",
+    "short_name": "DotA Guide",
+    "description": "DotA 1 hero and item guide with match recommendations (fan project).",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#0b0e14",
+    "theme_color": "#0e121a",
+    "lang": "my",
+    "icons": [
+        { "src": "/pwa/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/pwa/icon-512.png", "sizes": "512x512", "type": "image/png" },
+        {
+            "src": "/pwa/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -22,7 +22,7 @@ const open = () =>
     });
 
 const classes =
-    'inline-flex size-7 shrink-0 items-center justify-center rounded-md text-muted-foreground hover:bg-secondary hover:text-primary';
+    'relative inline-flex size-7 shrink-0 items-center justify-center rounded-md text-muted-foreground after:absolute after:-inset-2 hover:bg-secondary hover:text-primary lg:after:inset-0';
 </script>
 
 <template>

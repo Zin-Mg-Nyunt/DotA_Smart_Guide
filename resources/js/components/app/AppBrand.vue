@@ -10,7 +10,7 @@ import { home } from '@/routes';
         <span class="font-heading leading-tight">
             <span class="block text-lg font-bold text-primary">DotA</span>
             <span
-                class="block text-[0.65rem] tracking-[0.18em] text-muted-foreground uppercase"
+                class="block text-[0.65rem] tracking-[0.18em] whitespace-nowrap text-muted-foreground uppercase max-[400px]:hidden"
             >
                 Smart Guide
             </span>
