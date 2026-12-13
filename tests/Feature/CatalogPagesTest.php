@@ -43,7 +43,7 @@ test('a guest hero page never carries build data', function () {
         ->component('heroes/Show')
         ->where('tab', 'overview')
         ->has('skills')
-        ->has('stats.levels')
+        ->has('simulator.hero.attributes')
         ->has('matchups.countered_by')
         ->missing('builds')
         ->loadDeferredProps(fn (Assert $reload) => $reload->has('tips')->has('communityLines')->missing('builds')));

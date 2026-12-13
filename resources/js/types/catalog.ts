@@ -101,11 +101,6 @@ export type HeroHeader = {
     icon: string | null;
     roles: (LocalizedText & { status?: string })[];
     quickStats: {
-        hp: number | null;
-        mana: number | null;
-        armor: number | null;
-        damageMin: number | null;
-        damageMax: number | null;
         range: number | null;
         speed: number | null;
     };
@@ -117,28 +112,6 @@ export type HeroOverviewData = {
     strengths: Claim[];
     weaknesses: Claim[];
     playstyle: Claim[];
-};
-
-export type HeroLevel = {
-    level: number;
-    str: number | null;
-    agi: number | null;
-    int: number | null;
-    hp: number;
-    mana: number;
-    armor: number;
-    armorReduction: number | null;
-    damageMin: number;
-    damageMax: number;
-    attacksPerSecond: number;
-    hpRegen: number;
-    manaRegen: number;
-};
-
-export type HeroStatsData = {
-    primary: Attribute;
-    growth: Record<Attribute, number | null>;
-    levels: HeroLevel[];
 };
 
 export type Skill = {

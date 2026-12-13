@@ -234,7 +234,8 @@
             "MANA_REGEN_FRACTION": "Mana regen",
             "EVASION_CHANCE": "Evasion",
             "LIFESTEAL": "Lifesteal"
-        }
+        },
+        "moveSpeed": "Move speed"
     },
     "matchup": {
         "countered_by": "သတိထားရမယ့် ရန်သူ",
@@ -294,5 +295,29 @@
     "notFound": {
         "title": "စာမျက်နှာ ရှာမတွေ့ပါ",
         "body": "တခြား map version မှာ ရှိတာ ဖြစ်နိုင်ပါတယ်။"
+    },
+    "sim": {
+        "title": "Item Simulator",
+        "open": "Simulator",
+        "description": "Level နဲ့ item ၆ ခုအထိ ရွေးပြီး hero ရဲ့ total ကို ကြည့်ပါ။",
+        "clear": "ရှင်းရန်",
+        "addItem": "ပစ္စည်း ထည့်ရန်",
+        "remove": "{item} ကို ဖယ်ရန်",
+        "cost": "ပစ္စည်းတန်ဖိုး: {cost} gold",
+        "stat": "Stat",
+        "base": "Base",
+        "total": "Total",
+        "notAdded": "Total ထဲ မပေါင်းထားတာ",
+        "abilities": "ရလာတဲ့ Active / Passive",
+        "notSimulated": "Simulate မလုပ်ထားပါ (map script က လုပ်တာ)",
+        "rules": "Map ထဲက item မှတ်ချက်များ",
+        "excluded": "Attribute Bonus အပါအဝင် hero skill များ မပါဝင်ပါ။",
+        "assumedZero": "Map data မှာ ကွက်လပ်ဖြစ်နေတဲ့ base value ကို 0 လို့ ယူထားပါတယ်။",
+        "warning": {
+            "boots": "Boots speed မပေါင်းပါ၊ အမြန်ဆုံးတစ်ခုပဲ ယူပါတယ်: {items}",
+            "orb": "Orb effect တွေ မပေါင်းပါ: {items}",
+            "bash": "Bash effect တွေ မပေါင်းပါ: {items}",
+            "attackSpeedCap": "Attack speed အမြင့်ဆုံး ရောက်နေပါပြီ။"
+        }
     }
 }

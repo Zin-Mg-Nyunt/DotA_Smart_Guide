@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Domain\Catalog\HeroPresenter;
 use App\Domain\Catalog\HeroQuery;
+use App\Domain\Catalog\SimulatorData;
 use App\Domain\Catalog\VersionCatalog;
 use App\Models\GameVersion;
 use App\Models\Hero;
@@ -18,6 +19,7 @@ class HeroController extends Controller
         private readonly HeroQuery $heroes,
         private readonly HeroPresenter $presenter,
         private readonly VersionCatalog $versions,
+        private readonly SimulatorData $simulator,
     ) {}
 
     public function index(Request $request): Response
@@ -55,13 +57,28 @@ class HeroController extends Controller
             'tab' => $tab,
             'hero' => $this->presenter->header($hero),
             'overview' => $this->presenter->overview($hero),
-            'stats' => $this->presenter->stats($hero),
             'skills' => $this->presenter->skills($hero),
             'matchups' => $this->presenter->matchups($hero),
             'tips' => Inertia::defer(fn (): array => $this->presenter->tips($hero)),
             'communityLines' => Inertia::defer(fn (): array => $this->presenter->communityLines($hero)),
+            'simulator' => $this->simulator($hero),
+            // Loaded when the simulator panel opens (about 60 KB).
+            'simulatorItems' => Inertia::optional(fn (): array => $this->simulator->items($hero->game_version_id)),
             ...($builds === null ? [] : ['builds' => $builds]),
         ]);
+    }
+
+    /**
+     * Constants and the hero's base values; null when either is missing.
+     *
+     * @return array{constants: array<string, float|int>, hero: array<string, mixed>}|null
+     */
+    private function simulator(Hero $hero): ?array
+    {
+        $constants = $this->simulator->constants($hero->game_version_id);
+        $base = $this->simulator->hero($hero);
+
+        return $constants === null || $base === null ? null : ['constants' => $constants, 'hero' => $base];
     }
 
     private function version(Request $request): ?GameVersion

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Deferred, Head, Link, usePage } from '@inertiajs/vue3';
 import { Lock } from '@lucide/vue';
-import { ref, watch } from 'vue';
+import { computed, ref, watch } from 'vue';
 import { useI18n } from 'vue-i18n';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import TrText from '@/components/game/TrText.vue';
@@ -11,14 +11,16 @@ import HeroOverview from '@/components/hero/HeroOverview.vue';
 import HeroSkills from '@/components/hero/HeroSkills.vue';
 import HeroStats from '@/components/hero/HeroStats.vue';
 import HeroTips from '@/components/hero/HeroTips.vue';
+import HeroSimulator from '@/components/simulator/HeroSimulator.vue';
 import { Spinner } from '@/components/ui/spinner';
+import { heroStats } from '@/lib/simulator';
+import type { SimConstants, SimHero, SimItem } from '@/lib/simulator';
 import { builds as buildsRoute, index, show } from '@/routes/heroes';
 import type {
     Builds,
     CommunityLine,
     HeroHeader,
     HeroOverviewData,
-    HeroStatsData,
     MatchupsData,
     Skill,
     Tip,
@@ -28,7 +30,10 @@ const props = defineProps<{
     tab: 'overview' | 'builds';
     hero: HeroHeader;
     overview: HeroOverviewData;
-    stats: HeroStatsData;
+    /** Null when the data lacks the hero's base values or a constant. */
+    simulator: { constants: SimConstants; hero: SimHero } | null;
+    /** Loaded when the simulator's item picker is first opened. */
+    simulatorItems?: SimItem[];
     skills: Skill[];
     matchups: MatchupsData;
     tips?: Tip[];
@@ -75,16 +80,31 @@ const tabClass = (name: Tab) =>
 
 const quick = ['hp', 'mana', 'armor', 'damage', 'range', 'speed'] as const;
 
-const quickValue = (key: (typeof quick)[number]) => {
-    const stats = props.hero.quickStats;
+const levelOne = computed(() =>
+    props.simulator
+        ? heroStats(props.simulator.hero, props.simulator.constants, 1)
+        : null,
+);
 
-    if (key === 'damage') {
-        return stats.damageMin === null
-            ? '—'
-            : `${stats.damageMin}–${stats.damageMax}`;
+const quickValue = (key: (typeof quick)[number]) => {
+    const stats = levelOne.value;
+
+    if (key === 'range' || key === 'speed') {
+        return props.hero.quickStats[key] ?? '—';
     }
 
-    return stats[key] ?? '—';
+    if (!stats) {
+        return '—';
+    }
+
+    switch (key) {
+        case 'damage':
+            return `${Math.round(stats.damageMin)}–${Math.round(stats.damageMax)}`;
+        case 'armor':
+            return stats.armor.toFixed(1);
+        default:
+            return Math.round(stats[key]);
+    }
 };
 </script>
 
@@ -153,61 +173,93 @@ const quickValue = (key: (typeof quick)[number]) => {
             </dl>
         </header>
 
-        <div class="flex gap-1 overflow-x-auto border-b">
-            <template v-for="name in tabs" :key="name">
-                <Link
-                    v-if="name === 'builds'"
-                    :href="buildsRoute.url(hero.code)"
-                    class="flex items-center gap-1 border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
-                    :class="tabClass(name)"
-                    :title="
-                        page.props.auth.can.viewBuildRecommendations
-                            ? undefined
-                            : t('nav.locked')
-                    "
-                >
-                    {{ t(`hero.tabs.${name}`) }}
-                    <Lock
-                        v-if="!page.props.auth.can.viewBuildRecommendations"
-                        class="size-3.5"
-                        :aria-label="t('nav.locked')"
-                    />
-                </Link>
-                <Link
-                    v-else-if="tab === 'builds'"
-                    :href="show.url(hero.code, { query: { tab: name } })"
-                    class="border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
-                    :class="tabClass(name)"
-                >
-                    {{ t(`hero.tabs.${name}`) }}
-                </Link>
-                <button
-                    v-else
-                    type="button"
-                    class="border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
-                    :class="tabClass(name)"
-                    :aria-pressed="active === name"
-                    @click="active = name"
-                >
-                    {{ t(`hero.tabs.${name}`) }}
-                </button>
-            </template>
-        </div>
-
-        <HeroOverview v-if="active === 'overview'" :overview="overview" />
-        <HeroStats v-else-if="active === 'stats'" :stats="stats" />
-        <HeroSkills v-else-if="active === 'skills'" :skills="skills" />
-        <HeroMatchups v-else-if="active === 'matchups'" :matchups="matchups" />
-        <HeroBuilds
-            v-else-if="active === 'builds' && builds"
-            :builds="builds"
-        />
-        <Deferred
-            v-else-if="active === 'tips'"
-            :data="['tips', 'communityLines']"
+        <div
+            :class="{ 'lg:grid lg:grid-cols-[1fr_22rem] lg:gap-4': simulator }"
         >
-            <template #fallback><Spinner /></template>
-            <HeroTips :tips="tips ?? []" :lines="communityLines ?? []" />
-        </Deferred>
+            <div class="min-w-0 space-y-4 pb-20 lg:pb-0">
+                <div class="flex gap-1 overflow-x-auto border-b">
+                    <template v-for="name in tabs" :key="name">
+                        <Link
+                            v-if="name === 'builds'"
+                            :href="buildsRoute.url(hero.code)"
+                            class="flex items-center gap-1 border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
+                            :class="tabClass(name)"
+                            :title="
+                                page.props.auth.can.viewBuildRecommendations
+                                    ? undefined
+                                    : t('nav.locked')
+                            "
+                        >
+                            {{ t(`hero.tabs.${name}`) }}
+                            <Lock
+                                v-if="
+                                    !page.props.auth.can
+                                        .viewBuildRecommendations
+                                "
+                                class="size-3.5"
+                                :aria-label="t('nav.locked')"
+                            />
+                        </Link>
+                        <Link
+                            v-else-if="tab === 'builds'"
+                            :href="
+                                show.url(hero.code, { query: { tab: name } })
+                            "
+                            class="border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
+                            :class="tabClass(name)"
+                        >
+                            {{ t(`hero.tabs.${name}`) }}
+                        </Link>
+                        <button
+                            v-else
+                            type="button"
+                            class="border-b-2 px-3 py-2 text-sm font-medium whitespace-nowrap"
+                            :class="tabClass(name)"
+                            :aria-pressed="active === name"
+                            @click="active = name"
+                        >
+                            {{ t(`hero.tabs.${name}`) }}
+                        </button>
+                    </template>
+                </div>
+
+                <HeroOverview
+                    v-if="active === 'overview'"
+                    :overview="overview"
+                />
+                <HeroStats
+                    v-else-if="active === 'stats' && simulator"
+                    :key="hero.code"
+                    :hero="simulator.hero"
+                    :constants="simulator.constants"
+                />
+                <HeroSkills v-else-if="active === 'skills'" :skills="skills" />
+                <HeroMatchups
+                    v-else-if="active === 'matchups'"
+                    :matchups="matchups"
+                />
+                <HeroBuilds
+                    v-else-if="active === 'builds' && builds"
+                    :builds="builds"
+                />
+                <Deferred
+                    v-else-if="active === 'tips'"
+                    :data="['tips', 'communityLines']"
+                >
+                    <template #fallback><Spinner /></template>
+                    <HeroTips
+                        :tips="tips ?? []"
+                        :lines="communityLines ?? []"
+                    />
+                </Deferred>
+            </div>
+            <HeroSimulator
+                v-if="simulator"
+                :key="`${hero.code}-${page.props.gameVersion}`"
+                :hero="simulator.hero"
+                :constants="simulator.constants"
+                :items="simulatorItems"
+            />
+        </div>
     </div>
 </template>

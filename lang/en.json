@@ -234,7 +234,8 @@
             "MANA_REGEN_FRACTION": "Mana regen",
             "EVASION_CHANCE": "Evasion",
             "LIFESTEAL": "Lifesteal"
-        }
+        },
+        "moveSpeed": "Move speed"
     },
     "matchup": {
         "countered_by": "Watch out for",
@@ -294,5 +295,29 @@
     "notFound": {
         "title": "This page was not found",
         "body": "It may belong to another map version."
+    },
+    "sim": {
+        "title": "Item Simulator",
+        "open": "Simulator",
+        "description": "Pick a level and up to six items to see the hero's totals.",
+        "clear": "Clear",
+        "addItem": "Add an item",
+        "remove": "Remove {item}",
+        "cost": "Items: {cost} gold",
+        "stat": "Stat",
+        "base": "Base",
+        "total": "Total",
+        "notAdded": "Not added to the totals",
+        "abilities": "Gained actives / passives",
+        "notSimulated": "Not simulated (done by map script)",
+        "rules": "Item notes from the map",
+        "excluded": "Hero skills, including Attribute Bonus, are not included.",
+        "assumedZero": "A base value that is blank in the map data is taken as 0.",
+        "warning": {
+            "boots": "Boot speed does not stack; only the fastest counts: {items}",
+            "orb": "Orb effects do not stack: {items}",
+            "bash": "Bash effects do not stack: {items}",
+            "attackSpeedCap": "Attack speed is at its limit."
+        }
     }
 }

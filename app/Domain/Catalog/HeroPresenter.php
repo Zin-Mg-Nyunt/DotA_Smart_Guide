@@ -22,7 +22,6 @@ final class HeroPresenter
     /** @return array<string, mixed> */
     public function header(Hero $hero): array
     {
-        $first = $hero->derived_stats['levels'][0] ?? [];
         $base = $hero->base_stats;
 
         return [
@@ -34,12 +33,8 @@ final class HeroPresenter
             'faction' => $hero->faction,
             'icon' => $hero->iconUrl(),
             'roles' => $hero->roles ?? [],
+            // HP, mana, armor and damage are computed in the browser (lib/simulator.ts).
             'quickStats' => [
-                'hp' => isset($first['max_hp']) ? (int) round($first['max_hp']) : null,
-                'mana' => isset($first['max_mana']) ? (int) round($first['max_mana']) : null,
-                'armor' => isset($first['armor']) ? round((float) $first['armor'], 1) : null,
-                'damageMin' => isset($first['damage_min']) ? (int) round($first['damage_min']) : null,
-                'damageMax' => isset($first['damage_max']) ? (int) round($first['damage_max']) : null,
                 'range' => $base['attack']['rangeN1'] ?? null,
                 'speed' => $base['stats']['spd'] ?? null,
             ],
@@ -57,42 +52,6 @@ final class HeroPresenter
             'strengths' => $this->claims([...($explanation['strengths'] ?? []), ...($explanation['community_strengths'] ?? [])]),
             'weaknesses' => $this->claims([...($explanation['weaknesses'] ?? []), ...($explanation['community_weaknesses'] ?? [])]),
             'playstyle' => $this->claims($explanation['playstyle'] ?? []),
-        ];
-    }
-
-    /**
-     * @return array{primary: string, growth: array<string, mixed>, armorFactor: float|null, levels: list<array<string, mixed>>}
-     */
-    public function stats(Hero $hero): array
-    {
-        $stats = $hero->base_stats['stats'] ?? [];
-        $factor = $this->armorFactor($hero->game_version_id);
-
-        return [
-            'primary' => $hero->primary_attribute,
-            'growth' => [
-                'STR' => $stats['STRplus'] ?? null,
-                'AGI' => $stats['AGIplus'] ?? null,
-                'INT' => $stats['INTplus'] ?? null,
-            ],
-            'armorFactor' => $factor,
-            'levels' => array_map(fn (array $level): array => [
-                'level' => $level['level'],
-                'str' => $level['attributes_used']['STR'] ?? null,
-                'agi' => $level['attributes_used']['AGI'] ?? null,
-                'int' => $level['attributes_used']['INT'] ?? null,
-                'hp' => (int) round($level['max_hp']),
-                'mana' => (int) round($level['max_mana']),
-                'armor' => round((float) $level['armor'], 2),
-                'armorReduction' => $factor !== null && $level['armor'] >= 0
-                    ? round($factor * $level['armor'] / (1 + $factor * $level['armor']) * 100, 1)
-                    : null,
-                'damageMin' => (int) round($level['damage_min']),
-                'damageMax' => (int) round($level['damage_max']),
-                'attacksPerSecond' => round((float) $level['attacks_per_second'], 3),
-                'hpRegen' => round((float) $level['hp_regen'], 2),
-                'manaRegen' => round((float) $level['mana_regen'], 2),
-            ], array_values($hero->derived_stats['levels'] ?? [])),
         ];
     }
 
@@ -263,14 +222,6 @@ final class HeroPresenter
             'my' => $claim['my'] ?? null,
             'status' => $claim['status'] ?? null,
         ], $claims));
-    }
-
-    private function armorFactor(int $gameVersionId): ?float
-    {
-        $data = Mechanic::query()->forVersion($gameVersionId)->where('key', 'constants_resolved')->value('data');
-        $value = is_array($data) ? ($data['constants']['DefenseArmor']['value'] ?? null) : null;
-
-        return is_numeric($value) ? (float) $value : null;
     }
 
     /**
