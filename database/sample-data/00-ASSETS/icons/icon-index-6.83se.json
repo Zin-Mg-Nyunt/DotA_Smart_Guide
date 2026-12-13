@@ -6,10 +6,9 @@
         "MAP": "BLP icon inside the map file (heroes/items: only when the Art path is not a shared placeholder; abilities: always the ability's own Art path)",
         "RECIPE_SCROLL": "recipe items; base-game scroll icon not available",
         "NONE": "no trustworthy icon",
-        "WC3_ICON_LIBRARY": "Warcraft Wiki WC3 icon library (Classic icons, 64x64 PNG), downloaded 2026-12-12; chosen by the Art path the map gives for the object",
+        "WC3_ICON_LIBRARY": "Warcraft Wiki WC3 icon library (Classic icons, 64x64 PNG), downloaded 2026-12-12; chosen by the Art path the map gives for the object Icons r5: saved by the owner from Warcraft Wiki in a browser (2026-12-13) after the site refused automated downloads.",
         "NOT_PURCHASABLE": "item object present in the map but no shop or recipe provides it",
-        "CONFLICTED": "existence in this version not settled",
-        "ITEM_ICON_STANDIN": "attribute symbol taken from the basic item of that attribute; the Warcraft III attribute UI icons are game files, not in the map, and were not downloaded"
+        "CONFLICTED": "existence in this version not settled"
     },
     "rights": "Game art by Blizzard Entertainment and the DotA map authors; check rights before a public release.",
     "heroes": {
@@ -493,9 +492,8 @@
             ],
             "art_path": "ReplaceableTextures\\CommandButtons\\BTNSummonWaterElemental.blp",
             "file": null,
-            "source": "NONE",
-            "note": "Base-game icon, not in the map. Warcraft Wiki has it as BTNSummonWaterElemental.png but the download was refused (HTTP 403, rate limit); add later.",
-            "planned_url": "https://warcraft.wiki.gg/images/BTNSummonWaterElemental.png"
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNSummonWaterElemental.png"
         },
         "A04E": {
             "name": "Kraken Shell",
@@ -589,9 +587,8 @@
             ],
             "art_path": "ReplaceableTextures\\CommandButtons\\BTNSeaGiantWarStomp.blp",
             "file": null,
-            "source": "NONE",
-            "note": "Base-game icon, not in the map. Warcraft Wiki has it as BTNSeaGiantWarStomp.png but the download was refused (HTTP 403, rate limit); add later.",
-            "planned_url": "https://warcraft.wiki.gg/images/BTNSeaGiantWarStomp.png"
+            "source": "WC3_ICON_LIBRARY",
+            "url": "https://warcraft.wiki.gg/images/BTNSeaGiantWarStomp.png"
         },
         "A2O6": {
             "name": "Stampede",
@@ -629,18 +626,36 @@
     "attributes": {
         "STR": {
             "file": null,
-            "source": "ITEM_ICON_STANDIN",
-            "from_item": "I04C Gauntlets of Strength"
+            "source": "WC3_ICON_LIBRARY",
+            "size": [
+                54,
+                54
+            ],
+            "url": "https://warcraft.wiki.gg/images/Infocard-heroattributes-str.png",
+            "shape": "fist",
+            "note": "Warcraft III hero info-card attribute icon (Classic), replaces the r4 item-icon stand-in"
         },
         "AGI": {
             "file": null,
-            "source": "ITEM_ICON_STANDIN",
-            "from_item": "I04Y Slippers of Agility"
+            "source": "WC3_ICON_LIBRARY",
+            "size": [
+                54,
+                54
+            ],
+            "url": "https://warcraft.wiki.gg/images/Infocard-heroattributes-agi.png",
+            "shape": "foot",
+            "note": "Warcraft III hero info-card attribute icon (Classic), replaces the r4 item-icon stand-in"
         },
         "INT": {
             "file": null,
-            "source": "ITEM_ICON_STANDIN",
-            "from_item": "I04J Mantle of Intelligence"
+            "source": "WC3_ICON_LIBRARY",
+            "size": [
+                54,
+                54
+            ],
+            "url": "https://warcraft.wiki.gg/images/Infocard-heroattributes-int.png",
+            "shape": "head",
+            "note": "Warcraft III hero info-card attribute icon (Classic), replaces the r4 item-icon stand-in"
         }
     },
     "shared_ability_icons_note": "The map itself gives these different skills the same Art file (Warcraft III base icons reused by the map authors). Not an extraction error.",

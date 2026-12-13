@@ -8,6 +8,10 @@ import type { Skill } from '@/types/catalog';
 defineProps<{ skills: Skill[] }>();
 
 const { t, locale } = useI18n();
+
+function description(skill: Skill): string | null {
+    return skill.description?.[locale.value === 'my' ? 'my' : 'en'] ?? null;
+}
 </script>
 
 <template>
@@ -62,28 +66,39 @@ const { t, locale } = useI18n();
                 />
             </header>
 
-            <p
-                v-if="locale === 'my'"
-                class="mb-2 text-xs text-muted-foreground"
-            >
-                {{ t('hero.skillNoBurmese') }}
-            </p>
-            <div lang="en" class="space-y-2 text-sm whitespace-pre-line">
-                <p v-if="skill.learn || skill.levels.length">
-                    {{ skill.learn ?? skill.levels[0] }}
-                </p>
-                <!-- The level texts mostly repeat the description. -->
-                <details
+            <template v-if="description(skill)">
+                <p class="text-sm">{{ description(skill) }}</p>
+                <p
                     v-if="
-                        skill.levels.length > 1 ||
-                        (skill.learn && skill.levels[0] !== skill.learn)
+                        locale === 'my' &&
+                        skill.translationStatus === 'MACHINE_TRANSLATED'
                     "
-                    class="text-muted-foreground"
+                    class="mt-1 text-xs text-muted-foreground"
                 >
-                    <summary class="cursor-pointer text-xs">
-                        {{ t('hero.levelText') }}
-                    </summary>
-                    <ul class="mt-1 space-y-1">
+                    {{ t('hero.skillTranslated') }}
+                </p>
+            </template>
+
+            <details
+                v-if="skill.learn || skill.levels.length"
+                class="mt-2 text-muted-foreground"
+            >
+                <summary class="cursor-pointer text-xs">
+                    {{ t('hero.mapTooltip') }}
+                </summary>
+                <div
+                    lang="en"
+                    class="mt-1 space-y-2 text-sm whitespace-pre-line"
+                >
+                    <p>{{ skill.learn ?? skill.levels[0] }}</p>
+                    <!-- The level texts mostly repeat the description. -->
+                    <ul
+                        v-if="
+                            skill.levels.length > 1 ||
+                            (skill.learn && skill.levels[0] !== skill.learn)
+                        "
+                        class="space-y-1"
+                    >
                         <li v-for="(text, i) in skill.levels" :key="i">
                             <span
                                 v-if="skill.levels.length > 1"
@@ -94,8 +109,8 @@ const { t, locale } = useI18n();
                             {{ text }}
                         </li>
                     </ul>
-                </details>
-            </div>
+                </div>
+            </details>
 
             <div v-if="skill.values.length" class="mt-2 overflow-x-auto">
                 <table class="w-full text-xs">

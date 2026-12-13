@@ -7,8 +7,8 @@ use App\Import\ImportContext;
 use Illuminate\Support\Facades\DB;
 
 /**
- * ability-database + labelled-ability-values -> abilities, and the ability
- * lists in heroes.json -> hero_abilities.
+ * ability-database + labelled-ability-values + skill-explanations ->
+ * abilities, and the ability lists in heroes.json -> hero_abilities.
  */
 final readonly class AbilityImporter implements VersionImporter
 {
@@ -17,6 +17,11 @@ final readonly class AbilityImporter implements VersionImporter
     public function import(ImportContext $context): void
     {
         $labelled = $this->labelledValues($context);
+        $explanations = Records::collection(
+            $context->json('skill_explanations'),
+            'abilities',
+            $context->layout->path('skill_explanations'),
+        );
 
         $file = $context->layout->path('ability_database');
         $abilities = Records::collection($context->json('ability_database'), 'abilities', $file);
@@ -28,6 +33,7 @@ final readonly class AbilityImporter implements VersionImporter
             $status = is_array($ability['status'] ?? null) ? $ability['status'] : [];
 
             $icon = $context->icons->abilityIcon($code);
+            $explanation = $explanations[$code] ?? null;
 
             $rows[] = [
                 'game_version_id' => $context->gameVersionId,
@@ -35,6 +41,8 @@ final readonly class AbilityImporter implements VersionImporter
                 'name' => Records::string($ability['name'] ?? null),
                 'required_level' => Records::int($static['reqLevel'] ?? null),
                 'max_level' => Records::int($static['levels'] ?? null),
+                'description' => is_array($explanation['description'] ?? null) ? $explanation['description'] : null,
+                'translation_status' => Records::string($explanation['translation_status'] ?? null),
                 'static' => $static,
                 'text' => is_array($ability['text'] ?? null) ? $ability['text'] : null,
                 'per_level' => is_array($ability['per_level'] ?? null) ? $ability['per_level'] : null,

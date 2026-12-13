@@ -69,6 +69,8 @@ final class HeroPresenter
                 'maxLevel' => $ability->getRelationValue('pivot')->getAttribute('max_level'),
                 'hotkey' => GameText::first($ability->text['Hotkey'] ?? $ability->text['Researchhotkey'] ?? null),
                 'status' => $ability->status,
+                'description' => $this->description($ability),
+                'translationStatus' => $ability->translation_status,
                 'learn' => GameText::first($ability->text['Researchubertip'] ?? null),
                 'levels' => $this->levelTexts($ability),
                 'values' => $this->levelValues($ability),
@@ -225,6 +227,19 @@ final class HeroPresenter
             'my' => $claim['my'] ?? null,
             'status' => $claim['status'] ?? null,
         ], $claims));
+    }
+
+    /** @return array{my: string|null, en: string|null}|null */
+    private function description(Ability $ability): ?array
+    {
+        if ($ability->description === null) {
+            return null;
+        }
+
+        return [
+            'my' => GameText::clean($ability->description['my'] ?? null),
+            'en' => GameText::clean($ability->description['en'] ?? null),
+        ];
     }
 
     /**

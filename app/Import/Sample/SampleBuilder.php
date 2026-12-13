@@ -181,6 +181,11 @@ final class SampleBuilder
         $data['abilities'] = array_intersect_key($data['abilities'], $abilities);
         $this->put('ability_database', $data);
 
+        $data = $this->read('skill_explanations');
+        $data['abilities'] = array_intersect_key($data['abilities'], $abilities);
+        unset($data['counts']);
+        $this->put('skill_explanations', $this->pruneHeroReferences($data));
+
         $data = $this->read('labelled_ability_values');
         $data['heroes'] = array_values(array_filter($data['heroes'], fn (array $hero): bool => $this->isHero($hero['hero_id'])));
         $data['items'] = array_values(array_filter($data['items'] ?? [], fn (array $item): bool => isset($this->items[$item['item_id'] ?? ''])));

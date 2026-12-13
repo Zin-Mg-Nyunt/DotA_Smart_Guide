@@ -213,8 +213,8 @@
             "pushing": "Push"
         },
         "maxLevel": "အများဆုံး {level}",
-        "skillNoBurmese": "ဒီ skill အတွက် မြန်မာဖော်ပြချက် မရှိသေးပါ။",
-        "levelText": "Level အလိုက်"
+        "skillTranslated": "Map ရဲ့ English tooltip ကို ဘာသာပြန်ထားတာ ဖြစ်ပါတယ်။",
+        "mapTooltip": "Map tooltip (English)"
     },
     "stats": {
         "level": "Level",

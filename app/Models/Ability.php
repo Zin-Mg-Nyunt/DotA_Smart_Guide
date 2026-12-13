@@ -16,6 +16,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
  * @property int $game_version_id
  * @property string $ability_code
  * @property string|null $name
+ * @property array{my: string|null, en: string|null}|null $description
+ * @property string|null $translation_status
  * @property int|null $required_level
  * @property int|null $max_level
  * @property array<string, mixed>|null $static
@@ -35,6 +37,7 @@ class Ability extends Model
     protected function casts(): array
     {
         return [
+            'description' => 'array',
             'static' => 'array',
             'text' => 'array',
             'per_level' => 'array',

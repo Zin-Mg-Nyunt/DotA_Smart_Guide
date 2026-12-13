@@ -213,8 +213,8 @@
             "pushing": "Pushing"
         },
         "maxLevel": "max {level}",
-        "skillNoBurmese": "There is no Burmese description of this skill yet.",
-        "levelText": "By level"
+        "skillTranslated": "Translated from the map tooltip.",
+        "mapTooltip": "Map tooltip"
     },
     "stats": {
         "level": "Level",

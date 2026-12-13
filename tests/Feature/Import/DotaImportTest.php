@@ -182,6 +182,18 @@ test('heroes are linked to their abilities and matchup summary', function () {
         ->and(Item::query()->listed()->count())->toBeGreaterThan(0);
 });
 
+test('hero abilities get their Burmese and English description', function () {
+    importPackage(database_path('sample-data'));
+
+    $explanations = sampleJson('02-HERO-KNOWLEDGE/6.83se/skill-explanations.json')['abilities'];
+    $code = array_key_first($explanations);
+    $ability = Ability::query()->where('ability_code', $code)->sole();
+
+    expect($ability->description)->toEqual($explanations[$code]['description'])
+        ->and($ability->translation_status)->toBe('MACHINE_TRANSLATED')
+        ->and(Ability::query()->whereNotNull('description')->count())->toBe(count($explanations));
+});
+
 test('icons of imported rows are copied to the public folder', function () {
     $package = sampleCopy($this->work);
     $indexFile = $package.'/00-ASSETS/icons/icon-index-6.83se.json';

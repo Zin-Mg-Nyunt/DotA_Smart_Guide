@@ -1,0 +1,398 @@
+{
+    "record_type": "skill_explanations",
+    "game_version": "6.83se",
+    "created": "2026-12-13",
+    "description": "Burmese description of each hero skill, translated from the English learn tooltip of the map (only the descriptive part; per-level numbers stay in the level table). Hero, skill and item names and common game terms are kept in English.",
+    "knowledge_status_note": "Text is a translation of map text (map tooltip = what the map says, not in-game verified). Burmese not reviewed by a native editor.",
+    "translation_status_values": {
+        "MACHINE_TRANSLATED": "translated by Claude; number check against the English passed; style approved by the owner on a 41-skill sample"
+    },
+    "glossary": {
+        "rule": "Keep these in English inside Burmese text: hero names, skill names, item names, and the game terms below. Numbers, %, ranges and durations are copied exactly.",
+        "keep_english": [
+            "HP",
+            "mana",
+            "damage",
+            "stun",
+            "mini-stun",
+            "slow",
+            "silence",
+            "disarm",
+            "armor",
+            "attack speed",
+            "movement speed",
+            "cooldown",
+            "AoE",
+            "range",
+            "aura",
+            "passive",
+            "critical strike",
+            "pure damage",
+            "magic damage",
+            "physical damage",
+            "True Sight",
+            "invisible",
+            "backstab",
+            "knockback",
+            "illusion",
+            "buff",
+            "debuff",
+            "minimap",
+            "Agility",
+            "Intelligence",
+            "Strength",
+            "gold",
+            "vision",
+            "channel",
+            "orb"
+        ],
+        "phrases": {
+            "enemy unit(s)": "ရန်သူ unit (များ)",
+            "allied / friendly units": "မိမိဘက် unit များ",
+            "enemy heroes": "ရန်သူ hero များ",
+            "target point": "ပစ်မှတ်နေရာ",
+            "per second": "တစ်စက္ကန့်လျှင်",
+            "for N seconds": "N စက္ကန့်ကြာ",
+            "increases / bonus": "တိုးစေသည် / အပို",
+            "reduces / decreases": "လျော့စေသည်",
+            "passive skill": "passive skill (အမြဲအလုပ်လုပ်)"
+        }
+    },
+    "abilities": {
+        "A00S": {
+            "ability_id": "A00S",
+            "name": "Hoof Stomp",
+            "heroes": [
+                "H000"
+            ],
+            "description": {
+                "my": "မြေကို ထုရိုက်ပြီး အနီးရှိ ရန်သူ မြေပြင် unit များကို stun လုပ်ကာ damage ပေးသည်။",
+                "en": "Slams the ground, stunning and damaging nearby enemy land units."
+            },
+            "text_key": "D0137",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A00V": {
+            "ability_id": "A00V",
+            "name": "Return",
+            "heroes": [
+                "H000"
+            ],
+            "description": {
+                "my": "Centaur Warchief ကို တိုက်သော attack တိုင်းကို ချက်ချင်း အမြန် ပြန်တိုက် (damage ပြန်ပေး) သည်။",
+                "en": "The Centaur Warchief immediately counters every attack against him with a swift strike."
+            },
+            "text_key": "D0136",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A01B": {
+            "ability_id": "A01B",
+            "name": "Nature's Attendants",
+            "heroes": [
+                "Emoo"
+            ],
+            "description": {
+                "my": "275 radius အတွင်းရှိ အနီးမိမိဘက် unit များကို HP ပြန်ဖြည့်ရန် wisp အုပ်ကို လွှတ်သည်။ wisp တစ်ခုစီ 10 စက္ကန့် ကြာပြီး တစ်စက္ကန့်လျှင် HP 10 ပြန်ဖြည့်သည်။",
+                "en": "Releases a swarm of wisps to heal nearby allies in a 275 radius. Each wisp lasts 10 seconds and heals 10hp/sec."
+            },
+            "text_key": "D0104",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A046": {
+            "ability_id": "A046",
+            "name": "Gush",
+            "heroes": [
+                "Ofar"
+            ],
+            "description": {
+                "my": "ရန်သူ unit တစ်ခုကို damage ပေးရန် ဒီရေဝိညာဉ်ကို ခေါ်သည်။ ရန်သူ unit ၏ movement speed ကို 40% နှင့် armor ကို လျော့စေသည်။ 4 စက္ကန့် ကြာသည်။",
+                "en": "Summons a spirit of the tides to damage an enemy unit. Reduces the movement speed by 40% and armor of the enemy unit. Lasts 4 seconds."
+            },
+            "text_key": "D0444",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A04E": {
+            "ability_id": "A04E",
+            "name": "Kraken Shell",
+            "heroes": [
+                "Ofar"
+            ],
+            "description": {
+                "my": "Leviathan ပတ်လည်တွင် attack များမှ ကာကွယ်ပေးသော armor အခွံ ထူထူ ဖန်တီးသည်။ player ထံမှ damage လုံလောက်စွာ ခံရတိုင်း negative buff များကို ဖယ်ရှားသည်။ 6 စက္ကန့်အတွင်း damage မခံရလျှင် damage ရေတွက်မှု ပြန်စသည်။ damage block က Stout Shield, Poor Man's Shield သို့မဟုတ် Vanguard နှင့် မပေါင်းပါ။",
+                "en": "Creates a thick armor shell around Leviathan that protects him against attacks. Whenever he loses enough hitpoints from player based damage, it removes negative buffs. Damage counter gets reset if no damage taken in 6 seconds. Damage block does not stack with Stout Shield, Poor Man's Shield or Vanguard."
+            },
+            "text_key": "D0445",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0DW": {
+            "ability_id": "A0DW",
+            "name": "Untouchable",
+            "heroes": [
+                "Emoo"
+            ],
+            "description": {
+                "my": "Enchantress ကို တိုက်ခိုက်သည့်အခါတိုင်း တိုက်သော unit ကို ညှို့ယူပြီး ၎င်း၏ attack ကို slow လုပ်သည်။",
+                "en": "Whenever the Enchantress is attacked, she beguiles the unit into slowing its attack."
+            },
+            "text_key": "D0105",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0DX": {
+            "ability_id": "A0DX",
+            "name": "Enchant",
+            "heroes": [
+                "Emoo"
+            ],
+            "description": {
+                "my": "ပစ်မှတ် unit ကို Aiushtha ၏ ထိန်းချုပ်မှုအောက် ယူသည်။ ထို unit ကို ပြောင်း၍ မရလျှင် slow လုပ်သည်။",
+                "en": "Brings target unit under control of Aiushtha. If the unit cannot be converted, it will be slowed instead."
+            },
+            "text_key": "D0103",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0DY": {
+            "ability_id": "A0DY",
+            "name": "Impetus",
+            "heroes": [
+                "Emoo"
+            ],
+            "description": {
+                "my": "Enchantress ၏ attack ကို အားဖြည့်ပေးပြီး ပစ်မှတ် ဝေးလေ damage များလေ ဖြစ်စေသည်။ damage အမျိုးအစားက pure damage ဖြစ်သည်။",
+                "en": "Gives strength to the Enchantress' attacks, causing them to deal greater damage the further away the target is. Damage type is pure."
+            },
+            "text_key": "D0106",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0MW": {
+            "ability_id": "A0MW",
+            "name": "Divided We Stand",
+            "heroes": [
+                "H00I"
+            ],
+            "description": {
+                "my": "Meepo က သူ့ကိုယ်သူ ပုံတူ (clone) တစ်ခုကို ခေါ်သည်။ clone က gold နှင့် experience ရနိုင်ပြီး Meepo ၏ experience နှင့် skill များကို မျှသုံးသည်။ သို့သော် clone များက Meepo ဝတ်ထားသော boots မှလွဲ၍ item မကိုင်နိုင်ပါ။ clone တစ်ခု သေလျှင် အားလုံး သေသည်။ respawn ပိုမြန်စေသည်။",
+                "en": "Meepo summons an imperfect, semi-autonomous duplicate of himself, which can gain gold and experience as he does and shares his experience and abilities. However, the clones cannot wield any items but the boots that Meepo himself wears. If one clone dies, they all die. Causes you to respawn faster."
+            },
+            "text_key": "D0050",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0N7": {
+            "ability_id": "A0N7",
+            "name": "Geostrike",
+            "heroes": [
+                "H00I"
+            ],
+            "description": {
+                "my": "Geomancer က လက်နက်ကို မြေကြီး၏ စွမ်းအားဖြင့် အစွမ်းထည့်ပြီး ရန်သူ၏ HP ကို ချေမှုန်းကာ ခြေထောက်များကို ထုံကျင်စေသည်။ ပစ်မှတ်၏ movement speed ကို slow လုပ်ပြီး တစ်စက္ကန့်လျှင် damage ပေးသည်။ ဒီ effect များက အခြား Geomancer များနှင့် ထပ်ပေါင်းသည်။ 2 စက္ကန့် ကြာသည်။",
+                "en": "The Geomancer enchants his weapon with the essence of the earth, crushing the life from his enemies and numbing their legs. Slows target movement speed and deals damage per second. These effects are additive with other geomancers. Lasts 2 seconds."
+            },
+            "text_key": "D0049",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0N8": {
+            "ability_id": "A0N8",
+            "name": "Poof",
+            "heroes": [
+                "H00I"
+            ],
+            "description": {
+                "my": "မြေကြီးမှ မှော်စွမ်းအင် ယူပြီး Meepo က အခြား Geomancer ဆီသို့ teleport လုပ်နိုင်ကာ ထွက်ခွာရာနှင့် ရောက်ရှိရာ နှစ်နေရာလုံးတွင် ဖျက်ဆီးမှု ချန်ခဲ့သည်။ 1.5 စက္ကန့် channel လုပ်ပြီးနောက် အနီးဆုံး ပစ်မှတ် Geomancer ဆီ ချက်ချင်း teleport ဖြစ်ကာ ထွက်ခွာရာနှင့် ရောက်ရှိရာနေရာတွင် 375 AoE damage ပေးသည်။",
+                "en": "Drawing mystical energies from the earth, Meepo can teleport to another Geomancer, leaving destruction in his wake. After channeling for 1.5 seconds, Meepo instantly teleports to nearest target Geomancer, dealing damage in 375 AOE in the departure and arrival locations."
+            },
+            "text_key": "D0047",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A0NB": {
+            "ability_id": "A0NB",
+            "name": "Earthbind",
+            "heroes": [
+                "H00I"
+            ],
+            "description": {
+                "my": "ပစ်မှတ် area တစ်ခုထဲ မြေဆူးများ ရွာချပြီး 220 AoE အတွင်းရှိ ရန်သူ unit အားလုံးကို နေရာမှ မရွေ့နိုင်အောင် ချုပ်ထားသည်။ 2 စက္ကန့် ကြာသည်။",
+                "en": "Rains earthen spikes across a target area, pinning down all enemy units in the 220 AOE. Lasts 2 seconds."
+            },
+            "text_key": "D0048",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A226": {
+            "ability_id": "A226",
+            "name": "Anchor Smash",
+            "heroes": [
+                "Ofar"
+            ],
+            "description": {
+                "my": "Leviathan က ကျောက်ဆူးကြီးကို ဒေါသဖြင့် ဝှေ့ယမ်းသည်။ အနီးရှိ ရန်သူ unit များကို physical damage ပေးပြီး ၎င်းတို့၏ base attack damage ကို 6 စက္ကန့်ကြာ လျော့စေသည်။",
+                "en": "Leviathan swings his mighty anchor with a vengeance. Deals physical damage to nearby enemy units and reduces their base attack damage for 6 seconds."
+            },
+            "text_key": "D0443",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A29I": {
+            "ability_id": "A29I",
+            "name": "Ravage",
+            "heroes": [
+                "Ofar"
+            ],
+            "description": {
+                "my": "မြေကို ထုရိုက်ပြီး hero ပတ်လည် ဦးတည်ရာအားလုံးသို့ ဆူးလှိုင်းများ ထွက်စေသည်။ damage ပေးပြီး stun လုပ်သည်။ level တက်လေ area ကျယ်လေ ဖြစ်သည်။",
+                "en": "Slams the ground, causing waves of spikes to ring the hero in all directions. Deals damage and stuns. Area increases per level."
+            },
+            "text_key": "D0442",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A2O6": {
+            "ability_id": "A2O6",
+            "name": "Stampede",
+            "heroes": [
+                "H000"
+            ],
+            "description": {
+                "my": "မိမိနှင့် မိမိဘက် player unit အားလုံးကို ခဏတာ max movement speed နှင့် collision မရှိခြင်း ပေးသည်။ မိမိ သို့မဟုတ် မိမိဘက် unit များ တိုက်မိသော unit များ damage ခံရပြီး slow ဖြစ်သည်။ ရန်သူတစ်ယောက်ကို stampede တစ်ကြိမ်သာ သက်ရောက်သည်။ 3.75 စက္ကန့် ကြာသည်။",
+                "en": "Grants you and all allied player units max movement speed and zero collision for a short duration. Any units you or your allies come into collision with take some damage and get slowed. Enemies can only be affected by stampede impact once. Lasts for 3.75 seconds."
+            },
+            "text_key": "D0138",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "A2ON": {
+            "ability_id": "A2ON",
+            "name": "Double Edge",
+            "heroes": [
+                "H000"
+            ],
+            "description": {
+                "my": "Centaur က အတွင်းအား အများအပြားကို စုပြီး အလွန်ပြင်းထန်သော attack တစ်ချက် ထုတ်သည်။ melee range တွင်သာ လုပ်နိုင်ပြီး Warchief ကိုယ်တိုင်ရော ပစ်မှတ် ပတ်လည်ရှိ ရန်သူ unit များပါ damage ခံရသည်။",
+                "en": "The Centaur summons a tremendous amount of inner strength and releases a very powerful attack. It can only be done at melee range, and it damages both the Warchief and the enemy units around the target."
+            },
+            "text_key": "D0135",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        },
+        "Aamk": {
+            "ability_id": "Aamk",
+            "name": "Attribute Bonus",
+            "heroes": [
+                "U006",
+                "Hvsh",
+                "E01B",
+                "EC77",
+                "Ewar",
+                "U000",
+                "E004",
+                "Ubal",
+                "EC57",
+                "Eevi",
+                "H00I",
+                "Huth",
+                "E01Y",
+                "Nbrn",
+                "Naka",
+                "Hvwd",
+                "N0M0",
+                "Hmbr",
+                "Hjai",
+                "H004",
+                "N00B",
+                "N0EG",
+                "H00A",
+                "Emoo",
+                "Emns",
+                "H00S",
+                "N01A",
+                "E02J",
+                "Hamg",
+                "Ucrl",
+                "Harf",
+                "H000",
+                "Otch",
+                "H00D",
+                "H06S",
+                "H001",
+                "Npbm",
+                "O015",
+                "N01I",
+                "Uktl",
+                "Ulic",
+                "UC76",
+                "UC18",
+                "UC01",
+                "H00H",
+                "U00E",
+                "H00N",
+                "U00P",
+                "Oshd",
+                "E01C",
+                "E02H",
+                "N01V",
+                "E005",
+                "Edem",
+                "Nbbc",
+                "Ogrh",
+                "N016",
+                "HC92",
+                "HC49",
+                "Usyl",
+                "E02N",
+                "Hlgr",
+                "H00Q",
+                "H00T",
+                "E02I",
+                "H008",
+                "E02K",
+                "E032",
+                "Ntin",
+                "Hmkg",
+                "E00P",
+                "Orkn",
+                "H0DO",
+                "N0MD",
+                "U00A",
+                "U008",
+                "NC00",
+                "Udea",
+                "UC91",
+                "Opgh",
+                "N00R",
+                "U00F",
+                "Udre",
+                "U00C",
+                "N0HP",
+                "Ekee",
+                "E01A",
+                "N01W",
+                "N0M7",
+                "H071",
+                "H00V",
+                "EC45",
+                "E002",
+                "N0MK",
+                "UC11",
+                "O00J",
+                "Ofar",
+                "U00K"
+            ],
+            "description": {
+                "my": "Agility, Intelligence နဲ့ Strength ကို အမြဲတမ်း +2 စီ တိုးပေးသည်။",
+                "en": "Gives +2 permanent bonus to Agility, Intelligence and Strength."
+            },
+            "text_key": "D0004",
+            "translation_status": "MACHINE_TRANSLATED",
+            "source": "pkg:02-HERO-KNOWLEDGE/6.83se/ability-database.json -> abilities{id}.text.Researchubertip (part before the per-level lines)"
+        }
+    }
+}

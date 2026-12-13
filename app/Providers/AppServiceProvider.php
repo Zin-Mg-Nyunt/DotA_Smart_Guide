@@ -5,8 +5,10 @@ namespace App\Providers;
 use App\Domain\Catalog\VersionCatalog;
 use App\Models\User;
 use Carbon\CarbonImmutable;
+use Illuminate\Auth\Notifications\VerifyEmail;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
+use Illuminate\Notifications\Messages\MailMessage;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Gate;
@@ -36,6 +38,22 @@ class AppServiceProvider extends ServiceProvider
         $this->configureGates();
         $this->configureRateLimits();
         $this->configureErrorPages();
+        $this->configureMail();
+    }
+
+    /**
+     * Our own verification email, in the locale of the request that sends it.
+     * The user's name is left out on purpose: anyone can register with any
+     * address, so it must not be able to put text into a mail we send.
+     */
+    protected function configureMail(): void
+    {
+        VerifyEmail::toMailUsing(fn (object $notifiable, string $url): MailMessage => (new MailMessage)
+            ->subject(__('mail.verify.subject', ['app' => config('app.name')]))
+            ->view(['mail.verify-email', 'mail.verify-email-text'], [
+                'url' => $url,
+                'expiresInMinutes' => config('auth.verification.expire', 60),
+            ]));
     }
 
     /**

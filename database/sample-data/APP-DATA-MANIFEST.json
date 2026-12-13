@@ -1,11 +1,11 @@
 {
     "built": "2026-12-13",
-    "files": 33,
+    "files": 34,
     "entries": [
         {
             "file": "00-ASSETS/icons/icon-index-6.83se.json",
-            "sha256": "6032e711a3a0b4392e22be40e95b8dad30ab76813d674d7c47bb75ee6139ee9c",
-            "bytes": 25007
+            "sha256": "5efc98692c89e5b085083353e19c0065be20ba6034d4cf4deb57afef26478c64",
+            "bytes": 25351
         },
         {
             "file": "01-GAME-MECHANICS/6.83se/damage-tables.json",
@@ -81,6 +81,11 @@
             "file": "02-HERO-KNOWLEDGE/6.83se/player-knowledge/heroes/Ofar.json",
             "sha256": "7b663be47ef1372c41f611c1866799266d84648f5d8d320f31e38636a53cff19",
             "bytes": 43313
+        },
+        {
+            "file": "02-HERO-KNOWLEDGE/6.83se/skill-explanations.json",
+            "sha256": "9e697a20133a844256d9f97b8f71980fba33ed672ca4c31173fde3ee44e60b47",
+            "bytes": 22291
         },
         {
             "file": "03-ITEM-KNOWLEDGE/6.83se/item-script-mechanics-inherited.json",

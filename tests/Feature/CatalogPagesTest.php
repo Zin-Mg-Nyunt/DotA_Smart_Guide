@@ -72,6 +72,15 @@ test('skill cards show player-facing values only', function () {
         ->where('skills.0.values', [['label' => 'Area of Effect', 'values' => [300]]]));
 });
 
+test('skill cards carry the description in both languages', function () {
+    $ability = Hero::query()->where('hero_code', 'H000')->firstOrFail()->abilities->firstOrFail();
+
+    $this->get(route('heroes.show', 'H000'))->assertInertia(fn (Assert $page) => $page
+        ->where('skills.0.description.my', $ability->description['my'])
+        ->where('skills.0.description.en', $ability->description['en'])
+        ->where('skills.0.translationStatus', 'MACHINE_TRANSLATED'));
+});
+
 test('a recipe scroll name finds the item it builds', function () {
     $target = Item::query()->forVersion(versionId('6.83se'))->listed()->where('kind', 'item')->firstOrFail();
     $scroll = $target->replicate();

@@ -125,6 +125,8 @@ export type Skill = {
     hotkey: string | null;
     status: string | null;
     icon: string | null;
+    description: { my: string | null; en: string | null } | null;
+    translationStatus: string | null;
     learn: string | null;
     levels: string[];
     values: { label: string; values: (number | string | null)[] }[];
