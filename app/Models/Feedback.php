@@ -29,6 +29,15 @@ use Illuminate\Support\Carbon;
 #[Fillable(['game_version_id', 'target_type', 'target_code', 'type', 'comment', 'context'])]
 class Feedback extends Model
 {
+    public const array TARGET_TYPES = [
+        'hero', 'hero_stats', 'ability', 'build_item', 'matchup',
+        'item', 'recipe', 'simulator', 'match_item', 'match_threat',
+    ];
+
+    public const array TYPES = ['wrong_data', 'translation', 'bad_advice', 'other'];
+
+    public const array STATUSES = ['new', 'reviewed', 'fixed', 'wont_fix'];
+
     protected $attributes = [
         'status' => 'new',
     ];

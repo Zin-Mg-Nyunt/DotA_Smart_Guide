@@ -4,15 +4,18 @@ import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import ItemSlot from '@/components/game/ItemSlot.vue';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import ItemPicker from '@/components/simulator/ItemPicker.vue';
 import type { useSimulator } from '@/composables/useSimulator';
 import type { BonusKey, SimItem, Warning } from '@/lib/simulator';
 import { statRows } from '@/lib/statRows';
+import type { HeroHeader } from '@/types/catalog';
 
 const props = defineProps<{
     simulator: ReturnType<typeof useSimulator>;
     items: SimItem[] | undefined;
     maxLevel: number;
+    header: HeroHeader;
 }>();
 const emit = defineEmits<{ needItems: [] }>();
 
@@ -39,6 +42,13 @@ const rows = computed(() => {
         change: Math.sign(total[i].raw - base.raw),
     }));
 });
+
+const feedbackContext = computed(() => ({
+    simulator: {
+        level: level.value,
+        items: props.simulator.items.value.map((item) => item.code),
+    },
+}));
 
 const openPicker = () => {
     picking.value = true;
@@ -79,14 +89,23 @@ const abilityNotes = computed(() =>
             <h2 class="font-heading text-lg font-bold text-primary">
                 {{ t('sim.title') }}
             </h2>
-            <button
-                v-if="count"
-                type="button"
-                class="rounded-md border px-2 py-1 text-xs"
-                @click="simulator.clear()"
-            >
-                {{ t('sim.clear') }}
-            </button>
+            <span class="flex items-center gap-1">
+                <button
+                    v-if="count"
+                    type="button"
+                    class="rounded-md border px-2 py-1 text-xs"
+                    @click="simulator.clear()"
+                >
+                    {{ t('sim.clear') }}
+                </button>
+                <FeedbackFlag
+                    type="simulator"
+                    :code="header.code"
+                    :name="header.name"
+                    :icon="header.icon"
+                    :context="feedbackContext"
+                />
+            </span>
         </div>
 
         <label class="block text-sm">

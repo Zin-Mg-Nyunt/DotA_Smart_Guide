@@ -49,6 +49,7 @@ class FortifyServiceProvider extends ServiceProvider
     private function configureViews(): void
     {
         Fortify::loginView(fn (Request $request) => Inertia::render('auth/Login', [
+            'googleEnabled' => filled(config('services.google.client_id')),
             'canResetPassword' => Features::enabled(Features::resetPasswords()),
             'status' => $request->session()->get('status'),
         ]));
@@ -68,6 +69,7 @@ class FortifyServiceProvider extends ServiceProvider
         ]));
 
         Fortify::registerView(fn () => Inertia::render('auth/Register', [
+            'googleEnabled' => filled(config('services.google.client_id')),
             'passwordRules' => Password::defaults()->toPasswordRulesString(),
         ]));
 

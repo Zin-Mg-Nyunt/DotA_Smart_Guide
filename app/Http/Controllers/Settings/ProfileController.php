@@ -21,6 +21,7 @@ class ProfileController extends Controller
     {
         return Inertia::render('settings/Profile', [
             'mustVerifyEmail' => $request->user() instanceof MustVerifyEmail,
+            'googleLinked' => $request->user()->google_id !== null,
             'status' => $request->session()->get('status'),
         ]);
     }

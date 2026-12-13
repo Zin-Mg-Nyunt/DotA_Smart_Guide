@@ -13,11 +13,13 @@ import {
 } from '@/components/ui/sheet';
 import { useSimulator } from '@/composables/useSimulator';
 import type { SimConstants, SimHero, SimItem } from '@/lib/simulator';
+import type { HeroHeader } from '@/types/catalog';
 
 const props = defineProps<{
     hero: SimHero;
     constants: SimConstants;
     items: SimItem[] | undefined;
+    header: HeroHeader;
 }>();
 
 const { t } = useI18n();
@@ -50,6 +52,7 @@ const loadItems = () => {
         <SimulatorPanel
             :simulator="simulator"
             :items="items"
+            :header="header"
             :max-level="constants.maxLevel"
             @need-items="loadItems"
         />
@@ -78,6 +81,7 @@ const loadItems = () => {
                     <SimulatorPanel
                         :simulator="simulator"
                         :items="items"
+                        :header="header"
                         :max-level="constants.maxLevel"
                         @need-items="loadItems"
                     />

@@ -15,7 +15,8 @@
         "settings": "Settings",
         "logout": "Log out",
         "login": "Log in",
-        "register": "Sign up"
+        "register": "Sign up",
+        "admin": "Admin"
     },
     "footer": {
         "tagline": "Fan project"
@@ -113,7 +114,9 @@
             "sent": "A new link has been sent.",
             "resend": "Resend link",
             "changeEmail": "Change email"
-        }
+        },
+        "or": "or",
+        "google": "Continue with Google"
     },
     "settings": {
         "title": "Settings",
@@ -133,7 +136,8 @@
             "warning": "This cannot be undone.",
             "button": "Delete account",
             "confirmTitle": "Delete your account?",
-            "confirmBody": "Your account and its data will be permanently deleted. Enter your password to confirm."
+            "confirmBody": "Your account and its data will be permanently deleted. Enter your password to confirm.",
+            "google": "Signed up with Google and never set a password? Log out and use \"Forgot your password?\" first."
         }
     },
     "Profile updated.": "Profile updated.",
@@ -370,5 +374,96 @@
         "CHANNELING": "Channelled spells",
         "POSITIVE_BUFFS": "Buffs",
         "HEALING_SUSTAIN": "Healing and sustain"
-    }
+    },
+    "feedback": {
+        "flag": "Report a problem: {name}",
+        "title": "Report a problem",
+        "intro": "Tell us what looks wrong.",
+        "typeLabel": "Kind of problem",
+        "comment": "Comment",
+        "submit": "Send",
+        "type": {
+            "wrong_data": "Wrong data",
+            "translation": "Translation",
+            "bad_advice": "Bad advice",
+            "other": "Other"
+        },
+        "status": {
+            "new": "New",
+            "reviewed": "Reviewed",
+            "fixed": "Fixed",
+            "wont_fix": "Won't fix"
+        },
+        "target": {
+            "hero": "Hero summary",
+            "hero_stats": "Hero stats",
+            "ability": "Skill",
+            "build_item": "Build item",
+            "matchup": "Matchup",
+            "item": "Item",
+            "recipe": "Recipe",
+            "simulator": "Simulator result",
+            "match_item": "Match recommendation",
+            "match_threat": "Match threat"
+        }
+    },
+    "admin": {
+        "stats": "Stats",
+        "inbox": "Feedback inbox",
+        "feedbackByStatus": "Feedback by status",
+        "users": {
+            "total": "Users",
+            "verified": "Verified",
+            "unverified": "Unverified",
+            "google": "Google linked",
+            "email": "Email only"
+        },
+        "newUsers": {
+            "day": "New users, last 14 days",
+            "week": "New users, last 8 weeks",
+            "month": "New users, last 6 months"
+        },
+        "filter": {
+            "all": "All",
+            "status": "Status",
+            "type": "Type",
+            "target_type": "Target",
+            "version": "Map"
+        },
+        "empty": "No feedback found.",
+        "context": "Context",
+        "note": "Admin note",
+        "deletedUser": "Deleted account",
+        "previous": "Previous",
+        "next": "Next"
+    },
+    "privacy": {
+        "title": "Privacy",
+        "intro": "What this fan project stores about you.",
+        "collected": {
+            "title": "What is stored",
+            "body": "Your name, email, language and map version, when you last logged in, and the feedback you send. If you use Google, also your Google account id and picture address."
+        },
+        "use": {
+            "title": "How it is used",
+            "body": "To sign you in, send account emails, and fix mistakes you report. Your matches and browsing are not tracked, and nothing is sold or shared."
+        },
+        "google": {
+            "title": "Google sign-in",
+            "body": "We receive only your name, email address and picture from Google. We never see your Google password."
+        },
+        "cookies": {
+            "title": "Cookies",
+            "body": "Only cookies needed to keep you signed in and remember your settings."
+        },
+        "delete": {
+            "title": "Deleting your account",
+            "body": "You can delete your account in Settings. Feedback you sent is kept without your name or email."
+        }
+    },
+    "Google sign-in did not work. Please try again.": "Google sign-in did not work. Please try again.",
+    "Thank you for your feedback.": "Thank you for your feedback.",
+    "You have sent a lot of feedback. Please try again later.": "You have sent a lot of feedback. Please try again later.",
+    "This target is not in the data.": "This target is not in the data.",
+    "Feedback updated.": "Feedback updated."
 }

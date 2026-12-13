@@ -7,6 +7,7 @@ import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
 import TrText from '@/components/game/TrText.vue';
 import RecipeNode from '@/components/item/RecipeNode.vue';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import MatchItem from '@/components/match/MatchItem.vue';
 import {
     Dialog,
@@ -17,10 +18,12 @@ import {
 } from '@/components/ui/dialog';
 import { Spinner } from '@/components/ui/spinner';
 import type { RecipeNodeData } from '@/types/catalog';
-import type { MatchResult, Phase } from '@/types/match';
+import type { Lineup, MatchResult, Phase } from '@/types/match';
 
 const props = defineProps<{
     result: MatchResult;
+    /** The lineup the result belongs to. */
+    lineup: Lineup;
     /** Recipe trees by item code; loaded on first use. */
     recipes?: Record<string, RecipeNodeData>;
 }>();
@@ -31,6 +34,14 @@ const phases: Phase[] = ['START', 'EARLY', 'CORE', 'LATE'];
 
 const open = ref(false);
 const selected = ref<string | null>(null);
+
+const context = computed(() => ({
+    lineup: {
+        me: props.lineup.me!,
+        allies: props.lineup.allies,
+        enemies: props.lineup.enemies,
+    },
+}));
 
 const tree = computed(() =>
     selected.value ? props.recipes?.[selected.value] : undefined,
@@ -69,6 +80,13 @@ const showRecipe = (code: string) => {
                         <StatusBadge
                             v-if="threat.status"
                             :status="threat.status"
+                        />
+                        <FeedbackFlag
+                            class="ml-auto"
+                            type="match_threat"
+                            :code="threat.threat"
+                            :name="t(`threat.${threat.threat}`)"
+                            :context="context"
                         />
                     </p>
                     <ul class="mt-1 flex flex-wrap gap-2">
@@ -121,6 +139,7 @@ const showRecipe = (code: string) => {
                     v-for="(item, i) in result.build[phase]"
                     :key="`${item.code}-${i}`"
                     :item="item"
+                    :context="context"
                     @recipe="showRecipe"
                 />
             </ul>

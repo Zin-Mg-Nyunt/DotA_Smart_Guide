@@ -14,6 +14,7 @@ export type Abilities = {
     useMatchMode: boolean;
     compareHeroes: boolean;
     accessAdmin: boolean;
+    sendFeedback: boolean;
 };
 
 export type Auth = {

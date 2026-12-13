@@ -7,6 +7,7 @@ import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import ItemSlot from '@/components/game/ItemSlot.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
 import TrText from '@/components/game/TrText.vue';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import RecipeNode from '@/components/item/RecipeNode.vue';
 import { show as heroShow } from '@/routes/heroes';
 import { index, show } from '@/routes/items';
@@ -37,7 +38,7 @@ const statValue = (value: number) =>
 
         <header class="flex flex-wrap gap-4 rounded-lg border bg-card p-4">
             <ItemSlot :name="item.name" :icon="item.icon" class="size-16" />
-            <div>
+            <div class="min-w-0 flex-1">
                 <h1 class="font-heading text-2xl font-bold">
                     {{ item.name }}
                     <span class="text-base text-primary">
@@ -51,6 +52,12 @@ const statValue = (value: number) =>
                     </span>
                 </p>
             </div>
+            <FeedbackFlag
+                type="item"
+                :code="item.code"
+                :name="item.name"
+                :icon="item.icon"
+            />
         </header>
 
         <p
@@ -170,9 +177,17 @@ const statValue = (value: number) =>
 
             <aside class="space-y-4">
                 <section class="rounded-lg border bg-card p-4">
-                    <h2 class="mb-3 font-heading font-bold text-primary">
-                        {{ t('item.recipeTree') }}
-                    </h2>
+                    <div class="mb-3 flex items-center justify-between gap-2">
+                        <h2 class="font-heading font-bold text-primary">
+                            {{ t('item.recipeTree') }}
+                        </h2>
+                        <FeedbackFlag
+                            type="recipe"
+                            :code="item.code"
+                            :name="item.name"
+                            :icon="item.icon"
+                        />
+                    </div>
                     <RecipeNode :node="item.recipeTree" root />
                     <p
                         v-if="!item.recipeTree.recipes.length"

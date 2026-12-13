@@ -2,6 +2,7 @@
 import { Form, Head } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
 import AuthSplit from '@/components/auth/AuthSplit.vue';
+import GoogleButton from '@/components/auth/GoogleButton.vue';
 import BrandMark from '@/components/app/BrandMark.vue';
 import InputError from '@/components/InputError.vue';
 import PasswordInput from '@/components/PasswordInput.vue';
@@ -18,6 +19,7 @@ import { request } from '@/routes/password';
 defineProps<{
     status?: string;
     canResetPassword: boolean;
+    googleEnabled: boolean;
 }>();
 
 const { t } = useI18n();
@@ -122,5 +124,7 @@ const benefits = [
                 </TextLink>
             </p>
         </Form>
+
+        <GoogleButton v-if="googleEnabled" class="mt-4" />
     </AuthSplit>
 </template>

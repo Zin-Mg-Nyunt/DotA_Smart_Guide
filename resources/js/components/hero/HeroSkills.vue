@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Sparkles } from '@lucide/vue';
 import { useI18n } from 'vue-i18n';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
 import type { Skill } from '@/types/catalog';
 
@@ -53,6 +54,12 @@ const { t, locale } = useI18n();
                     </p>
                 </div>
                 <StatusBadge v-if="skill.status" :status="skill.status" />
+                <FeedbackFlag
+                    type="ability"
+                    :code="skill.code"
+                    :name="skill.name"
+                    :icon="skill.icon"
+                />
             </header>
 
             <p

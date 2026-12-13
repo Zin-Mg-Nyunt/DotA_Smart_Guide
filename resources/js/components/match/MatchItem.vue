@@ -1,14 +1,16 @@
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import ConfidenceBadge from '@/components/game/ConfidenceBadge.vue';
 import ItemSlot from '@/components/game/ItemSlot.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
 import TrText from '@/components/game/TrText.vue';
 import { show } from '@/routes/items';
+import type { FeedbackContext } from '@/composables/useFeedback';
 import type { MatchItemData } from '@/types/match';
 
-defineProps<{ item: MatchItemData }>();
+defineProps<{ item: MatchItemData; context: FeedbackContext }>();
 
 const emit = defineEmits<{ recipe: [code: string] }>();
 
@@ -24,7 +26,7 @@ const source = (code: string) =>
         :class="item.changed ? 'border-primary bg-secondary' : ''"
     >
         <ItemSlot :name="item.name" :icon="item.icon" />
-        <div class="min-w-0 space-y-1 text-sm">
+        <div class="min-w-0 flex-1 space-y-1 text-sm">
             <p class="font-bold">
                 <Link
                     v-if="item.listed"
@@ -82,5 +84,12 @@ const source = (code: string) =>
                 </button>
             </p>
         </div>
+        <FeedbackFlag
+            type="match_item"
+            :code="item.code"
+            :name="item.name"
+            :icon="item.icon"
+            :context="context"
+        />
     </li>
 </template>

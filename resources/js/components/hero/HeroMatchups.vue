@@ -1,12 +1,16 @@
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import HeroPortrait from '@/components/game/HeroPortrait.vue';
 import { show } from '@/routes/heroes';
-import type { Matchup, MatchupsData } from '@/types/catalog';
+import type { HeroHeader, Matchup, MatchupsData } from '@/types/catalog';
 
-const props = defineProps<{ matchups: MatchupsData }>();
+const props = defineProps<{
+    matchups: MatchupsData;
+    hero: HeroHeader;
+}>();
 
 const { t, te, locale } = useI18n();
 
@@ -85,6 +89,12 @@ const reasons = (matchup: Matchup) =>
                                 {{ matchup.score > 0 ? '+' : ''
                                 }}{{ matchup.score }}
                             </b>
+                            <FeedbackFlag
+                                type="matchup"
+                                :code="`${hero.code}/${matchup.code}`"
+                                :name="`${hero.name} vs ${matchup.name}`"
+                                :icon="matchup.icon"
+                            />
                         </div>
                         <details v-if="reasons(matchup).length" class="mt-1">
                             <summary

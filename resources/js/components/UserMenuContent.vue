@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link, router } from '@inertiajs/vue3';
-import { LogOut, Settings } from '@lucide/vue';
+import { LogOut, Settings, Shield } from '@lucide/vue';
 import { useI18n } from 'vue-i18n';
 import {
     DropdownMenuGroup,
@@ -9,6 +9,7 @@ import {
     DropdownMenuSeparator,
 } from '@/components/ui/dropdown-menu';
 import { logout } from '@/routes';
+import { stats as adminStats } from '@/routes/admin';
 import { edit } from '@/routes/profile';
 import type { User } from '@/types';
 
@@ -36,6 +37,15 @@ const handleLogout = () => {
             <Link class="block w-full cursor-pointer" :href="edit()" prefetch>
                 <Settings class="mr-2 h-4 w-4" />
                 {{ t('nav.settings') }}
+            </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem
+            v-if="$page.props.auth.can.accessAdmin"
+            :as-child="true"
+        >
+            <Link class="block w-full cursor-pointer" :href="adminStats()">
+                <Shield class="mr-2 h-4 w-4" />
+                {{ t('nav.admin') }}
             </Link>
         </DropdownMenuItem>
     </DropdownMenuGroup>

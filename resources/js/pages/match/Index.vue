@@ -178,12 +178,13 @@ const submit = () => form.post(recommend.url(), { preserveScroll: true });
             <Alert>
                 <AlertDescription>{{ t('match.fallback') }}</AlertDescription>
             </Alert>
-            <HeroBuilds :builds="fallbackBuild" />
+            <HeroBuilds :builds="fallbackBuild" :hero-code="lineup.me!" />
         </template>
 
         <MatchResultView
             v-if="result"
             :result="result"
+            :lineup="lineup"
             :recipes="recipes"
             :class="stale ? 'opacity-50' : ''"
         />

@@ -11,12 +11,15 @@ import PreferencesCard from '@/components/PreferencesCard.vue';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
+import { stats as adminStats } from '@/routes/admin';
 import { send } from '@/routes/verification';
 
 const page = usePage();
 const { t } = useI18n();
 // The route is behind `auth`, so a user is always present.
 const user = computed(() => page.props.auth.user!);
+
+defineProps<{ googleLinked: boolean }>();
 </script>
 
 <template>
@@ -111,6 +114,15 @@ const user = computed(() => page.props.auth.user!);
 
         <PreferencesCard />
 
-        <DeleteUser />
+        <section
+            v-if="page.props.auth.can.accessAdmin"
+            class="rounded-lg border bg-card p-5"
+        >
+            <Link :href="adminStats()" class="text-primary underline">
+                {{ t('nav.admin') }}
+            </Link>
+        </section>
+
+        <DeleteUser :google-linked="googleLinked" />
     </div>
 </template>

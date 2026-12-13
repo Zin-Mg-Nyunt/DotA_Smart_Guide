@@ -18,6 +18,8 @@ import {
 } from '@/components/ui/dialog';
 import { Label } from '@/components/ui/label';
 
+defineProps<{ googleLinked: boolean }>();
+
 const { t } = useI18n();
 const passwordInput = useTemplateRef('passwordInput');
 </script>
@@ -30,6 +32,9 @@ const passwordInput = useTemplateRef('passwordInput');
         <div class="space-y-3">
             <p class="text-sm text-muted-foreground">
                 {{ t('settings.delete.warning') }}
+            </p>
+            <p v-if="googleLinked" class="text-sm text-muted-foreground">
+                {{ t('settings.delete.google') }}
             </p>
             <Dialog>
                 <DialogTrigger as-child>

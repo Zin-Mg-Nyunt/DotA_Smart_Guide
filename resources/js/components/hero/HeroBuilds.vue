@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Link } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import ItemSlot from '@/components/game/ItemSlot.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
@@ -8,7 +9,7 @@ import TrText from '@/components/game/TrText.vue';
 import { show } from '@/routes/items';
 import type { Builds } from '@/types/catalog';
 
-defineProps<{ builds: Builds }>();
+defineProps<{ builds: Builds; heroCode: string }>();
 
 const { t, te } = useI18n();
 
@@ -38,7 +39,7 @@ const source = (code: string) =>
                     class="flex gap-2 rounded-md border p-2"
                 >
                     <ItemSlot :name="item.name" :icon="item.icon" />
-                    <div class="min-w-0 text-sm">
+                    <div class="min-w-0 flex-1 text-sm">
                         <p class="font-bold">
                             <Link
                                 v-if="item.listed"
@@ -67,6 +68,12 @@ const source = (code: string) =>
                             />
                         </p>
                     </div>
+                    <FeedbackFlag
+                        type="build_item"
+                        :code="`${heroCode}/${phase}/${i}`"
+                        :name="item.name"
+                        :icon="item.icon"
+                    />
                 </li>
             </ul>
         </section>

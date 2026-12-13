@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import StatusBadge from '@/components/game/StatusBadge.vue';
 import TrText from '@/components/game/TrText.vue';
-import type { HeroOverviewData } from '@/types/catalog';
+import type { HeroHeader, HeroOverviewData } from '@/types/catalog';
 
-defineProps<{ overview: HeroOverviewData }>();
+defineProps<{ overview: HeroOverviewData; hero: HeroHeader }>();
 
 const { t } = useI18n();
 
@@ -17,7 +18,18 @@ const columns = ['strengths', 'weaknesses', 'playstyle'] as const;
         <section class="rounded-lg border bg-card p-4">
             <div class="mb-2 flex items-center justify-between gap-2">
                 <h2 class="font-bold text-primary">{{ t('hero.summary') }}</h2>
-                <StatusBadge v-if="overview.status" :status="overview.status" />
+                <span class="flex items-center gap-1">
+                    <StatusBadge
+                        v-if="overview.status"
+                        :status="overview.status"
+                    />
+                    <FeedbackFlag
+                        type="hero"
+                        :code="hero.code"
+                        :name="hero.name"
+                        :icon="hero.icon"
+                    />
+                </span>
             </div>
             <TrText :field="overview.summary" class="block text-sm" />
             <DerivedNote class="mt-2" />

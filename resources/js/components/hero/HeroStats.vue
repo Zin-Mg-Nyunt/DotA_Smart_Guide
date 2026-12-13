@@ -2,12 +2,18 @@
 import { computed, ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 import AttributeIcon from '@/components/game/AttributeIcon.vue';
+import FeedbackFlag from '@/components/feedback/FeedbackFlag.vue';
 import DerivedNote from '@/components/game/DerivedNote.vue';
 import { heroStats } from '@/lib/simulator';
 import type { SimConstants, SimHero } from '@/lib/simulator';
 import { statRows } from '@/lib/statRows';
+import type { HeroHeader } from '@/types/catalog';
 
-const props = defineProps<{ hero: SimHero; constants: SimConstants }>();
+const props = defineProps<{
+    hero: SimHero;
+    constants: SimConstants;
+    header: HeroHeader;
+}>();
 
 const { t } = useI18n();
 const level = ref(1);
@@ -28,6 +34,15 @@ const attributes = computed(() =>
 
 <template>
     <section class="space-y-4 rounded-lg border bg-card p-4">
+        <div class="flex justify-end">
+            <FeedbackFlag
+                type="hero_stats"
+                :code="header.code"
+                :name="header.name"
+                :icon="header.icon"
+            />
+        </div>
+
         <label class="block text-sm font-bold">
             {{ t('stats.level') }}: {{ level }}
             <input

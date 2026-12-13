@@ -1,9 +1,12 @@
 <script setup lang="ts">
+import { Link } from '@inertiajs/vue3';
 import { useI18n } from 'vue-i18n';
 import AppHeader from '@/components/app/AppHeader.vue';
 import BottomNav from '@/components/app/BottomNav.vue';
+import FeedbackDialog from '@/components/feedback/FeedbackDialog.vue';
 import { Toaster } from '@/components/ui/sonner';
 import { useLocaleSync } from '@/composables/useLocaleSync';
+import { privacy } from '@/routes';
 
 useLocaleSync();
 
@@ -22,11 +25,15 @@ const { t } = useI18n();
             <p
                 class="mx-auto max-w-7xl px-4 py-4 text-sm text-muted-foreground"
             >
-                DotA Smart Guide · {{ t('footer.tagline') }}
+                DotA Smart Guide · {{ t('footer.tagline') }} ·
+                <Link :href="privacy()" class="underline hover:text-primary">
+                    {{ t('privacy.title') }}
+                </Link>
             </p>
         </footer>
 
         <BottomNav />
+        <FeedbackDialog />
         <Toaster />
     </div>
 </template>

@@ -3,6 +3,7 @@
 namespace App\Http\Middleware;
 
 use App\Domain\Catalog\VersionCatalog;
+use App\Models\Feedback;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 use Inertia\Middleware;
@@ -50,6 +51,7 @@ class HandleInertiaRequests extends Middleware
                     'useMatchMode' => Gate::allows('use-match-mode'),
                     'compareHeroes' => Gate::allows('compare-heroes'),
                     'accessAdmin' => Gate::allows('access-admin'),
+                    'sendFeedback' => Gate::allows('create', Feedback::class),
                 ],
             ],
             'locale' => app()->getLocale(),

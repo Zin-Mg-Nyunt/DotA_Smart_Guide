@@ -232,21 +232,25 @@ const quickValue = (key: (typeof quick)[number]) => {
                 <HeroOverview
                     v-if="active === 'overview'"
                     :overview="overview"
+                    :hero="hero"
                 />
                 <HeroStats
                     v-else-if="active === 'stats' && simulator"
                     :key="hero.code"
                     :hero="simulator.hero"
                     :constants="simulator.constants"
+                    :header="hero"
                 />
                 <HeroSkills v-else-if="active === 'skills'" :skills="skills" />
                 <HeroMatchups
                     v-else-if="active === 'matchups'"
                     :matchups="matchups"
+                    :hero="hero"
                 />
                 <HeroBuilds
                     v-else-if="active === 'builds' && builds"
                     :builds="builds"
+                    :hero-code="hero.code"
                 />
                 <Deferred
                     v-else-if="active === 'tips'"
@@ -265,6 +269,7 @@ const quickValue = (key: (typeof quick)[number]) => {
                 :hero="simulator.hero"
                 :constants="simulator.constants"
                 :items="simulatorItems"
+                :header="hero"
             />
         </div>
     </div>

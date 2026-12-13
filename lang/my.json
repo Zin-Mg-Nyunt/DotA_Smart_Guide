@@ -15,7 +15,8 @@
         "settings": "ဆက်တင်",
         "logout": "ထွက်ရန်",
         "login": "ဝင်ရောက်ရန်",
-        "register": "အကောင့်ဖွင့်ရန်"
+        "register": "အကောင့်ဖွင့်ရန်",
+        "admin": "Admin"
     },
     "footer": {
         "tagline": "Fan project"
@@ -113,7 +114,9 @@
             "sent": "Link အသစ် ပို့ပြီးပါပြီ။",
             "resend": "Link ပြန်ပို့ရန်",
             "changeEmail": "Email ပြောင်းရန်"
-        }
+        },
+        "or": "သို့မဟုတ်",
+        "google": "Google နဲ့ ဆက်သွားမယ်"
     },
     "settings": {
         "title": "ဆက်တင်",
@@ -133,7 +136,8 @@
             "warning": "ဖျက်ပြီးရင် ပြန်ယူလို့ မရပါ။",
             "button": "အကောင့်ဖျက်မယ်",
             "confirmTitle": "အကောင့်ကို ဖျက်မှာ သေချာလား?",
-            "confirmBody": "အကောင့်နဲ့ ဆိုင်တဲ့ data အားလုံး အပြီးပျက်ပါမယ်။ အတည်ပြုဖို့ စကားဝှက် ရိုက်ပါ။"
+            "confirmBody": "အကောင့်နဲ့ ဆိုင်တဲ့ data အားလုံး အပြီးပျက်ပါမယ်။ အတည်ပြုဖို့ စကားဝှက် ရိုက်ပါ။",
+            "google": "Google နဲ့ စာရင်းသွင်းထားပြီး password မသတ်မှတ်ရသေးရင် log out လုပ်ပြီး \"စကားဝှက် မေ့နေလား?\" ကို အရင်သုံးပါ။"
         }
     },
     "Profile updated.": "ပရိုဖိုင် ပြင်ပြီးပါပြီ။",
@@ -370,5 +374,96 @@
         "CHANNELING": "Channel spell",
         "POSITIVE_BUFFS": "Buff",
         "HEALING_SUSTAIN": "Healing / sustain"
-    }
+    },
+    "feedback": {
+        "flag": "ပြဿနာ တင်ပြရန်: {name}",
+        "title": "ပြဿနာ တင်ပြရန်",
+        "intro": "ဘာမှားနေသလဲ ပြောပြပါ။",
+        "typeLabel": "ပြဿနာ အမျိုးအစား",
+        "comment": "မှတ်ချက်",
+        "submit": "ပို့မယ်",
+        "type": {
+            "wrong_data": "Data မှားနေ",
+            "translation": "ဘာသာပြန်",
+            "bad_advice": "အကြံပြုချက် မကောင်း",
+            "other": "အခြား"
+        },
+        "status": {
+            "new": "အသစ်",
+            "reviewed": "ကြည့်ပြီး",
+            "fixed": "ပြင်ပြီး",
+            "wont_fix": "မပြင်ပါ"
+        },
+        "target": {
+            "hero": "Hero အကျဉ်းချုပ်",
+            "hero_stats": "Hero stat",
+            "ability": "Skill",
+            "build_item": "Build ထဲက item",
+            "matchup": "Matchup",
+            "item": "Item",
+            "recipe": "Recipe",
+            "simulator": "Simulator ရလဒ်",
+            "match_item": "Match အကြံပြုချက်",
+            "match_threat": "Match threat"
+        }
+    },
+    "admin": {
+        "stats": "စာရင်းဇယား",
+        "inbox": "Feedback inbox",
+        "feedbackByStatus": "Status အလိုက် feedback",
+        "users": {
+            "total": "User စုစုပေါင်း",
+            "verified": "Verify ပြီး",
+            "unverified": "Verify မပြီး",
+            "google": "Google ချိတ်ထား",
+            "email": "Email သာ"
+        },
+        "newUsers": {
+            "day": "User အသစ် (၁၄ ရက်)",
+            "week": "User အသစ် (၈ ပတ်)",
+            "month": "User အသစ် (၆ လ)"
+        },
+        "filter": {
+            "all": "အားလုံး",
+            "status": "Status",
+            "type": "အမျိုးအစား",
+            "target_type": "Target",
+            "version": "Map"
+        },
+        "empty": "Feedback မတွေ့ပါ။",
+        "context": "Context",
+        "note": "Admin မှတ်စု",
+        "deletedUser": "ဖျက်ထားသော account",
+        "previous": "ရှေ့",
+        "next": "နောက်"
+    },
+    "privacy": {
+        "title": "Privacy",
+        "intro": "ဒီ fan project က သင့်အကြောင်း ဘာတွေ သိမ်းထားသလဲ။",
+        "collected": {
+            "title": "သိမ်းထားသည့်အရာ",
+            "body": "နာမည်၊ email၊ ဘာသာစကားနဲ့ map version၊ နောက်ဆုံး log in လုပ်ချိန်၊ သင်ပို့သော feedback။ Google သုံးရင် Google account id နဲ့ ပုံလိပ်စာပါ သိမ်းပါတယ်။"
+        },
+        "use": {
+            "title": "အသုံးပြုပုံ",
+            "body": "Log in ဝင်ဖို့၊ account email ပို့ဖို့၊ သင်တင်ပြသော အမှားကို ပြင်ဖို့ပါ။ Match နဲ့ ကြည့်ရှုမှုကို မခြေရာခံပါ။ မရောင်း၊ မမျှဝေပါ။"
+        },
+        "google": {
+            "title": "Google sign-in",
+            "body": "Google ဆီက နာမည်၊ email၊ ပုံ ကိုသာ ရပါတယ်။ Google password ကို ဘယ်တော့မှ မမြင်ရပါ။"
+        },
+        "cookies": {
+            "title": "Cookie",
+            "body": "Log in အခြေအနေနဲ့ setting မှတ်ဖို့ လိုအပ်သော cookie သာ သုံးပါတယ်။"
+        },
+        "delete": {
+            "title": "Account ဖျက်ခြင်း",
+            "body": "Settings မှာ account ဖျက်နိုင်ပါတယ်။ ပို့ထားသော feedback ကို နာမည်နဲ့ email မပါဘဲ ဆက်သိမ်းပါတယ်။"
+        }
+    },
+    "Google sign-in did not work. Please try again.": "Google နဲ့ ဝင်လို့ မရပါ။ ထပ်စမ်းကြည့်ပါ။",
+    "Thank you for your feedback.": "Feedback အတွက် ကျေးဇူးတင်ပါတယ်။",
+    "You have sent a lot of feedback. Please try again later.": "Feedback အများကြီး ပို့ထားပါတယ်။ နောက်မှ ထပ်ပို့ပါ။",
+    "This target is not in the data.": "ဒီ target က data ထဲမှာ မရှိပါ။",
+    "Feedback updated.": "Feedback ပြင်ပြီးပါပြီ။"
 }
