@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { Link, usePage } from '@inertiajs/vue3';
-import { Briefcase, Lock, Shield, Swords, User } from '@lucide/vue';
+import { Briefcase, Lock, Scale, Shield, Swords, User } from '@lucide/vue';
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 import { useNavigation } from '@/composables/useNavigation';
@@ -11,10 +11,15 @@ const page = usePage();
 const { t } = useI18n();
 const { entries, isActive } = useNavigation();
 
-const icons = { heroes: Shield, items: Briefcase, match: Swords };
+const icons = {
+    heroes: Shield,
+    items: Briefcase,
+    match: Swords,
+    compare: Scale,
+};
 
 const tabs = computed(() => [
-    ...(['heroes', 'items', 'match'] as const).map((key) => {
+    ...(['heroes', 'items', 'match', 'compare'] as const).map((key) => {
         const entry = entries.value.find((item) => item.key === key)!;
 
         return {
@@ -35,7 +40,7 @@ const tabs = computed(() => [
 
 <template>
     <nav
-        class="fixed inset-x-0 bottom-0 z-30 grid grid-cols-4 border-t bg-chrome pb-[env(safe-area-inset-bottom)] lg:hidden"
+        class="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t bg-chrome pb-[env(safe-area-inset-bottom)] lg:hidden"
         :aria-label="t('nav.main')"
     >
         <Link
